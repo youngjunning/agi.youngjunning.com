@@ -16,7 +16,17 @@ function plain(value) {
 }
 
 function clean(value) {
-  return plain(value).replace(/<[^>]*>/g, ' ').replace(/\s+/g, ' ').trim();
+  return decodeHtml(plain(value).replace(/<[^>]*>/g, ' ')).replace(/\s+/g, ' ').trim();
+}
+
+function decodeHtml(value) {
+  return value.replace(/&(?:amp|quot|apos|lt|gt|#(\d+)|#x([0-9a-f]+));/gi, (match, decimal, hex) => {
+    if (decimal || hex) {
+      const code = Number.parseInt(decimal ?? hex, hex ? 16 : 10);
+      return code > 0 && code <= 0x10ffff ? String.fromCodePoint(code) : '';
+    }
+    return { '&amp;': '&', '&quot;': '"', '&apos;': "'", '&lt;': '<', '&gt;': '>' }[match.toLowerCase()] ?? match;
+  });
 }
 
 function httpUrl(value, base) {
@@ -25,6 +35,7 @@ function httpUrl(value, base) {
     if (!raw) return null;
     const url = new URL(raw, base);
     if (!['https:', 'http:'].includes(url.protocol)) return null;
+    if (url.hostname === 'arxiv.org' && /^\/abs\/\d{4}\.\d+v\d+$/.test(url.pathname)) url.pathname = url.pathname.replace(/v\d+$/, '');
     url.hash = '';
     for (const key of [...url.searchParams.keys()]) if (/^utm_|^fbclid$|^gclid$/i.test(key)) url.searchParams.delete(key);
     return url.href;
@@ -63,7 +74,44 @@ export function parseRss(xml, source) {
       if (needle.length > 3) return haystack.includes(needle);
       return haystack.split(/[^a-z0-9]+/).includes(needle);
     })) return [];
-    const result = item(source, title, entryLink(entry, source.url), entry.pubDate ?? entry.published ?? entry.updated, '文章');
+    const result = item(source, title, entryLink(entry, source.url), entry.pubDate ?? entry.published ?? entry.updated ?? entry['dc:date'], source.category === '论文' ? '论文' : '文章');
+    return result ? [result] : [];
+  }).sort((a, b) => b.publishedAt.localeCompare(a.publishedAt)).slice(0, source.maxPerScan ?? Infinity);
+}
+
+export function parseSitemap(xml, source, now = Date.now()) {
+  const document = parser.parse(xml);
+  const entries = document?.urlset?.url;
+  if (!entries) throw new Error(`Invalid sitemap: ${source.id}`);
+  const origin = new URL(source.url).origin;
+  return (Array.isArray(entries) ? entries : [entries]).flatMap((entry) => {
+    const url = httpUrl(entry.loc, source.url);
+    const changed = Date.parse(plain(entry.lastmod));
+    if (!url || new URL(url).origin !== origin || !new URL(url).pathname.startsWith(source.pathPrefix) || !Number.isFinite(changed) || changed < now - maxAgeMs || changed > now + 60 * 60 * 1000) return [];
+    return [{ url, changedAt: new Date(changed).toISOString() }];
+  }).sort((a, b) => b.changedAt.localeCompare(a.changedAt));
+}
+
+function metaValue(html, key) {
+  for (const tag of html.match(/<meta\b[^>]*>/gi) ?? []) {
+    if (tag.match(/\b(?:property|name)=["']([^"']+)["']/i)?.[1] !== key) continue;
+    const value = tag.match(/\bcontent=["']([^"']*)["']/i)?.[1];
+    if (value) return decodeHtml(value);
+  }
+  return null;
+}
+
+export function parseArticleHtml(html, source, url) {
+  const title = metaValue(html, 'og:title');
+  const date = metaValue(html, 'article:published_time');
+  return item(source, title, url, date, '文章');
+}
+
+export function parseHuggingFaceModels(payload, source) {
+  if (!Array.isArray(payload)) throw new Error(`Invalid model list: ${source.id}`);
+  return payload.flatMap((model) => {
+    if (typeof model?.id !== 'string' || !model.id.startsWith(`${source.organization}/`) || !/^[\w.-]+\/[\w.-]+$/.test(model.id)) return [];
+    const result = item(source, model.id.split('/')[1], `https://huggingface.co/${model.id}`, model.createdAt, '模型仓库');
     return result ? [result] : [];
   });
 }
@@ -71,13 +119,16 @@ export function parseRss(xml, source) {
 export function parseReleases(payload, source) {
   if (!Array.isArray(payload)) throw new Error(`Invalid releases: ${source.id}`);
   return payload.flatMap((release) => {
-    if (release?.draft || release?.prerelease || !/^v?\d+\.\d+(?:\.\d+){0,2}$/.test(plain(release?.tag_name))) return [];
+    const tag = plain(release?.tag_name);
+    if (source.tagPrefix && !tag.startsWith(source.tagPrefix)) return [];
+    const version = tag.slice(source.tagPrefix?.length ?? 0);
+    if (release?.draft || release?.prerelease || !/^v?\d+\.\d+(?:\.\d+){0,2}$/.test(version)) return [];
     const prefix = `https://github.com/${source.repository}/releases/tag/`;
     const url = httpUrl(release.html_url, prefix);
     if (!url?.startsWith(prefix)) return [];
-    const result = item(source, `${source.name} ${release.tag_name}`, url, release.published_at, '版本');
+    const result = item(source, `${source.name} ${version}`, url, release.published_at, '版本');
     return result ? [result] : [];
-  });
+  }).sort((a, b) => b.publishedAt.localeCompare(a.publishedAt)).slice(0, source.maxPerScan ?? Infinity);
 }
 
 export function mergeItems(previous, results, now = Date.now()) {
@@ -99,18 +150,36 @@ async function fetchSource(source) {
   if (source.format === 'github-releases') {
     if (!/^[\w.-]+\/[\w.-]+$/.test(source.repository)) throw new Error(`Invalid repository: ${source.id}`);
     url = `https://api.github.com/repos/${source.repository}/releases?per_page=15`;
-  } else if (source.format === 'rss') {
+  } else if (source.format === 'huggingface-models') {
+    if (!/^[\w.-]+$/.test(source.organization)) throw new Error(`Invalid model organization: ${source.id}`);
+    url = `https://huggingface.co/api/models?author=${encodeURIComponent(source.organization)}&sort=createdAt&direction=-1&limit=30`;
+  } else if (source.format === 'rss' || source.format === 'sitemap-articles') {
     url = httpUrl(source.url, source.url);
     if (!url || !url.startsWith('https://')) throw new Error(`Invalid feed URL: ${source.id}`);
   } else throw new Error(`Invalid source format: ${source.id}`);
   const response = await fetch(url, {
-    headers: { Accept: source.format === 'rss' ? 'application/rss+xml, application/atom+xml, application/xml' : 'application/vnd.github+json', 'User-Agent': 'agi-youngjunning-feed', ...(process.env.GH_TOKEN && source.format === 'github-releases' ? { Authorization: `Bearer ${process.env.GH_TOKEN}` } : {}) },
+    headers: { Accept: source.format === 'github-releases' ? 'application/vnd.github+json' : source.format === 'huggingface-models' ? 'application/json' : 'application/rss+xml, application/atom+xml, application/xml', 'User-Agent': 'agi-youngjunning-feed', ...(process.env.GH_TOKEN && source.format === 'github-releases' ? { Authorization: `Bearer ${process.env.GH_TOKEN}` } : {}) },
     signal: AbortSignal.timeout(20_000),
   });
   if (!response.ok) throw new Error(`${source.id}: HTTP ${response.status}`);
   const body = await response.text();
-  if (body.length > 2_000_000) throw new Error(`${source.id}: source too large`);
-  return source.format === 'rss' ? parseRss(body, source) : parseReleases(JSON.parse(body), source);
+  if (body.length > (source.maxBytes ?? 2_000_000)) throw new Error(`${source.id}: source too large`);
+  if (source.format === 'rss') return parseRss(body, source);
+  if (source.format === 'github-releases') return parseReleases(JSON.parse(body), source);
+  if (source.format === 'huggingface-models') return parseHuggingFaceModels(JSON.parse(body), source);
+  const candidates = parseSitemap(body, source);
+  const pages = [];
+  for (let offset = 0; offset < candidates.length; offset += 8) {
+    pages.push(...await Promise.allSettled(candidates.slice(offset, offset + 8).map(async (candidate) => {
+      const response = await fetch(candidate.url, { headers: { 'User-Agent': 'agi-youngjunning-feed' }, signal: AbortSignal.timeout(20_000) });
+      if (!response.ok) throw new Error(`${candidate.url}: HTTP ${response.status}`);
+      const html = await response.text();
+      if (html.length > 1_000_000) throw new Error(`${candidate.url}: page too large`);
+      return parseArticleHtml(html, source, candidate.url);
+    })));
+  }
+  if (candidates.length && !pages.some((result) => result.status === 'fulfilled')) throw new Error(`${source.id}: all article requests failed`);
+  return pages.flatMap((result) => result.status === 'fulfilled' && result.value ? [result.value] : []);
 }
 
 export async function scanFeed() {
