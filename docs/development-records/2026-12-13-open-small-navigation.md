@@ -17,5 +17,6 @@
 - 实现：撤去顶栏“开源小模型”，恢复 `/open-small` 归属“模型”的高亮；将 `/models` 首屏第二个按钮改为“开源小模型”。下方目录卡片继续保留。
 - 初验：Next.js 生产构建与 `git diff --check` 通过；本地生产服务的 `/models` 顶栏没有独立“开源小模型”项，首屏按钮可进入 `/open-small`，该页归属“模型”导航。390px 窄屏下按钮完整可见；桌面与手机截图已由 joy-spotlight 私有归档。
 - 评审：独立首轮发现 `/models/catalog` 未被“模型”导航高亮；修正后复审未发现需要修复的问题，生产构建与 TypeScript 检查通过。
-- 预发：待验证。
-- 发布与回读：待验证。
+- Git 交付：修正提交 `0847c62` 经 GitHub PR #6 合入 `main`，合并提交 `df2bae2`；主 checkout 已快进同步。
+- 预发：Vercel Preview `dpl_4dA5X1M5drBegfsJ6JrtFBTn5tT7` 为 Ready；`/models` 与 `/open-small` 均返回 HTTP 200，模型首屏按钮指向 `/open-small`，顶栏保持六个原有栏目。
+- 发布与回读：Vercel 生产部署 `dpl_3a3dMwJC6b1R27CfKFUf9KEiAcYs` 为 Ready，别名包含 `agi.youngjunning.com`。生产浏览器从 `/models` 首屏点击按钮到达 `/open-small`；桌面与 390px 手机宽度下入口可见且顶栏无独立项。`/models/catalog` 回读仍高亮“模型”。桌面与手机结果截图已由 joy-spotlight 私有归档。
