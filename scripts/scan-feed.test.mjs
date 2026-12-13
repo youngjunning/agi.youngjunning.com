@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import { parseRss, parseReleases, parseSitemap, parseArticleHtml, parseHuggingFaceModels, mergeItems } from './scan-feed.mjs';
+import { fetchWithRetry, parseRss, parseReleases, parseSitemap, parseArticleHtml, parseHuggingFaceModels, mergeItems } from './scan-feed.mjs';
 
 const source = { id: 'news', name: 'News', url: 'https://example.com/rss', category: '行业动态' };
 
@@ -52,6 +52,30 @@ test('accepts model repositories only from the configured publisher', () => {
     { id: 'someone/Qwen4-35B', createdAt: '2026-12-03T00:00:00Z' },
   ], { ...source, organization: 'Qwen' });
   assert.deepEqual(entries.map((entry) => entry.url), ['https://huggingface.co/Qwen/Qwen4-35B']);
+});
+
+test('limits model repository entries per organization', () => {
+  const entries = parseHuggingFaceModels([
+    { id: 'Qwen/old', createdAt: '2026-12-01T00:00:00Z' },
+    { id: 'Qwen/new', createdAt: '2026-12-12T00:00:00Z' },
+  ], { ...source, organization: 'Qwen', maxPerScan: 1 });
+  assert.deepEqual(entries.map((entry) => entry.title), ['new']);
+});
+
+test('retries a transient source failure but leaves a permanent 404 alone', async () => {
+  let attempts = 0;
+  const recovered = await fetchWithRetry('https://example.com', {}, async () => {
+    attempts++;
+    return { ok: attempts === 2, status: attempts === 1 ? 503 : 200 };
+  });
+  assert.equal(recovered.status, 200);
+  assert.equal(attempts, 2);
+  const notFound = await fetchWithRetry('https://example.com', {}, async () => {
+    attempts++;
+    return { ok: false, status: 404 };
+  });
+  assert.equal(notFound.status, 404);
+  assert.equal(attempts, 3);
 });
 
 test('keeps only stable releases from the watched repository', () => {

@@ -35,7 +35,7 @@ export type ModelTrack = {
   models: ModelEntry[];
 };
 
-export const modelSnapshotDate = '2026-12-03';
+export const modelSnapshotDate = '2026-12-13';
 
 export const modelTracks: ModelTrack[] = [
   {
@@ -50,13 +50,13 @@ export const modelTracks: ModelTrack[] = [
     benchmark: '专业工作 · 复杂推理 · 长上下文 · 工具使用',
     models: [
       {
-        name: 'GPT-6.2 Astra',
+        name: 'GPT-6.3 Astra',
         maker: 'OpenAI',
         role: '高难综合任务',
         access: ['API', '产品'],
         note: '面向复杂推理、代码与专业工作；1.05M 上下文，适合高价值、长链路任务。',
-        evidence: 'OpenAI 当前旗舰模型目录',
-        source: { label: 'OpenAI Models', href: 'https://developers.openai.com/api/docs/models' },
+        evidence: 'OpenAI 2026-12-11 官方发布',
+        source: { label: 'GPT-6.3 Astra', href: 'https://openai.com/index/introducing-gpt-6-3-astra/' },
       },
       {
         name: 'Claude Fable 5.2',
@@ -109,13 +109,13 @@ export const modelTracks: ModelTrack[] = [
     benchmark: 'SWE-bench · Terminal-Bench · 长程任务 · 工具调用',
     models: [
       {
-        name: 'GPT-6.2 Astra',
+        name: 'GPT-6.3 Astra',
         maker: 'OpenAI',
         role: '复杂工程交付',
         access: ['API', '产品'],
         note: '适合从问题定位到实现、验证的端到端工程任务；应在自有仓库基准中复测。',
-        evidence: '官方模型目录与 2026-11-17 更新',
-        source: { label: 'OpenAI Changelog', href: 'https://developers.openai.com/api/docs/changelog' },
+        evidence: 'OpenAI 2026-12-11 官方发布',
+        source: { label: 'GPT-6.3 Astra', href: 'https://openai.com/index/introducing-gpt-6-3-astra/' },
       },
       {
         name: 'Claude Fable 5.2',
@@ -178,13 +178,13 @@ export const modelTracks: ModelTrack[] = [
         source: { label: 'OpenAI Models', href: 'https://developers.openai.com/api/docs/models' },
       },
       {
-        name: 'GPT-6.2 Astra',
+        name: 'GPT-6.3 Astra',
         maker: 'OpenAI',
         role: '高难端到端操作',
         access: ['API', '产品'],
         note: '用于跨网页、文档与工具的高难工作；实际选择需测成功率与人工接管率。',
-        evidence: '官方模型目录与发布说明',
-        source: { label: 'GPT-6.2', href: 'https://help.openai.com/en/articles/9624314-model-release-notes' },
+        evidence: 'OpenAI 2026-12-11 发布与 API 模型说明',
+        source: { label: 'GPT-6.3 Astra', href: 'https://developers.openai.com/api/docs/models/gpt-6.3-astra' },
       },
       {
         name: 'Muse Wonder',
@@ -270,13 +270,13 @@ export const modelTracks: ModelTrack[] = [
         source: { label: 'Image Guide', href: 'https://developers.openai.com/api/docs/guides/image-generation' },
       },
       {
-        name: 'Nano Banana 2',
+        name: 'Nano Banana 3',
         maker: 'Google DeepMind',
-        role: '高性价比编辑',
+        role: '精确编辑与连续创作',
         access: ['API', '产品'],
-        note: 'Gemini 3.1 Flash Image，强调高保真、快速高级编辑与规模化价格表现。',
-        evidence: 'Google 官方开发者发布',
-        source: { label: 'Nano Banana 2', href: 'https://blog.google/innovation-and-ai/technology/developers-tools/build-with-nano-banana-2/' },
+        note: '强调精确对象编辑、透明背景与多轮创作的一致性；实际效果仍需按工作流复测。',
+        evidence: 'Google 2026-12-08 官方发布',
+        source: { label: 'Nano Banana 3', href: 'https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/' },
       },
     ],
   },
@@ -315,13 +315,31 @@ export const modelTracks: ModelTrack[] = [
     id: 'speech',
     number: '07',
     category: '语音与音乐',
-    title: '语音合成',
+    title: '语音识别与合成',
     english: 'SPEECH',
     accent: '#78e4ff',
-    verdict: '表达力、音色稳定、语言覆盖和实时延迟是四条不同的前沿。',
-    signal: 'TTS 已从“读对文字”进入“理解角色、情绪和对话关系”。',
-    benchmark: '自然度 · 情绪 · 多说话人 · 克隆 · 实时延迟',
+    verdict: '识别准确率、说话人分离、表达力与实时延迟需要分别评估。',
+    signal: '语音能力同时覆盖长音频转写、实时交互与可控表达。',
+    benchmark: '转写 · 说话人 · 自然度 · 情绪 · 实时延迟',
     models: [
+      {
+        name: 'Gemini Transcribe 1',
+        maker: 'Google DeepMind',
+        role: '长音频批量转写',
+        access: ['API'],
+        note: '支持长音频转写、词级时间戳与多说话人识别；时长和说话人数限制应按模型卡核对。',
+        evidence: 'Google DeepMind 2026-12-10 模型卡',
+        source: { label: 'Gemini Transcribe', href: 'https://deepmind.google/models/model-cards/gemini-transcribe-1/' },
+      },
+      {
+        name: 'Gemini Transcribe Live 1',
+        maker: 'Google DeepMind',
+        role: '实时语音转写',
+        access: ['API'],
+        note: '面向实时流式语音场景；与批量转写分开比较延迟和准确率。',
+        evidence: 'Google DeepMind 2026-12-10 模型卡',
+        source: { label: 'Gemini Transcribe', href: 'https://deepmind.google/models/model-cards/gemini-transcribe-1/' },
+      },
       {
         name: 'Eleven v4',
         maker: 'ElevenLabs',

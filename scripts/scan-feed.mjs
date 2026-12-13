@@ -113,7 +113,32 @@ export function parseHuggingFaceModels(payload, source) {
     if (typeof model?.id !== 'string' || !model.id.startsWith(`${source.organization}/`) || !/^[\w.-]+\/[\w.-]+$/.test(model.id)) return [];
     const result = item(source, model.id.split('/')[1], `https://huggingface.co/${model.id}`, model.createdAt, '模型仓库');
     return result ? [result] : [];
-  });
+  }).sort((a, b) => b.publishedAt.localeCompare(a.publishedAt)).slice(0, source.maxPerScan ?? Infinity);
+}
+
+export async function settleWithConcurrency(entries, worker, limit = 8) {
+  const results = new Array(entries.length);
+  let cursor = 0;
+  await Promise.all(Array.from({ length: Math.min(limit, entries.length) }, async () => {
+    while (cursor < entries.length) {
+      const index = cursor++;
+      try { results[index] = { status: 'fulfilled', value: await worker(entries[index]) }; }
+      catch (reason) { results[index] = { status: 'rejected', reason }; }
+    }
+  }));
+  return results;
+}
+
+export async function fetchWithRetry(url, options, request = fetch) {
+  for (let attempt = 0; attempt < 2; attempt++) {
+    try {
+      const response = await request(url, { ...options, signal: AbortSignal.timeout(20_000) });
+      if (response.ok || ![429, 500, 502, 503, 504].includes(response.status) || attempt === 1) return response;
+    } catch (error) {
+      if (attempt === 1) throw error;
+    }
+    await new Promise((resolve) => setTimeout(resolve, 400));
+  }
 }
 
 export function parseReleases(payload, source) {
@@ -157,9 +182,8 @@ async function fetchSource(source) {
     url = httpUrl(source.url, source.url);
     if (!url || !url.startsWith('https://')) throw new Error(`Invalid feed URL: ${source.id}`);
   } else throw new Error(`Invalid source format: ${source.id}`);
-  const response = await fetch(url, {
+  const response = await fetchWithRetry(url, {
     headers: { Accept: source.format === 'github-releases' ? 'application/vnd.github+json' : source.format === 'huggingface-models' ? 'application/json' : 'application/rss+xml, application/atom+xml, application/xml', 'User-Agent': 'agi-youngjunning-feed', ...(process.env.GH_TOKEN && source.format === 'github-releases' ? { Authorization: `Bearer ${process.env.GH_TOKEN}` } : {}) },
-    signal: AbortSignal.timeout(20_000),
   });
   if (!response.ok) throw new Error(`${source.id}: HTTP ${response.status}`);
   const body = await response.text();
@@ -186,7 +210,7 @@ export async function scanFeed() {
   const sources = JSON.parse(await readFile(sourcesFile, 'utf8'));
   if (!Array.isArray(sources) || new Set(sources.map((source) => source.id)).size !== sources.length) throw new Error('Source IDs must be unique');
   const previous = JSON.parse(await readFile(outputFile, 'utf8').catch((error) => error.code === 'ENOENT' ? '{"schemaVersion":1,"items":[]}' : Promise.reject(error)));
-  const settled = await Promise.allSettled(sources.map(fetchSource));
+  const settled = await settleWithConcurrency(sources, fetchSource);
   const results = settled.map((result, index) => result.status === 'fulfilled'
     ? { ok: true, sourceId: sources[index].id, items: result.value }
     : { ok: false, sourceId: sources[index].id, error: `${sources[index].id}: ${String(result.reason)}` });
