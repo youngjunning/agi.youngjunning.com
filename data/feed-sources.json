@@ -1,0 +1,11 @@
+[
+  { "id": "openai-news", "name": "OpenAI News", "url": "https://openai.com/news/rss.xml", "format": "rss", "category": "行业动态", "keywords": ["ai", "agi", "chatgpt", "model", "gpt", "agent", "eval", "reason", "research", "benchmark", "safety", "inference", "codex", "open source", "robot", "computer", "alignment", "intelligence"] },
+  { "id": "hugging-face", "name": "Hugging Face Blog", "url": "https://huggingface.co/blog/feed.xml", "format": "rss", "category": "研究与模型" },
+  { "id": "cloudflare-ai", "name": "Cloudflare AI", "url": "https://blog.cloudflare.com/tag/ai/rss/", "format": "rss", "category": "运行基础", "keywords": ["ai", "agent", "model", "inference", "llm", "browser", "mcp"] },
+  { "id": "github-changelog", "name": "GitHub Changelog", "url": "https://github.blog/changelog/feed/", "format": "rss", "category": "开发工具", "keywords": ["copilot", "agent", "model", "mcp", "ai"] },
+  { "id": "openai-agents", "name": "OpenAI Agents SDK", "repository": "openai/openai-agents-python", "format": "github-releases", "category": "智能体" },
+  { "id": "langgraph", "name": "LangGraph", "repository": "langchain-ai/langgraph", "format": "github-releases", "category": "智能体" },
+  { "id": "transformers", "name": "Transformers", "repository": "huggingface/transformers", "format": "github-releases", "category": "研究与模型" },
+  { "id": "vllm", "name": "vLLM", "repository": "vllm-project/vllm", "format": "github-releases", "category": "运行基础" },
+  { "id": "lm-evaluation-harness", "name": "LM Evaluation Harness", "repository": "EleutherAI/lm-evaluation-harness", "format": "github-releases", "category": "评测" }
+]

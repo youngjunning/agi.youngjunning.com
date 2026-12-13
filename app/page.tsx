@@ -3,6 +3,7 @@ import Link from 'next/link';
 import { ArrowUpRight } from 'lucide-react';
 import { agiAreas } from '@/lib/agi-map';
 import releases from '@/data/release-candidates.json';
+import feed from '@/data/feed.json';
 
 export const metadata: Metadata = {
   title: { absolute: 'AGI 地图 | 俊宁' },
@@ -11,6 +12,7 @@ export const metadata: Metadata = {
 
 export default function HomePage() {
   const recent = [...releases.candidates].sort((a, b) => b.publishedAt.localeCompare(a.publishedAt)).slice(0, 3);
+  const signals = feed.items.slice(0, 4);
   return <main id="model-main" className="agi-home">
     <section className="agi-hero">
       <div className="agi-hero-grid" aria-hidden="true" />
@@ -29,8 +31,8 @@ export default function HomePage() {
       <div className="agi-area-grid">{agiAreas.map((area) => <Link href={area.href} key={area.id} className="agi-area-card"><span>{area.number} / {area.english}</span><h3>{area.label}</h3><strong>{area.question}</strong><p>{area.description}</p><ArrowUpRight size={18} aria-hidden="true" /></Link>)}</div>
     </section>
     <section className="agi-update-teaser" aria-labelledby="agi-updates-title">
-      <div><span className="agi-kicker">SOURCE WATCH</span><h2 id="agi-updates-title">公开来源的变更候选</h2><p>定时检查官方项目的稳定 Release。这里显示原始版本与日期；变更含义需打开来源核对。</p><Link href="/updates">查看全部来源 →</Link></div>
-      <ul>{recent.map((release) => <li key={release.id}><span>{release.category} · {release.publishedAt.slice(0, 10)}</span><strong>{release.name}</strong><a href={release.url} target="_blank" rel="noreferrer">{release.version} ↗</a></li>)}</ul>
+      <div><span className="agi-kicker">DAILY SIGNALS</span><h2 id="agi-updates-title">每天从公开来源捕捉变化</h2><p>GitHub Actions 每天读取公开资讯与项目 Release，更新站内静态信息流。每条都能回到原始来源。</p><Link href="/updates">浏览每日动态 →</Link></div>
+      <ul>{signals.length ? signals.map((signal) => <li key={signal.id}><span>{signal.category} · {signal.publishedAt.slice(0, 10)}</span><strong>{signal.title}</strong><a href={signal.url} target="_blank" rel="noreferrer">来源 ↗</a></li>) : recent.map((release) => <li key={release.id}><span>{release.category} · {release.publishedAt.slice(0, 10)}</span><strong>{release.name}</strong><a href={release.url} target="_blank" rel="noreferrer">{release.version} ↗</a></li>)}</ul>
     </section>
   </main>;
 }
