@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import { parseRss, parseReleases, mergeItems } from './scan-feed.mjs';
+import { parseRss, parseReleases, parseSitemap, parseArticleHtml, parseHuggingFaceModels, mergeItems } from './scan-feed.mjs';
 
 const source = { id: 'news', name: 'News', url: 'https://example.com/rss', category: '行业动态' };
 
@@ -11,9 +11,47 @@ test('reads RSS identity and date, and rejects unsafe links', () => {
   assert.equal(items[0].publishedAt, '2026-12-12T00:00:00.000Z');
 });
 
+test('decodes numeric HTML entities in RSS titles', () => {
+  const entries = parseRss('<rss><channel><item><title>METR&amp;#39;s evaluation</title><link>https://example.com/evaluation</link><pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate></item></channel></rss>', source);
+  assert.equal(entries[0].title, "METR's evaluation");
+});
+
 test('matches short keywords as words rather than fragments', () => {
   const xml = '<rss><channel><item><title>Issue artifacts are now generally available</title><link>https://example.com/issue</link><pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate></item><item><title>AI agents arrive</title><link>https://example.com/ai</link><pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate></item></channel></rss>';
   assert.deepEqual(parseRss(xml, { ...source, keywords: ['ai'] }).map((entry) => entry.title), ['AI agents arrive']);
+});
+
+test('reads arXiv dates and bounds each daily paper batch', () => {
+  const xml = '<rss><channel><item><title>Agent reasoning</title><link>https://arxiv.org/abs/2601.00001</link><dc:date>2026-12-12T00:00:00Z</dc:date></item><item><title>Agent planning</title><link>https://arxiv.org/abs/2601.00002</link><dc:date>2026-12-11T00:00:00Z</dc:date></item></channel></rss>';
+  const entries = parseRss(xml, { ...source, category: '论文', keywords: ['agent'], maxPerScan: 1 });
+  assert.equal(entries.length, 1);
+  assert.equal(entries[0].kind, '论文');
+  assert.equal(entries[0].publishedAt, '2026-12-12T00:00:00.000Z');
+});
+
+test('reads only recent newsroom URLs and original article metadata', () => {
+  const newsroom = { ...source, url: 'https://www.anthropic.com/sitemap.xml', pathPrefix: '/news/' };
+  const xml = '<urlset><url><loc>https://www.anthropic.com/news/agents</loc><lastmod>2026-12-12T00:00:00Z</lastmod></url><url><loc>https://www.anthropic.com/careers</loc><lastmod>2026-12-12T00:00:00Z</lastmod></url><url><loc>https://evil.example/news/agents</loc><lastmod>2026-12-12T00:00:00Z</lastmod></url></urlset>';
+  assert.deepEqual(parseSitemap(xml, newsroom, Date.parse('2026-12-13T00:00:00Z')).map((entry) => entry.url), ['https://www.anthropic.com/news/agents']);
+  const entry = parseArticleHtml('<meta property="og:title" content="Agents &amp; tools"/><meta property="article:published_time" content="2026-12-11T00:00:00Z"/>', newsroom, 'https://www.anthropic.com/news/agents');
+  assert.equal(entry.title, 'Agents & tools');
+  assert.equal(entry.publishedAt, '2026-12-11T00:00:00.000Z');
+});
+
+test('keeps all recent sitemap candidates before checking article publication dates', () => {
+  const newsroom = { ...source, url: 'https://www.anthropic.com/sitemap.xml', pathPrefix: '/news/' };
+  const urls = Array.from({ length: 35 }, (_, index) => `<url><loc>https://www.anthropic.com/news/article-${index}</loc><lastmod>2026-12-12T00:00:00Z</lastmod></url>`).join('');
+  const candidates = parseSitemap(`<urlset>${urls}</urlset>`, newsroom, Date.parse('2026-12-13T00:00:00Z'));
+  assert.equal(candidates.length, 35);
+  assert.ok(candidates.some((candidate) => candidate.url.endsWith('/article-34')));
+});
+
+test('accepts model repositories only from the configured publisher', () => {
+  const entries = parseHuggingFaceModels([
+    { id: 'Qwen/Qwen4-35B', createdAt: '2026-12-03T00:00:00Z' },
+    { id: 'someone/Qwen4-35B', createdAt: '2026-12-03T00:00:00Z' },
+  ], { ...source, organization: 'Qwen' });
+  assert.deepEqual(entries.map((entry) => entry.url), ['https://huggingface.co/Qwen/Qwen4-35B']);
 });
 
 test('keeps only stable releases from the watched repository', () => {
@@ -23,6 +61,14 @@ test('keeps only stable releases from the watched repository', () => {
     { tag_name: 'v1.4.0', html_url: 'https://evil.example/release', published_at: '2026-12-12T00:00:00Z' },
   ], { id: 'repo', name: 'Repo', repository: 'example/repo', category: '智能体' });
   assert.equal(items.length, 1);
+});
+
+test('accepts a configured package release tag without unrelated packages', () => {
+  const entries = parseReleases([
+    { tag_name: 'ai@7.1.5', html_url: 'https://github.com/vercel/ai/releases/tag/ai%407.1.5', published_at: '2026-12-12T00:00:00Z' },
+    { tag_name: 'provider@7.1.5', html_url: 'https://github.com/vercel/ai/releases/tag/provider%407.1.5', published_at: '2026-12-12T00:00:00Z' },
+  ], { id: 'vercel', name: 'Vercel AI SDK', repository: 'vercel/ai', category: 'Agent Runtime', tagPrefix: 'ai@' });
+  assert.deepEqual(entries.map((entry) => entry.title), ['Vercel AI SDK 7.1.5']);
 });
 
 test('retains recent history when sources remove entries from their feeds', () => {

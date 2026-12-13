@@ -31,7 +31,7 @@ export default function HomePage() {
       <div className="agi-area-grid">{agiAreas.map((area) => <Link href={area.href} key={area.id} className="agi-area-card"><span>{area.number} / {area.english}</span><h3>{area.label}</h3><strong>{area.question}</strong><p>{area.description}</p><ArrowUpRight size={18} aria-hidden="true" /></Link>)}</div>
     </section>
     <section className="agi-update-teaser" aria-labelledby="agi-updates-title">
-      <div><span className="agi-kicker">DAILY SIGNALS</span><h2 id="agi-updates-title">每天从公开来源捕捉变化</h2><p>GitHub Actions 每天读取公开资讯与项目 Release，更新站内静态信息流。每条都能回到原始来源。</p><Link href="/updates">浏览每日动态 →</Link></div>
+      <div><span className="agi-kicker">DAILY SIGNALS</span><h2 id="agi-updates-title">每天从公开来源捕捉变化</h2><p>GitHub Actions 每天读取官方资讯、论文、模型仓库与工程项目更新，生成站内静态信息流。每条都能回到原始来源。</p><Link href="/updates">浏览每日动态 →</Link></div>
       <ul>{signals.length ? signals.map((signal) => <li key={signal.id}><span>{signal.category} · {signal.publishedAt.slice(0, 10)}</span><strong>{signal.title}</strong><a href={signal.url} target="_blank" rel="noreferrer">来源 ↗</a></li>) : recent.map((release) => <li key={release.id}><span>{release.category} · {release.publishedAt.slice(0, 10)}</span><strong>{release.name}</strong><a href={release.url} target="_blank" rel="noreferrer">{release.version} ↗</a></li>)}</ul>
     </section>
   </main>;

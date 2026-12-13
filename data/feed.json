@@ -12,6 +12,56 @@
       "url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/"
     },
     {
+      "id": "be83ce2773abcc42050f",
+      "sourceId": "openhands",
+      "source": "OpenHands",
+      "category": "智能体",
+      "kind": "版本",
+      "title": "OpenHands v1.54.0",
+      "publishedAt": "2026-12-12T19:42:56.000Z",
+      "url": "https://github.com/OpenHands/OpenHands/releases/tag/v1.54.0"
+    },
+    {
+      "id": "e875e55251a75c1b83f8",
+      "sourceId": "qwen-code",
+      "source": "Qwen Code",
+      "category": "开发工具",
+      "kind": "版本",
+      "title": "Qwen Code v0.29.10",
+      "publishedAt": "2026-12-12T05:17:57.000Z",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.10"
+    },
+    {
+      "id": "e28db828ef0dc1067889",
+      "sourceId": "vercel-ai-sdk",
+      "source": "Vercel AI SDK",
+      "category": "Agent Runtime",
+      "kind": "版本",
+      "title": "Vercel AI SDK 7.1.5",
+      "publishedAt": "2026-12-12T02:57:14.000Z",
+      "url": "https://github.com/vercel/ai/releases/tag/ai%407.1.5"
+    },
+    {
+      "id": "9cb463ac58385885338d",
+      "sourceId": "vercel-ai-sdk",
+      "source": "Vercel AI SDK",
+      "category": "Agent Runtime",
+      "kind": "版本",
+      "title": "Vercel AI SDK 5.0.299",
+      "publishedAt": "2026-12-12T02:55:57.000Z",
+      "url": "https://github.com/vercel/ai/releases/tag/ai%405.0.299"
+    },
+    {
+      "id": "020b5957c0fba005642b",
+      "sourceId": "vercel-ai-sdk",
+      "source": "Vercel AI SDK",
+      "category": "Agent Runtime",
+      "kind": "版本",
+      "title": "Vercel AI SDK 6.0.347",
+      "publishedAt": "2026-12-12T02:54:57.000Z",
+      "url": "https://github.com/vercel/ai/releases/tag/ai%406.0.347"
+    },
+    {
       "id": "031cbdb51e66be423eca",
       "sourceId": "github-changelog",
       "source": "GitHub Changelog",
@@ -52,6 +102,16 @@
       "url": "https://openai.com/index/introducing-gpt-6-3-astra"
     },
     {
+      "id": "0ccddec4cba8231cf3ea",
+      "sourceId": "google-research",
+      "source": "Google Research",
+      "category": "研究与模型",
+      "kind": "文章",
+      "title": "10 years: From a landmark paper to one million AI eye screenings",
+      "publishedAt": "2026-12-11T17:00:02.000Z",
+      "url": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/"
+    },
+    {
       "id": "c15bef7450e2c4bc4043",
       "sourceId": "transformers",
       "source": "Transformers",
@@ -62,6 +122,16 @@
       "url": "https://github.com/huggingface/transformers/releases/tag/v5.27.1"
     },
     {
+      "id": "34c9d7b5e73b0d86ce30",
+      "sourceId": "deepmind-news",
+      "source": "Google DeepMind",
+      "category": "研究与模型",
+      "kind": "文章",
+      "title": "Easing power grid congestion",
+      "publishedAt": "2026-12-11T14:59:34.000Z",
+      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/"
+    },
+    {
       "id": "2facd0b0efac07860a7c",
       "sourceId": "cloudflare-ai",
       "source": "Cloudflare AI",
@@ -70,6 +140,36 @@
       "title": "Open-sourcing Infire: Lessons from building an inference engine in Rust",
       "publishedAt": "2026-12-11T14:00:00.000Z",
       "url": "https://blog.cloudflare.com/open-sourcing-infire/"
+    },
+    {
+      "id": "540a8f8ffb2b751f35b6",
+      "sourceId": "claude-agent-sdk",
+      "source": "Claude Agent SDK",
+      "category": "智能体",
+      "kind": "版本",
+      "title": "Claude Agent SDK v0.2.192",
+      "publishedAt": "2026-12-11T09:14:43.000Z",
+      "url": "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.192"
+    },
+    {
+      "id": "aa6e9e4c66554ef5c5a1",
+      "sourceId": "metr",
+      "source": "METR",
+      "category": "评测",
+      "kind": "文章",
+      "title": "How do AI agents behave when facing human and AI adversaries?",
+      "publishedAt": "2026-12-11T08:00:00.000Z",
+      "url": "https://metr.org/notes/2026-12-11-agents-vs-adversaries/"
+    },
+    {
+      "id": "4be738c5634130298fe5",
+      "sourceId": "openhands",
+      "source": "OpenHands",
+      "category": "智能体",
+      "kind": "版本",
+      "title": "OpenHands v1.53.0",
+      "publishedAt": "2026-12-11T02:24:09.000Z",
+      "url": "https://github.com/OpenHands/OpenHands/releases/tag/v1.53.0"
     },
     {
       "id": "5232e4b68b587092bc7d",
@@ -102,6 +202,16 @@
       "url": "https://openai.com/business/customer-stories/mozilla-firefox-security"
     },
     {
+      "id": "a79ed26202f0e707ff48",
+      "sourceId": "playwright",
+      "source": "Playwright",
+      "category": "Computer Use",
+      "kind": "版本",
+      "title": "Playwright v1.66.0",
+      "publishedAt": "2026-12-10T20:33:27.000Z",
+      "url": "https://github.com/microsoft/playwright/releases/tag/v1.66.0"
+    },
+    {
       "id": "d099b972c4453535fd57",
       "sourceId": "github-changelog",
       "source": "GitHub Changelog",
@@ -122,6 +232,106 @@
       "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models"
     },
     {
+      "id": "3105adcb91ca0f5a2738",
+      "sourceId": "arxiv-ai",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "kind": "论文",
+      "title": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
+      "publishedAt": "2026-12-10T18:59:59.000Z",
+      "url": "https://arxiv.org/abs/2612.17347"
+    },
+    {
+      "id": "7129bdc702e700c65435",
+      "sourceId": "arxiv-ai",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Agentic Video Motion Editing with Point Tracks",
+      "publishedAt": "2026-12-10T18:59:33.000Z",
+      "url": "https://arxiv.org/abs/2612.17336"
+    },
+    {
+      "id": "4b37de1e74d329a7bbd2",
+      "sourceId": "arxiv-ai",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?",
+      "publishedAt": "2026-12-10T18:59:30.000Z",
+      "url": "https://arxiv.org/abs/2612.17333"
+    },
+    {
+      "id": "b1c8801ef5670415d947",
+      "sourceId": "arxiv-cl",
+      "source": "arXiv cs.CL",
+      "category": "论文",
+      "kind": "论文",
+      "title": "On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models",
+      "publishedAt": "2026-12-10T18:57:36.000Z",
+      "url": "https://arxiv.org/abs/2612.17319"
+    },
+    {
+      "id": "ad224984e4019cefd728",
+      "sourceId": "arxiv-cl",
+      "source": "arXiv cs.CL",
+      "category": "论文",
+      "kind": "论文",
+      "title": "ATLAS: Agentic ASR Tuning for Research Labor Scaling",
+      "publishedAt": "2026-12-10T18:47:10.000Z",
+      "url": "https://arxiv.org/abs/2612.17287"
+    },
+    {
+      "id": "c96cd053b21a152a386b",
+      "sourceId": "arxiv-ai",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Do Generators Think in Pixels? Locating Reasoning in Image and Video Generators",
+      "publishedAt": "2026-12-10T18:46:30.000Z",
+      "url": "https://arxiv.org/abs/2612.17285"
+    },
+    {
+      "id": "3d837a93510cc3fa8b3c",
+      "sourceId": "arxiv-ai",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Video and World Models Should Understand the Arrow of Time, but Can Secretly Cheat with Compression Artifacts Instead",
+      "publishedAt": "2026-12-10T18:46:25.000Z",
+      "url": "https://arxiv.org/abs/2612.17284"
+    },
+    {
+      "id": "91b526037dd3e3dde71b",
+      "sourceId": "arxiv-cl",
+      "source": "arXiv cs.CL",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Intervened partial replay for multi-turn agent trajectory repair",
+      "publishedAt": "2026-12-10T18:41:41.000Z",
+      "url": "https://arxiv.org/abs/2612.17271"
+    },
+    {
+      "id": "6257014c3096c7ef3d7d",
+      "sourceId": "arxiv-cl",
+      "source": "arXiv cs.CL",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Anytime-Valid LLM Evaluation with Cost-Aware Adaptive Generation Depth",
+      "publishedAt": "2026-12-10T18:32:30.000Z",
+      "url": "https://arxiv.org/abs/2612.17256"
+    },
+    {
+      "id": "ab773f91ed74e1b16374",
+      "sourceId": "arxiv-ai",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "kind": "论文",
+      "title": "FM-Pochi-32B: Beyond Open Weights With A Fully Open IMO-Medalist LLM to Study Emergent Math Reasoning",
+      "publishedAt": "2026-12-10T18:21:41.000Z",
+      "url": "https://arxiv.org/abs/2612.17241"
+    },
+    {
       "id": "bcd3a34d6a749728fb6e",
       "sourceId": "github-changelog",
       "source": "GitHub Changelog",
@@ -130,6 +340,16 @@
       "title": "GitHub Desktop 4.0: Copilot-assisted and per-account commits",
       "publishedAt": "2026-12-10T17:56:49.000Z",
       "url": "https://blog.github.com/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/"
+    },
+    {
+      "id": "219b00f08356d291c9cc",
+      "sourceId": "qwen-code",
+      "source": "Qwen Code",
+      "category": "开发工具",
+      "kind": "版本",
+      "title": "Qwen Code v0.29.9",
+      "publishedAt": "2026-12-10T17:55:12.000Z",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.9"
     },
     {
       "id": "ee9a8cdb09b1aa4daf65",
@@ -142,6 +362,26 @@
       "url": "https://github.com/langchain-ai/langgraph/releases/tag/1.3.2"
     },
     {
+      "id": "03aec09e22c13dff8e3f",
+      "sourceId": "arxiv-cl",
+      "source": "arXiv cs.CL",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Weighted Copula-Veto for Robust and Efficient Layer Pruning of Large Language Models",
+      "publishedAt": "2026-12-10T17:47:18.000Z",
+      "url": "https://arxiv.org/abs/2612.17189"
+    },
+    {
+      "id": "7921946ca7219a18bca4",
+      "sourceId": "arxiv-cl",
+      "source": "arXiv cs.CL",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Benchmark Gains in End-of-Turn Detection Only Partly Transfer: Seven Training Sources Tested on Independent Calls",
+      "publishedAt": "2026-12-10T17:44:33.000Z",
+      "url": "https://arxiv.org/abs/2612.17185"
+    },
+    {
       "id": "8023c013a38bf951cf44",
       "sourceId": "github-changelog",
       "source": "GitHub Changelog",
@@ -152,6 +392,96 @@
       "url": "https://blog.github.com/changelog/2026-12-10-image-generation-in-copilot-ga/"
     },
     {
+      "id": "c89e38e8147e69d09638",
+      "sourceId": "arxiv-cl",
+      "source": "arXiv cs.CL",
+      "category": "论文",
+      "kind": "论文",
+      "title": "ASSAY: Testing Harness Edits Where the Agent Fails",
+      "publishedAt": "2026-12-10T17:37:56.000Z",
+      "url": "https://arxiv.org/abs/2612.17171"
+    },
+    {
+      "id": "8372f61d9a9d1b1b8b44",
+      "sourceId": "arxiv-cl",
+      "source": "arXiv cs.CL",
+      "category": "论文",
+      "kind": "论文",
+      "title": "When Agent Responses Shape What Follows: Safety in a Deployed AI Teammate",
+      "publishedAt": "2026-12-10T17:09:26.000Z",
+      "url": "https://arxiv.org/abs/2612.17122"
+    },
+    {
+      "id": "6aa30f785d4a7dc83591",
+      "sourceId": "deepmind-news",
+      "source": "Google DeepMind",
+      "category": "研究与模型",
+      "kind": "文章",
+      "title": "Accurate, robust transcription for real-world audio",
+      "publishedAt": "2026-12-10T17:06:40.000Z",
+      "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/"
+    },
+    {
+      "id": "7ece8811cec0e5df6c6c",
+      "sourceId": "google-ai",
+      "source": "Google AI",
+      "category": "行业动态",
+      "kind": "文章",
+      "title": "New updates to SynthID Detector",
+      "publishedAt": "2026-12-10T17:00:00.000Z",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/"
+    },
+    {
+      "id": "b2c90614b5e44038f5dc",
+      "sourceId": "google-ai",
+      "source": "Google AI",
+      "category": "行业动态",
+      "kind": "文章",
+      "title": "Playground is expanding to more countries and languages around the world.",
+      "publishedAt": "2026-12-10T17:00:00.000Z",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/"
+    },
+    {
+      "id": "da98d010a0f8efccac11",
+      "sourceId": "google-ai",
+      "source": "Google AI",
+      "category": "行业动态",
+      "kind": "文章",
+      "title": "Search Live adds new visual responses for your voice conversations.",
+      "publishedAt": "2026-12-10T17:00:00.000Z",
+      "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/"
+    },
+    {
+      "id": "bdb7107db149603e44f3",
+      "sourceId": "claude-agent-sdk",
+      "source": "Claude Agent SDK",
+      "category": "智能体",
+      "kind": "版本",
+      "title": "Claude Agent SDK v0.2.191",
+      "publishedAt": "2026-12-10T16:57:57.000Z",
+      "url": "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.191"
+    },
+    {
+      "id": "113722945dc47aa4ec68",
+      "sourceId": "openhands",
+      "source": "OpenHands",
+      "category": "智能体",
+      "kind": "版本",
+      "title": "OpenHands v1.52.0",
+      "publishedAt": "2026-12-10T16:00:36.000Z",
+      "url": "https://github.com/OpenHands/OpenHands/releases/tag/v1.52.0"
+    },
+    {
+      "id": "2ffb2d4390ec3e1f250c",
+      "sourceId": "google-ai",
+      "source": "Google AI",
+      "category": "行业动态",
+      "kind": "文章",
+      "title": "Our work with the Farm Bureau to support U.S. farmers",
+      "publishedAt": "2026-12-10T16:00:00.000Z",
+      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/"
+    },
+    {
       "id": "33270ab39ee3c0db26b8",
       "sourceId": "hugging-face",
       "source": "Hugging Face Blog",
@@ -160,6 +490,16 @@
       "title": "Training the next Olmo with Google Cloud TPUs",
       "publishedAt": "2026-12-10T15:05:52.000Z",
       "url": "https://huggingface.co/blog/allenai/google-cloud-neurips"
+    },
+    {
+      "id": "454c1a6080b4d980ec7b",
+      "sourceId": "deepmind-news",
+      "source": "Google DeepMind",
+      "category": "研究与模型",
+      "kind": "文章",
+      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "publishedAt": "2026-12-10T13:59:25.000Z",
+      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"
     },
     {
       "id": "83f53d7fcbd43b0dff8a",
@@ -232,6 +572,26 @@
       "url": "https://huggingface.co/blog/phonon-15-languages"
     },
     {
+      "id": "88ab0d834e140996004a",
+      "sourceId": "anthropic-news",
+      "source": "Anthropic News",
+      "category": "行业动态",
+      "kind": "文章",
+      "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+      "publishedAt": "2026-12-10T00:00:00.000Z",
+      "url": "https://www.anthropic.com/news/risk-report-updates"
+    },
+    {
+      "id": "24af17d4f6e9c01a9376",
+      "sourceId": "google-ai",
+      "source": "Google AI",
+      "category": "行业动态",
+      "kind": "文章",
+      "title": "Try your Google AI Ultra plan in eligible coding agents",
+      "publishedAt": "2026-12-09T22:30:00.000Z",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
+    },
+    {
       "id": "28093f77227eb7cb7696",
       "sourceId": "hugging-face",
       "source": "Hugging Face Blog",
@@ -240,6 +600,16 @@
       "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
       "publishedAt": "2026-12-09T19:14:53.000Z",
       "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx"
+    },
+    {
+      "id": "61530c50297d2d9a21f6",
+      "sourceId": "google-adk",
+      "source": "Google ADK",
+      "category": "智能体",
+      "kind": "版本",
+      "title": "Google ADK v2.16.1",
+      "publishedAt": "2026-12-09T18:38:31.000Z",
+      "url": "https://github.com/google/adk-python/releases/tag/v2.16.1"
     },
     {
       "id": "ef488c591331a9f81377",
@@ -262,6 +632,26 @@
       "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up"
     },
     {
+      "id": "cf8af38e26bd2437730d",
+      "sourceId": "qwen-code",
+      "source": "Qwen Code",
+      "category": "开发工具",
+      "kind": "版本",
+      "title": "Qwen Code v0.29.8",
+      "publishedAt": "2026-12-09T17:04:10.000Z",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.8"
+    },
+    {
+      "id": "68198ff7b36f869132cc",
+      "sourceId": "google-ai",
+      "source": "Google AI",
+      "category": "行业动态",
+      "kind": "文章",
+      "title": "We’re co-designing an AI research assistant for policymakers.",
+      "publishedAt": "2026-12-09T17:00:00.000Z",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/"
+    },
+    {
       "id": "d07834eb3d561c9210d3",
       "sourceId": "openai-news",
       "source": "OpenAI News",
@@ -282,6 +672,16 @@
       "url": "https://huggingface.co/blog/recall-eval"
     },
     {
+      "id": "ca5273349a795b8efe2d",
+      "sourceId": "google-research",
+      "source": "Google Research",
+      "category": "研究与模型",
+      "kind": "文章",
+      "title": "Global models, local rivers: our flood forecasting pilot with the WMO",
+      "publishedAt": "2026-12-08T22:34:04.000Z",
+      "url": "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/"
+    },
+    {
       "id": "7873e7949cbd3c007380",
       "sourceId": "langgraph",
       "source": "LangGraph",
@@ -290,6 +690,66 @@
       "title": "LangGraph 1.3.0",
       "publishedAt": "2026-12-08T22:33:18.000Z",
       "url": "https://github.com/langchain-ai/langgraph/releases/tag/1.3.0"
+    },
+    {
+      "id": "17dd6f06ae5cd58d8490",
+      "sourceId": "browser-use",
+      "source": "Browser Use",
+      "category": "Browser Agent",
+      "kind": "版本",
+      "title": "Browser Use 1.0.12",
+      "publishedAt": "2026-12-08T21:30:45.000Z",
+      "url": "https://github.com/browser-use/browser-use/releases/tag/1.0.12"
+    },
+    {
+      "id": "8930167b62139fb93b1e",
+      "sourceId": "google-ai",
+      "source": "Google AI",
+      "category": "行业动态",
+      "kind": "文章",
+      "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+      "publishedAt": "2026-12-08T17:00:00.000Z",
+      "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/"
+    },
+    {
+      "id": "c876d96cc3a8eb732c3c",
+      "sourceId": "google-ai",
+      "source": "Google AI",
+      "category": "行业动态",
+      "kind": "文章",
+      "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+      "publishedAt": "2026-12-08T17:00:00.000Z",
+      "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/"
+    },
+    {
+      "id": "87fa87360e2190ead0d7",
+      "sourceId": "qwen-code",
+      "source": "Qwen Code",
+      "category": "开发工具",
+      "kind": "版本",
+      "title": "Qwen Code v0.29.7",
+      "publishedAt": "2026-12-08T16:49:56.000Z",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.7"
+    },
+    {
+      "id": "6a9eb522e698d9c499c9",
+      "sourceId": "openhands",
+      "source": "OpenHands",
+      "category": "智能体",
+      "kind": "版本",
+      "title": "OpenHands v1.51.0",
+      "publishedAt": "2026-12-08T14:47:47.000Z",
+      "url": "https://github.com/OpenHands/OpenHands/releases/tag/v1.51.0"
+    },
+    {
+      "id": "bc6025967d0f52e622b2",
+      "sourceId": "deepmind-news",
+      "source": "Google DeepMind",
+      "category": "研究与模型",
+      "kind": "文章",
+      "title": "Nano Banana 3 brings precise creative control to your images",
+      "publishedAt": "2026-12-08T14:20:38.000Z",
+      "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/"
     },
     {
       "id": "63cc90e121952431e31d",
@@ -332,6 +792,16 @@
       "url": "https://huggingface.co/blog/ssh-post-quantum"
     },
     {
+      "id": "e247d10d144848f42203",
+      "sourceId": "google-ai",
+      "source": "Google AI",
+      "category": "行业动态",
+      "kind": "文章",
+      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "publishedAt": "2026-12-07T18:00:00.000Z",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/"
+    },
+    {
       "id": "d8e657b2dcb0d0d273a3",
       "sourceId": "transformers",
       "source": "Transformers",
@@ -342,6 +812,26 @@
       "url": "https://github.com/huggingface/transformers/releases/tag/v5.27.0"
     },
     {
+      "id": "ab063f13a4c384540f5e",
+      "sourceId": "qwen-code",
+      "source": "Qwen Code",
+      "category": "开发工具",
+      "kind": "版本",
+      "title": "Qwen Code v0.29.6",
+      "publishedAt": "2026-12-07T16:11:35.000Z",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.6"
+    },
+    {
+      "id": "0a030ec2866a7d1704b1",
+      "sourceId": "openhands",
+      "source": "OpenHands",
+      "category": "智能体",
+      "kind": "版本",
+      "title": "OpenHands v1.50.0",
+      "publishedAt": "2026-12-07T10:13:23.000Z",
+      "url": "https://github.com/OpenHands/OpenHands/releases/tag/v1.50.0"
+    },
+    {
       "id": "d46886757902f8d67810",
       "sourceId": "hugging-face",
       "source": "Hugging Face Blog",
@@ -350,6 +840,46 @@
       "title": "Harness Adapters for All, Now!",
       "publishedAt": "2026-12-07T00:00:00.000Z",
       "url": "https://huggingface.co/blog/harness-adapters-for-all"
+    },
+    {
+      "id": "27d3beca861a04085248",
+      "sourceId": "metr",
+      "source": "METR",
+      "category": "评测",
+      "kind": "文章",
+      "title": "OpenAI perplexity shows a trend break, but we don’t see this in agentic capability measures like ECI and MCI. We present a possible reconciliation: models differ in their ability to utilize multiple output tokens.",
+      "publishedAt": "2026-12-05T08:00:00.000Z",
+      "url": "https://metr.org/notes/2026-12-05-possible-explanation-for-trend-break-discrepancies/"
+    },
+    {
+      "id": "4dc1b7a8c0508de0bbda",
+      "sourceId": "anthropic-news",
+      "source": "Anthropic News",
+      "category": "行业动态",
+      "kind": "文章",
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "publishedAt": "2026-12-05T00:00:00.000Z",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+    },
+    {
+      "id": "14955a9bc6cc8ed076c7",
+      "sourceId": "claude-agent-sdk",
+      "source": "Claude Agent SDK",
+      "category": "智能体",
+      "kind": "版本",
+      "title": "Claude Agent SDK v0.2.190",
+      "publishedAt": "2026-12-04T20:32:18.000Z",
+      "url": "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.190"
+    },
+    {
+      "id": "e7551dee97c1f93891f0",
+      "sourceId": "google-research",
+      "source": "Google Research",
+      "category": "研究与模型",
+      "kind": "文章",
+      "title": "Commitment tuning: Training reasoning models without annotated rationales",
+      "publishedAt": "2026-12-04T16:05:00.000Z",
+      "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/"
     },
     {
       "id": "7dd96501f27b5a89d487",
@@ -402,6 +932,56 @@
       "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex"
     },
     {
+      "id": "2b43126f3da26b225f4a",
+      "sourceId": "google-adk",
+      "source": "Google ADK",
+      "category": "智能体",
+      "kind": "版本",
+      "title": "Google ADK v2.16.0",
+      "publishedAt": "2026-12-03T19:30:36.000Z",
+      "url": "https://github.com/google/adk-python/releases/tag/v2.16.0"
+    },
+    {
+      "id": "75e5dd0c4a7c72c11966",
+      "sourceId": "google-ai",
+      "source": "Google AI",
+      "category": "行业动态",
+      "kind": "文章",
+      "title": "Introducing mid-conversation instructions in the Gemini API",
+      "publishedAt": "2026-12-03T18:00:00.000Z",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
+    },
+    {
+      "id": "22baa50f955c7a086247",
+      "sourceId": "google-research",
+      "source": "Google Research",
+      "category": "研究与模型",
+      "kind": "文章",
+      "title": "Introducing MedGemma 2: Our most capable open model for health AI developers",
+      "publishedAt": "2026-12-03T17:11:00.000Z",
+      "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/"
+    },
+    {
+      "id": "d6b6a32a1b442e60a7d2",
+      "sourceId": "google-ai",
+      "source": "Google AI",
+      "category": "行业动态",
+      "kind": "文章",
+      "title": "The latest AI news we announced in November 2026",
+      "publishedAt": "2026-12-03T17:00:00.000Z",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/"
+    },
+    {
+      "id": "3a538bff38163b686dee",
+      "sourceId": "google-ai",
+      "source": "Google AI",
+      "category": "行业动态",
+      "kind": "文章",
+      "title": "3 Gemini holiday trends — and prompts to try",
+      "publishedAt": "2026-12-03T14:00:00.000Z",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/"
+    },
+    {
       "id": "945434b71ed25cba0649",
       "sourceId": "openai-news",
       "source": "OpenAI News",
@@ -410,6 +990,26 @@
       "title": "How we measure alignment",
       "publishedAt": "2026-12-03T12:00:00.000Z",
       "url": "https://openai.com/index/how-we-measure-alignment"
+    },
+    {
+      "id": "7b7c31d0b328c7d5bef3",
+      "sourceId": "qwen-models",
+      "source": "Qwen Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "Qwen4-35B-A3B-FP8",
+      "publishedAt": "2026-12-03T02:46:44.000Z",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8"
+    },
+    {
+      "id": "479aad624a0c93775df3",
+      "sourceId": "qwen-models",
+      "source": "Qwen Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "Qwen4-35B-A3B",
+      "publishedAt": "2026-12-03T02:45:46.000Z",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
     },
     {
       "id": "b29cd02dde08de0185eb",
@@ -442,6 +1042,16 @@
       "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual"
     },
     {
+      "id": "8e620789e86161d69165",
+      "sourceId": "browser-use",
+      "source": "Browser Use",
+      "category": "Browser Agent",
+      "kind": "版本",
+      "title": "Browser Use 1.0.11",
+      "publishedAt": "2026-12-02T14:40:52.000Z",
+      "url": "https://github.com/browser-use/browser-use/releases/tag/1.0.11"
+    },
+    {
       "id": "1e64b36b869d8d72f4a2",
       "sourceId": "openai-news",
       "source": "OpenAI News",
@@ -472,6 +1082,26 @@
       "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt"
     },
     {
+      "id": "f059aa0bec0fcff542c0",
+      "sourceId": "anthropic-news",
+      "source": "Anthropic News",
+      "category": "行业动态",
+      "kind": "文章",
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "publishedAt": "2026-12-02T00:00:00.000Z",
+      "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography"
+    },
+    {
+      "id": "5e20da20ee6193447f08",
+      "sourceId": "playwright",
+      "source": "Playwright",
+      "category": "Computer Use",
+      "kind": "版本",
+      "title": "Playwright v1.65.2",
+      "publishedAt": "2026-12-01T19:43:07.000Z",
+      "url": "https://github.com/microsoft/playwright/releases/tag/v1.65.2"
+    },
+    {
       "id": "6a125f19dfe50e2c8c82",
       "sourceId": "openai-agents",
       "source": "OpenAI Agents SDK",
@@ -492,6 +1122,26 @@
       "url": "https://github.com/huggingface/transformers/releases/tag/v5.25.0"
     },
     {
+      "id": "44bff40c9fe9a872e50f",
+      "sourceId": "deepmind-news",
+      "source": "Google DeepMind",
+      "category": "研究与模型",
+      "kind": "文章",
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "publishedAt": "2026-12-01T17:01:46.000Z",
+      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/"
+    },
+    {
+      "id": "8865f1872d6a4d13141e",
+      "sourceId": "deepmind-news",
+      "source": "Google DeepMind",
+      "category": "研究与模型",
+      "kind": "文章",
+      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+      "publishedAt": "2026-12-01T16:58:29.000Z",
+      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
+    },
+    {
       "id": "081351c8dbc95ac6515f",
       "sourceId": "langgraph",
       "source": "LangGraph",
@@ -500,6 +1150,16 @@
       "title": "LangGraph 1.2.25",
       "publishedAt": "2026-12-01T15:43:20.000Z",
       "url": "https://github.com/langchain-ai/langgraph/releases/tag/1.2.25"
+    },
+    {
+      "id": "0ad36c6af92e807c13f2",
+      "sourceId": "metr",
+      "source": "METR",
+      "category": "评测",
+      "kind": "文章",
+      "title": "Takeaways from practicing incident investigation",
+      "publishedAt": "2026-12-01T08:00:00.000Z",
+      "url": "https://metr.org/notes/2026-12-01-takeaways-from-practicing-incident-investigation/"
     },
     {
       "id": "10d2162787d225ebcdd5",
@@ -512,6 +1172,16 @@
       "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026"
     },
     {
+      "id": "1d9c27bcf31d58dcf0ef",
+      "sourceId": "google-research",
+      "source": "Google Research",
+      "category": "研究与模型",
+      "kind": "文章",
+      "title": "Bringing climate risk into focus with GenFocal",
+      "publishedAt": "2026-11-30T19:25:53.000Z",
+      "url": "https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal/"
+    },
+    {
       "id": "b9f9e32e694d9a37f7c2",
       "sourceId": "openai-agents",
       "source": "OpenAI Agents SDK",
@@ -520,6 +1190,16 @@
       "title": "OpenAI Agents SDK v0.26.1",
       "publishedAt": "2026-11-30T18:53:08.000Z",
       "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.26.1"
+    },
+    {
+      "id": "4fa80021a48c66145771",
+      "sourceId": "google-ai",
+      "source": "Google AI",
+      "category": "行业动态",
+      "kind": "文章",
+      "title": "How agents are reshaping software engineering",
+      "publishedAt": "2026-11-30T17:00:00.000Z",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/"
     },
     {
       "id": "d8ce1ccdf4ac4fcbf88f",
@@ -532,6 +1212,16 @@
       "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models"
     },
     {
+      "id": "a5b261eb143af56bd648",
+      "sourceId": "google-ai",
+      "source": "Google AI",
+      "category": "行业动态",
+      "kind": "文章",
+      "title": "We're rolling out a new model training control for Search Services History.",
+      "publishedAt": "2026-11-30T15:00:00.000Z",
+      "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/"
+    },
+    {
       "id": "6852b0c2f6764cdd54ca",
       "sourceId": "hugging-face",
       "source": "Hugging Face Blog",
@@ -542,6 +1232,16 @@
       "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland"
     },
     {
+      "id": "eb6b1e9433aa8a7ad9ca",
+      "sourceId": "metr",
+      "source": "METR",
+      "category": "评测",
+      "kind": "文章",
+      "title": "Measuring AI Uplift on a Fixed Research Task",
+      "publishedAt": "2026-11-30T08:00:00.000Z",
+      "url": "https://metr.org/notes/2026-11-30-measuring-ai-uplift-on-a-fixed-research-task/"
+    },
+    {
       "id": "c342853d324ffd162b14",
       "sourceId": "openai-news",
       "source": "OpenAI News",
@@ -550,6 +1250,16 @@
       "title": "Netomi unlocks the agentic web for the enterprise",
       "publishedAt": "2026-11-30T08:00:00.000Z",
       "url": "https://openai.com/business/customer-stories/netomi-2026"
+    },
+    {
+      "id": "78cd93dca491421f0f99",
+      "sourceId": "browser-use",
+      "source": "Browser Use",
+      "category": "Browser Agent",
+      "kind": "版本",
+      "title": "Browser Use 1.0.10",
+      "publishedAt": "2026-11-30T07:21:54.000Z",
+      "url": "https://github.com/browser-use/browser-use/releases/tag/1.0.10"
     },
     {
       "id": "edaed740a369273314dc",
@@ -572,6 +1282,16 @@
       "url": "https://huggingface.co/blog/video-trainium3"
     },
     {
+      "id": "bf23a7f447f411d8ee8d",
+      "sourceId": "browser-use",
+      "source": "Browser Use",
+      "category": "Browser Agent",
+      "kind": "版本",
+      "title": "Browser Use 1.0.9",
+      "publishedAt": "2026-11-26T22:45:43.000Z",
+      "url": "https://github.com/browser-use/browser-use/releases/tag/1.0.9"
+    },
+    {
       "id": "a734da9d3a1d876054f8",
       "sourceId": "hugging-face",
       "source": "Hugging Face Blog",
@@ -592,6 +1312,16 @@
       "url": "https://huggingface.co/blog/training-swarms"
     },
     {
+      "id": "c232ab95006f02e0b53c",
+      "sourceId": "google-research",
+      "source": "Google Research",
+      "category": "研究与模型",
+      "kind": "文章",
+      "title": "Verifiable Social Reasoning for LLM Assistants",
+      "publishedAt": "2026-11-25T17:10:27.000Z",
+      "url": "https://research.google/blog/verifiable-social-reasoning-for-llm-assistants/"
+    },
+    {
       "id": "a9bc069d7df2112171f7",
       "sourceId": "cloudflare-ai",
       "source": "Cloudflare AI",
@@ -600,6 +1330,26 @@
       "title": "Introducing Search for Agents",
       "publishedAt": "2026-11-25T14:00:00.000Z",
       "url": "https://blog.cloudflare.com/search-for-agents/"
+    },
+    {
+      "id": "06ffd4e36d917758653d",
+      "sourceId": "claude-agent-sdk",
+      "source": "Claude Agent SDK",
+      "category": "智能体",
+      "kind": "版本",
+      "title": "Claude Agent SDK v0.2.189",
+      "publishedAt": "2026-11-25T02:22:26.000Z",
+      "url": "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.189"
+    },
+    {
+      "id": "16f11be211a4bdda5000",
+      "sourceId": "google-adk",
+      "source": "Google ADK",
+      "category": "智能体",
+      "kind": "版本",
+      "title": "Google ADK v2.15.1",
+      "publishedAt": "2026-11-25T01:01:43.000Z",
+      "url": "https://github.com/google/adk-python/releases/tag/v2.15.1"
     },
     {
       "id": "df3be113c8aed13fbadf",
@@ -622,6 +1372,26 @@
       "url": "https://github.com/huggingface/transformers/releases/tag/v5.24.1"
     },
     {
+      "id": "0d108e7b71c406494d2f",
+      "sourceId": "google-ai",
+      "source": "Google AI",
+      "category": "行业动态",
+      "kind": "文章",
+      "title": "How Gemini is changing the game for Golden State's organization and fans.",
+      "publishedAt": "2026-11-24T16:00:00.000Z",
+      "url": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/"
+    },
+    {
+      "id": "10ef75306f1db512480f",
+      "sourceId": "deepmind-news",
+      "source": "Google DeepMind",
+      "category": "研究与模型",
+      "kind": "文章",
+      "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
+      "publishedAt": "2026-11-24T13:07:53.000Z",
+      "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/"
+    },
+    {
       "id": "ac2f786b30f6d45772c4",
       "sourceId": "openai-news",
       "source": "OpenAI News",
@@ -630,6 +1400,16 @@
       "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
       "publishedAt": "2026-11-24T13:00:00.000Z",
       "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities"
+    },
+    {
+      "id": "adeed8c7e5a9da3a52c1",
+      "sourceId": "metr",
+      "source": "METR",
+      "category": "评测",
+      "kind": "文章",
+      "title": "Interpreting a recent acceleration in pretraining loss",
+      "publishedAt": "2026-11-24T08:00:00.000Z",
+      "url": "https://metr.org/blog/2026-11-24-interpreting-a-recent-acceleration-in-pretraining-loss/"
     },
     {
       "id": "9566e4a73e7bad1a8e1a",
@@ -662,6 +1442,46 @@
       "url": "https://openai.com/business/customer-stories/ifood"
     },
     {
+      "id": "9bc3c9cea6bb8c2f4eba",
+      "sourceId": "claude-agent-sdk",
+      "source": "Claude Agent SDK",
+      "category": "智能体",
+      "kind": "版本",
+      "title": "Claude Agent SDK v0.2.188",
+      "publishedAt": "2026-11-23T22:27:52.000Z",
+      "url": "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.188"
+    },
+    {
+      "id": "990f58ceeb055fd185ae",
+      "sourceId": "google-research",
+      "source": "Google Research",
+      "category": "研究与模型",
+      "kind": "文章",
+      "title": "Supercharging transformer residual connections",
+      "publishedAt": "2026-11-23T17:21:12.000Z",
+      "url": "https://research.google/blog/supercharging-transformer-residual-connections/"
+    },
+    {
+      "id": "d6fdac3c20f42b84f430",
+      "sourceId": "google-ai",
+      "source": "Google AI",
+      "category": "行业动态",
+      "kind": "文章",
+      "title": "A more tailored Google Search that’s uniquely yours",
+      "publishedAt": "2026-11-23T17:00:00.000Z",
+      "url": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/"
+    },
+    {
+      "id": "3ffa5c39e01e3431aafb",
+      "sourceId": "deepmind-news",
+      "source": "Google DeepMind",
+      "category": "研究与模型",
+      "kind": "文章",
+      "title": "Finding faster quantum algorithms with agents and formal verification",
+      "publishedAt": "2026-11-23T16:59:40.000Z",
+      "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/"
+    },
+    {
       "id": "10878202550bbbf922d1",
       "sourceId": "openai-news",
       "source": "OpenAI News",
@@ -682,6 +1502,16 @@
       "url": "https://huggingface.co/blog/agentic-evals"
     },
     {
+      "id": "b96d8738b446b8e65c96",
+      "sourceId": "browser-use",
+      "source": "Browser Use",
+      "category": "Browser Agent",
+      "kind": "版本",
+      "title": "Browser Use 1.0.8",
+      "publishedAt": "2026-11-22T03:30:41.000Z",
+      "url": "https://github.com/browser-use/browser-use/releases/tag/1.0.8"
+    },
+    {
       "id": "1a10f1676d46fc01a909",
       "sourceId": "openai-news",
       "source": "OpenAI News",
@@ -700,6 +1530,46 @@
       "title": "Transformers v5.24.0",
       "publishedAt": "2026-11-21T12:28:26.000Z",
       "url": "https://github.com/huggingface/transformers/releases/tag/v5.24.0"
+    },
+    {
+      "id": "536d4386c711aad48fdf",
+      "sourceId": "google-research",
+      "source": "Google Research",
+      "category": "研究与模型",
+      "kind": "文章",
+      "title": "How Google Duplex evolved to also call businesses for you in Gemini",
+      "publishedAt": "2026-11-20T23:30:30.000Z",
+      "url": "https://research.google/blog/how-google-duplex-evolved-to-also-call-businesses-for-you-in-gemini/"
+    },
+    {
+      "id": "c56412d8f0fe51bfc1f5",
+      "sourceId": "claude-agent-sdk",
+      "source": "Claude Agent SDK",
+      "category": "智能体",
+      "kind": "版本",
+      "title": "Claude Agent SDK v0.2.187",
+      "publishedAt": "2026-11-20T23:28:33.000Z",
+      "url": "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.187"
+    },
+    {
+      "id": "bcc8aaece61f84753adf",
+      "sourceId": "browser-use",
+      "source": "Browser Use",
+      "category": "Browser Agent",
+      "kind": "版本",
+      "title": "Browser Use 1.0.7",
+      "publishedAt": "2026-11-20T20:01:20.000Z",
+      "url": "https://github.com/browser-use/browser-use/releases/tag/1.0.7"
+    },
+    {
+      "id": "a88505e29e2a65c37009",
+      "sourceId": "metr",
+      "source": "METR",
+      "category": "评测",
+      "kind": "文章",
+      "title": "AI R&D-relevant model capabilities are improving rapidly and are getting harder to measure",
+      "publishedAt": "2026-11-20T08:00:00.000Z",
+      "url": "https://metr.org/blog/2026-11-20-q4-2026-capability-update/"
     },
     {
       "id": "5b1f005070cf37dad453",
@@ -752,6 +1622,66 @@
       "url": "https://openai.com/index/introducing-medchembench"
     },
     {
+      "id": "fd109fdc361c3cd3d582",
+      "sourceId": "anthropic-news",
+      "source": "Anthropic News",
+      "category": "行业动态",
+      "kind": "文章",
+      "title": "Anthropic announces closing of initial public offering",
+      "publishedAt": "2026-11-20T00:00:00.000Z",
+      "url": "https://www.anthropic.com/news/ipo-close"
+    },
+    {
+      "id": "b567dafa4beaa81d4140",
+      "sourceId": "claude-agent-sdk",
+      "source": "Claude Agent SDK",
+      "category": "智能体",
+      "kind": "版本",
+      "title": "Claude Agent SDK v0.2.186",
+      "publishedAt": "2026-11-19T23:01:53.000Z",
+      "url": "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.186"
+    },
+    {
+      "id": "230d7e70e475f7aad0b7",
+      "sourceId": "google-adk",
+      "source": "Google ADK",
+      "category": "智能体",
+      "kind": "版本",
+      "title": "Google ADK v2.15.0",
+      "publishedAt": "2026-11-19T22:59:36.000Z",
+      "url": "https://github.com/google/adk-python/releases/tag/v2.15.0"
+    },
+    {
+      "id": "888f64c038855a1ce01a",
+      "sourceId": "google-research",
+      "source": "Google Research",
+      "category": "研究与模型",
+      "kind": "文章",
+      "title": "A game you cannot win unless you have a quantum computer",
+      "publishedAt": "2026-11-19T20:03:00.000Z",
+      "url": "https://research.google/blog/a-game-you-cannot-win-unless-you-have-a-quantum-computer/"
+    },
+    {
+      "id": "1b3aafed7dd5d45c6822",
+      "sourceId": "google-ai",
+      "source": "Google AI",
+      "category": "行业动态",
+      "kind": "文章",
+      "title": "Introducing Tool Retrieval in the Gemini API",
+      "publishedAt": "2026-11-19T18:00:00.000Z",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/"
+    },
+    {
+      "id": "d47c74f9a7ce43a8bb22",
+      "sourceId": "google-ai",
+      "source": "Google AI",
+      "category": "行业动态",
+      "kind": "文章",
+      "title": "Walter Isaacson on curiosity and creativity in the AI age.",
+      "publishedAt": "2026-11-19T17:00:00.000Z",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/dialogues-walter-isaacson/"
+    },
+    {
       "id": "9342dbf934e428aa00c1",
       "sourceId": "openai-news",
       "source": "OpenAI News",
@@ -760,6 +1690,16 @@
       "title": "How OpenAI’s Performance Factory keeps ChatGPT fast",
       "publishedAt": "2026-11-19T08:00:00.000Z",
       "url": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast"
+    },
+    {
+      "id": "7fa60a4f02eb5f8f6c7b",
+      "sourceId": "claude-agent-sdk",
+      "source": "Claude Agent SDK",
+      "category": "智能体",
+      "kind": "版本",
+      "title": "Claude Agent SDK v0.2.185",
+      "publishedAt": "2026-11-19T02:13:09.000Z",
+      "url": "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.185"
     },
     {
       "id": "82fe289fe466dcc1d4f7",
@@ -782,6 +1722,26 @@
       "url": "https://blog.cloudflare.com/open-clairic/"
     },
     {
+      "id": "038b605491b0a4a8e082",
+      "sourceId": "deepmind-news",
+      "source": "Google DeepMind",
+      "category": "研究与模型",
+      "kind": "文章",
+      "title": "Introducing Gemini 4 Live & Gemini 4 Live Translate",
+      "publishedAt": "2026-11-18T21:35:43.000Z",
+      "url": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/"
+    },
+    {
+      "id": "95da0fde7d56c751139e",
+      "sourceId": "deepmind-news",
+      "source": "Google DeepMind",
+      "category": "研究与模型",
+      "kind": "文章",
+      "title": "Introducing Gemini 4 Neon",
+      "publishedAt": "2026-11-18T21:35:43.000Z",
+      "url": "https://deepmind.google/blog/introducing-gemini-4-neon/"
+    },
+    {
       "id": "f0b81ce3c14612880642",
       "sourceId": "hugging-face",
       "source": "Hugging Face Blog",
@@ -800,6 +1760,36 @@
       "title": "Why your fine-tuning job takes longer than the FLOPs say",
       "publishedAt": "2026-11-18T18:53:43.000Z",
       "url": "https://huggingface.co/blog/Dharma-AI/predicting-fine-tuning-time"
+    },
+    {
+      "id": "cac57b5217ba2caa29c8",
+      "sourceId": "deepmind-news",
+      "source": "Google DeepMind",
+      "category": "研究与模型",
+      "kind": "文章",
+      "title": "Genie 4 is now available",
+      "publishedAt": "2026-11-18T18:13:42.000Z",
+      "url": "https://deepmind.google/blog/genie-4-is-now-available/"
+    },
+    {
+      "id": "00a064e6720eae62fd0b",
+      "sourceId": "google-ai",
+      "source": "Google AI",
+      "category": "行业动态",
+      "kind": "文章",
+      "title": "The Gemini app is now available on lower-memory Android devices.",
+      "publishedAt": "2026-11-18T17:00:00.000Z",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/"
+    },
+    {
+      "id": "daa05ce902c1b304dadc",
+      "sourceId": "mistral-models",
+      "source": "Mistral Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "Mistral-Multimodal-Embed-1B",
+      "publishedAt": "2026-11-18T10:39:58.000Z",
+      "url": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B"
     },
     {
       "id": "53d809d7420a3923e8ba",
@@ -840,6 +1830,16 @@
       "title": "Managing frontier AI risk: From training to deployment",
       "publishedAt": "2026-11-18T06:00:00.000Z",
       "url": "https://openai.com/index/managing-frontier-ai-risk"
+    },
+    {
+      "id": "88b128b9390e6aaa04f6",
+      "sourceId": "claude-agent-sdk",
+      "source": "Claude Agent SDK",
+      "category": "智能体",
+      "kind": "版本",
+      "title": "Claude Agent SDK v0.2.184",
+      "publishedAt": "2026-11-18T00:30:56.000Z",
+      "url": "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.184"
     },
     {
       "id": "395eb2f50bbc7a2cf6a2",
@@ -892,6 +1892,16 @@
       "url": "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership"
     },
     {
+      "id": "e308a84a77ae00d83193",
+      "sourceId": "anthropic-news",
+      "source": "Anthropic News",
+      "category": "行业动态",
+      "kind": "文章",
+      "title": "Anthropic prices initial public offering",
+      "publishedAt": "2026-11-18T00:00:00.000Z",
+      "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering"
+    },
+    {
       "id": "8f6af8c44a4a1bfb5de3",
       "sourceId": "openai-news",
       "source": "OpenAI News",
@@ -900,6 +1910,16 @@
       "title": "Introducing GPT-6.2 Astra and Sol",
       "publishedAt": "2026-11-17T17:45:00.000Z",
       "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol"
+    },
+    {
+      "id": "b451aff394adbb427d3a",
+      "sourceId": "google-ai",
+      "source": "Google AI",
+      "category": "行业动态",
+      "kind": "文章",
+      "title": "Put Gemini to work for you",
+      "publishedAt": "2026-11-17T17:00:00.000Z",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/"
     },
     {
       "id": "3047d7657748ea760feb",
@@ -942,6 +1962,16 @@
       "url": "https://github.com/vllm-project/vllm/releases/tag/v0.34.0"
     },
     {
+      "id": "eace29d2efd34712a7f4",
+      "sourceId": "claude-agent-sdk",
+      "source": "Claude Agent SDK",
+      "category": "智能体",
+      "kind": "版本",
+      "title": "Claude Agent SDK v0.2.183",
+      "publishedAt": "2026-11-16T23:06:15.000Z",
+      "url": "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.183"
+    },
+    {
       "id": "2d7a5d6b20fff3cd431e",
       "sourceId": "openai-news",
       "source": "OpenAI News",
@@ -960,6 +1990,16 @@
       "title": "Science at the Frontier: How scientists use ChatGPT",
       "publishedAt": "2026-11-16T12:00:00.000Z",
       "url": "https://openai.com/index/science-at-the-frontier"
+    },
+    {
+      "id": "7c5aa5fe8b0fe81e7af0",
+      "sourceId": "metr",
+      "source": "METR",
+      "category": "评测",
+      "kind": "文章",
+      "title": "Measuring alignment eval tells",
+      "publishedAt": "2026-11-16T08:00:00.000Z",
+      "url": "https://metr.org/notes/2026-11-16-measuring-alignment-eval-tells/"
     },
     {
       "id": "21b4758ab52123ac78ff",
@@ -982,6 +2022,16 @@
       "url": "https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare"
     },
     {
+      "id": "244bc6a7baca1b2fec96",
+      "sourceId": "browser-use",
+      "source": "Browser Use",
+      "category": "Browser Agent",
+      "kind": "版本",
+      "title": "Browser Use 1.0.6",
+      "publishedAt": "2026-11-16T00:51:24.000Z",
+      "url": "https://github.com/browser-use/browser-use/releases/tag/1.0.6"
+    },
+    {
       "id": "8ec21efa2c62273428cb",
       "sourceId": "hugging-face",
       "source": "Hugging Face Blog",
@@ -1000,6 +2050,56 @@
       "title": "A step toward defining the Standard Model on a lattice",
       "publishedAt": "2026-11-15T22:00:01.000Z",
       "url": "https://openai.com/index/step-toward-defining-the-standard-model"
+    },
+    {
+      "id": "aae110ce0c9cb5e92199",
+      "sourceId": "browser-use",
+      "source": "Browser Use",
+      "category": "Browser Agent",
+      "kind": "版本",
+      "title": "Browser Use 1.0.5",
+      "publishedAt": "2026-11-14T08:24:22.000Z",
+      "url": "https://github.com/browser-use/browser-use/releases/tag/1.0.5"
+    },
+    {
+      "id": "d1bcbccd3ba832570098",
+      "sourceId": "playwright",
+      "source": "Playwright",
+      "category": "Computer Use",
+      "kind": "版本",
+      "title": "Playwright v1.65.1",
+      "publishedAt": "2026-11-13T21:46:58.000Z",
+      "url": "https://github.com/microsoft/playwright/releases/tag/v1.65.1"
+    },
+    {
+      "id": "91490ca0fb8397562c17",
+      "sourceId": "claude-agent-sdk",
+      "source": "Claude Agent SDK",
+      "category": "智能体",
+      "kind": "版本",
+      "title": "Claude Agent SDK v0.2.182",
+      "publishedAt": "2026-11-13T21:44:32.000Z",
+      "url": "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.182"
+    },
+    {
+      "id": "a3b62df9f23e2d53aec1",
+      "sourceId": "browser-use",
+      "source": "Browser Use",
+      "category": "Browser Agent",
+      "kind": "版本",
+      "title": "Browser Use 1.0.4",
+      "publishedAt": "2026-11-13T20:50:13.000Z",
+      "url": "https://github.com/browser-use/browser-use/releases/tag/1.0.4"
+    },
+    {
+      "id": "bea6f68aca51de60ac08",
+      "sourceId": "google-research",
+      "source": "Google Research",
+      "category": "研究与模型",
+      "kind": "文章",
+      "title": "Advancing science & engineering with Antigravity’s /teamwork",
+      "publishedAt": "2026-11-13T20:47:18.000Z",
+      "url": "https://research.google/blog/advancing-science-engineering-with-antigravitys-teamwork-feature/"
     },
     {
       "id": "7d4d71d056da02862d0b",
@@ -1022,6 +2122,26 @@
       "url": "https://github.com/huggingface/transformers/releases/tag/v5.23.0"
     },
     {
+      "id": "f53e953e53520ae1eafd",
+      "sourceId": "claude-agent-sdk",
+      "source": "Claude Agent SDK",
+      "category": "智能体",
+      "kind": "版本",
+      "title": "Claude Agent SDK v0.2.181",
+      "publishedAt": "2026-11-12T23:11:10.000Z",
+      "url": "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.181"
+    },
+    {
+      "id": "c3059e05e75e3c250c5d",
+      "sourceId": "google-adk",
+      "source": "Google ADK",
+      "category": "智能体",
+      "kind": "版本",
+      "title": "Google ADK v2.14.1",
+      "publishedAt": "2026-11-12T21:30:11.000Z",
+      "url": "https://github.com/google/adk-python/releases/tag/v2.14.1"
+    },
+    {
       "id": "84ec87286cb35a64f463",
       "sourceId": "hugging-face",
       "source": "Hugging Face Blog",
@@ -1030,6 +2150,26 @@
       "title": "LLMON: An LLM-Native Markup Language, now in Granite 4.1 3B and 8B",
       "publishedAt": "2026-11-12T19:07:35.000Z",
       "url": "https://huggingface.co/blog/ibm-granite/llmon-an-llm-native-markup-language-now-in-granite"
+    },
+    {
+      "id": "c7a410ad3b8628097c72",
+      "sourceId": "deepmind-news",
+      "source": "Google DeepMind",
+      "category": "研究与模型",
+      "kind": "文章",
+      "title": "Introducing Gemini 4 Hydrogen",
+      "publishedAt": "2026-11-12T18:00:50.000Z",
+      "url": "https://deepmind.google/blog/introducing-gemini-4-hydrogen/"
+    },
+    {
+      "id": "6c692ff74ed43d907daa",
+      "sourceId": "browser-use",
+      "source": "Browser Use",
+      "category": "Browser Agent",
+      "kind": "版本",
+      "title": "Browser Use 1.0.3",
+      "publishedAt": "2026-11-12T16:52:54.000Z",
+      "url": "https://github.com/browser-use/browser-use/releases/tag/1.0.3"
     },
     {
       "id": "b9840fd67063a36a400d",
@@ -1092,6 +2232,26 @@
       "url": "https://openai.com/index/gilbert-tobin-sam-nickless"
     },
     {
+      "id": "0f5c21881c737acb9dc8",
+      "sourceId": "google-research",
+      "source": "Google Research",
+      "category": "研究与模型",
+      "kind": "文章",
+      "title": "Using wearables to enable cardiovascular-kidney-metabolic (CKM) risk profiling for personalized coaching",
+      "publishedAt": "2026-11-11T19:54:00.000Z",
+      "url": "https://research.google/blog/using-wearables-to-enable-cardiovascular-kidney-metabolic-ckm-risk-profiling-for-personalized-coaching/"
+    },
+    {
+      "id": "833534b672b8daa32ace",
+      "sourceId": "deepmind-news",
+      "source": "Google DeepMind",
+      "category": "研究与模型",
+      "kind": "文章",
+      "title": "AlphaGenome 2: Deciphering how cells read DNA to better understand disease",
+      "publishedAt": "2026-11-11T15:00:15.000Z",
+      "url": "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/"
+    },
+    {
       "id": "ac94b61a25ade5edbf71",
       "sourceId": "openai-news",
       "source": "OpenAI News",
@@ -1110,6 +2270,16 @@
       "title": "BotPsy: On-Device Personal Assistant with a Sub-Billion-Parameter Agentic Language Model",
       "publishedAt": "2026-11-11T05:01:16.000Z",
       "url": "https://huggingface.co/blog/qvac/botpsy"
+    },
+    {
+      "id": "1be5cb53348df56b1178",
+      "sourceId": "browser-use",
+      "source": "Browser Use",
+      "category": "Browser Agent",
+      "kind": "版本",
+      "title": "Browser Use 1.0.2",
+      "publishedAt": "2026-11-11T04:00:00.000Z",
+      "url": "https://github.com/browser-use/browser-use/releases/tag/1.0.2"
     },
     {
       "id": "11568aa8dfcf9a3c0750",
@@ -1132,6 +2302,26 @@
       "url": "https://openai.com/index/jiostar-vijay-seshadri"
     },
     {
+      "id": "6d8eb3bcd497222db158",
+      "sourceId": "deepmind-news",
+      "source": "Google DeepMind",
+      "category": "研究与模型",
+      "kind": "文章",
+      "title": "Gemini 4 Carbon is now available",
+      "publishedAt": "2026-11-10T16:03:47.000Z",
+      "url": "https://deepmind.google/blog/gemini-4-carbon-is-now-available/"
+    },
+    {
+      "id": "f321c904268bcef29356",
+      "sourceId": "deepmind-news",
+      "source": "Google DeepMind",
+      "category": "研究与模型",
+      "kind": "文章",
+      "title": "Introducing AlphaProof Code: a breakthrough in verifying complex software at depth",
+      "publishedAt": "2026-11-10T12:02:28.000Z",
+      "url": "https://deepmind.google/blog/introducing-alphaproof-code/"
+    },
+    {
       "id": "0f0020abcf733229d29f",
       "sourceId": "openai-news",
       "source": "OpenAI News",
@@ -1140,6 +2330,16 @@
       "title": "Helping caregivers use AI in everyday life",
       "publishedAt": "2026-11-10T12:00:00.000Z",
       "url": "https://openai.com/index/helping-caregivers-use-ai-in-everyday-life"
+    },
+    {
+      "id": "d0f9bf46fa9dba7cc8ef",
+      "sourceId": "deepmind-news",
+      "source": "Google DeepMind",
+      "category": "研究与模型",
+      "kind": "文章",
+      "title": "Opening the datasets behind our AI weather models",
+      "publishedAt": "2026-11-10T11:13:04.000Z",
+      "url": "https://deepmind.google/blog/opening-the-datasets-behind-our-ai-weather-models/"
     },
     {
       "id": "991ad48e8559b2fefa9f",
@@ -1192,6 +2392,46 @@
       "url": "https://huggingface.co/blog/hub-gcp-marketplace"
     },
     {
+      "id": "84757a8b6e04ab0dc5be",
+      "sourceId": "anthropic-news",
+      "source": "Anthropic News",
+      "category": "行业动态",
+      "kind": "文章",
+      "title": "Anthropic launches roadshow for proposed initial public offering",
+      "publishedAt": "2026-11-10T00:00:00.000Z",
+      "url": "https://www.anthropic.com/news/roadshow-launch"
+    },
+    {
+      "id": "2dcdb6cee137def0a3a6",
+      "sourceId": "google-research",
+      "source": "Google Research",
+      "category": "研究与模型",
+      "kind": "文章",
+      "title": "Exploring the world's languages with Language Explorer",
+      "publishedAt": "2026-11-09T20:29:39.000Z",
+      "url": "https://research.google/blog/exploring-the-worlds-languages-with-language-explorer/"
+    },
+    {
+      "id": "c502274f9d9a45db2de9",
+      "sourceId": "claude-agent-sdk",
+      "source": "Claude Agent SDK",
+      "category": "智能体",
+      "kind": "版本",
+      "title": "Claude Agent SDK v0.2.180",
+      "publishedAt": "2026-11-09T20:09:14.000Z",
+      "url": "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.180"
+    },
+    {
+      "id": "8827aad4505e69ef98eb",
+      "sourceId": "deepmind-news",
+      "source": "Google DeepMind",
+      "category": "研究与模型",
+      "kind": "文章",
+      "title": "Gemini Robotics 2.5 accelerates real-world general dexterity",
+      "publishedAt": "2026-11-09T19:51:47.000Z",
+      "url": "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/"
+    },
+    {
       "id": "caa9073cefb43725f1a5",
       "sourceId": "openai-news",
       "source": "OpenAI News",
@@ -1222,6 +2462,16 @@
       "url": "https://huggingface.co/blog/amazon/higher-order-pruning-experts"
     },
     {
+      "id": "da926221605b541f9502",
+      "sourceId": "metr",
+      "source": "METR",
+      "category": "评测",
+      "kind": "文章",
+      "title": "Summary of METR's predeployment evaluation of Claude Mythos 5.2",
+      "publishedAt": "2026-11-09T08:00:00.000Z",
+      "url": "https://metr.org/blog/2026-11-09-claude-mythos-5-2/"
+    },
+    {
       "id": "02e9abf47eaf3fa01f98",
       "sourceId": "openai-news",
       "source": "OpenAI News",
@@ -1230,6 +2480,26 @@
       "title": "CodeRabbit scales agentic software development and ships 20x more",
       "publishedAt": "2026-11-09T08:00:00.000Z",
       "url": "https://openai.com/index/coderabbit-codex-daybreak"
+    },
+    {
+      "id": "02be4a11c1b8f44b2214",
+      "sourceId": "google-adk",
+      "source": "Google ADK",
+      "category": "智能体",
+      "kind": "版本",
+      "title": "Google ADK v2.14.0",
+      "publishedAt": "2026-11-07T00:58:18.000Z",
+      "url": "https://github.com/google/adk-python/releases/tag/v2.14.0"
+    },
+    {
+      "id": "973433b4b88c1f008d87",
+      "sourceId": "claude-agent-sdk",
+      "source": "Claude Agent SDK",
+      "category": "智能体",
+      "kind": "版本",
+      "title": "Claude Agent SDK v0.2.179",
+      "publishedAt": "2026-11-06T17:57:35.000Z",
+      "url": "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.179"
     },
     {
       "id": "878fd3793321c4bbb74a",
@@ -1272,6 +2542,26 @@
       "url": "https://openai.com/index/cultfit-builds-with-codex"
     },
     {
+      "id": "5750753d8910b463dac7",
+      "sourceId": "playwright",
+      "source": "Playwright",
+      "category": "Computer Use",
+      "kind": "版本",
+      "title": "Playwright v1.65.0",
+      "publishedAt": "2026-11-05T18:25:45.000Z",
+      "url": "https://github.com/microsoft/playwright/releases/tag/v1.65.0"
+    },
+    {
+      "id": "f09d7876c1e95fcaa2b6",
+      "sourceId": "deepmind-news",
+      "source": "Google DeepMind",
+      "category": "研究与模型",
+      "kind": "文章",
+      "title": "Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips",
+      "publishedAt": "2026-11-05T17:05:16.000Z",
+      "url": "https://deepmind.google/blog/gemini-omni-12-flash-fast-and-cost-effective-with-longer-clips/"
+    },
+    {
       "id": "7303cf34c367e5457bd8",
       "sourceId": "cloudflare-ai",
       "source": "Cloudflare AI",
@@ -1292,6 +2582,16 @@
       "url": "https://openai.com/index/australian-universities-ai-native-graduates"
     },
     {
+      "id": "6e85f4370dc45c55fcb9",
+      "sourceId": "google-research",
+      "source": "Google Research",
+      "category": "研究与模型",
+      "kind": "文章",
+      "title": "Detecting signs of hypertension using wearable sensors",
+      "publishedAt": "2026-11-05T16:01:08.000Z",
+      "url": "https://research.google/blog/detecting-signs-of-hypertension-using-wearable-sensors/"
+    },
+    {
       "id": "14e90e72d3401ddf817f",
       "sourceId": "openai-news",
       "source": "OpenAI News",
@@ -1300,6 +2600,26 @@
       "title": "GPT‑6 Cyber: Advancing the frontier of aligned cybersecurity agents",
       "publishedAt": "2026-11-05T09:00:00.000Z",
       "url": "https://openai.com/index/introducing-gpt-6-cyber"
+    },
+    {
+      "id": "4d8d334a13b7d79187db",
+      "sourceId": "metr",
+      "source": "METR",
+      "category": "评测",
+      "kind": "文章",
+      "title": "Independent Assessment of AI R&D Acceleration at Anthropic in October 2026",
+      "publishedAt": "2026-11-05T08:00:00.000Z",
+      "url": "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/"
+    },
+    {
+      "id": "fadf280ba51b041478e1",
+      "sourceId": "metr",
+      "source": "METR",
+      "category": "评测",
+      "kind": "文章",
+      "title": "Review of the \"Risks from automated R&D\" section in Anthropic's Risk Report (August 2026)",
+      "publishedAt": "2026-11-05T08:00:00.000Z",
+      "url": "https://metr.org/blog/2026-11-05-rd-section-anthropic-risk-report-august-2026-review/"
     },
     {
       "id": "25fa4dd18ec78a48a923",
@@ -1332,6 +2652,16 @@
       "url": "https://openai.com/index/franklin-templeton"
     },
     {
+      "id": "09c40cbdb75966e0dccf",
+      "sourceId": "google-research",
+      "source": "Google Research",
+      "category": "研究与模型",
+      "kind": "文章",
+      "title": "Agile Deliberation: How AI helps humans define the gray areas",
+      "publishedAt": "2026-11-04T18:07:05.000Z",
+      "url": "https://research.google/blog/agile-deliberation-how-ai-helps-humans-define-the-gray-areas/"
+    },
+    {
       "id": "32d4e91d243ef07f0795",
       "sourceId": "hugging-face",
       "source": "Hugging Face Blog",
@@ -1362,6 +2692,16 @@
       "url": "https://blog.cloudflare.com/personal-agents-visibility-control/"
     },
     {
+      "id": "3fefd054e6f8e473b06a",
+      "sourceId": "claude-agent-sdk",
+      "source": "Claude Agent SDK",
+      "category": "智能体",
+      "kind": "版本",
+      "title": "Claude Agent SDK v0.2.178",
+      "publishedAt": "2026-11-04T00:54:29.000Z",
+      "url": "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.178"
+    },
+    {
       "id": "981785a01550309d0739",
       "sourceId": "openai-news",
       "source": "OpenAI News",
@@ -1370,6 +2710,16 @@
       "title": "DevRev delivers autonomous self-service with GPT-6.1 Sol",
       "publishedAt": "2026-11-04T00:00:00.000Z",
       "url": "https://openai.com/index/devrev-enterprise-self-service"
+    },
+    {
+      "id": "da38bc697163569b3434",
+      "sourceId": "deepmind-news",
+      "source": "Google DeepMind",
+      "category": "研究与模型",
+      "kind": "文章",
+      "title": "Agentic cheminformatics with Google Antigravity",
+      "publishedAt": "2026-11-03T17:01:49.000Z",
+      "url": "https://deepmind.google/blog/agentic-cheminformatics-with-google-antigravity/"
     },
     {
       "id": "4d3938441f216409a8f1",
@@ -1430,6 +2780,16 @@
       "title": "Qodo builds context into AI code review with Codex",
       "publishedAt": "2026-11-02T00:00:00.000Z",
       "url": "https://openai.com/index/qodo-codex-plugin"
+    },
+    {
+      "id": "1b296d8bb115085d301f",
+      "sourceId": "deepmind-news",
+      "source": "Google DeepMind",
+      "category": "研究与模型",
+      "kind": "文章",
+      "title": "Speeding up planning decisions with AI",
+      "publishedAt": "2026-10-30T14:18:30.000Z",
+      "url": "https://deepmind.google/blog/speeding-up-planning-decisions-with-ai/"
     },
     {
       "id": "75a20b079e3b9559a8e8",
@@ -1510,16 +2870,6 @@
       "title": "Transformers v5.21.1",
       "publishedAt": "2026-10-29T08:35:02.000Z",
       "url": "https://github.com/huggingface/transformers/releases/tag/v5.21.1"
-    },
-    {
-      "id": "d948735545c20cf30721",
-      "sourceId": "openai-news",
-      "source": "OpenAI News",
-      "category": "行业动态",
-      "kind": "文章",
-      "title": "How Ropes & Gray is developing AI for transactional diligence",
-      "publishedAt": "2026-10-29T07:00:00.000Z",
-      "url": "https://openai.com/index/ropes-gray-ai-diligence"
     }
   ]
 }
