@@ -3,17 +3,18 @@ import Link from 'next/link';
 import ModelNavigation from './navigation';
 import './globals.css';
 import './models.css';
+import './agi.css';
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://agi.youngjunning.com'),
-  title: { default: '模型宇宙 | 俊宁', template: '%s | 模型宇宙' },
-  description: '按能力、任务与部署约束浏览模型资料快照，并回到原始来源核对。',
+  title: { default: 'AGI 地图 | 俊宁', template: '%s | AGI 地图' },
+  description: '沿模型能力、Agent 系统、评测证据与运行基础观察 AGI 的工程进展。',
   openGraph: {
     type: 'website',
     locale: 'zh_CN',
-    siteName: '模型宇宙',
-    title: '模型宇宙 | 俊宁',
-    description: '按能力、任务与部署约束浏览模型资料快照。',
+    siteName: 'AGI 地图',
+    title: 'AGI 地图 | 俊宁',
+    description: '沿模型能力、Agent 系统、评测证据与运行基础观察 AGI 的工程进展。',
   },
 };
 
@@ -21,16 +22,16 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return <html lang="zh-CN"><body><div className="model-site">
     <a className="model-skip" href="#model-main">跳到正文</a>
     <header className="model-site-header">
-      <Link className="model-site-brand" href="/" aria-label="模型宇宙首页">
+      <Link className="model-site-brand" href="/" aria-label="AGI 地图首页">
         <span className="model-site-mark" aria-hidden="true"><i /><i /><i /></span>
-        <span><strong>模型宇宙</strong><small>MODEL ATLAS</small></span>
+        <span><strong>AGI 地图</strong><small>RESEARCH · SYSTEMS</small></span>
       </Link>
       <ModelNavigation />
       <a className="model-site-back" href="https://youngjunning.com/">俊宁主页 <span aria-hidden="true">↗</span></a>
     </header>
     {children}
     <footer className="model-site-footer">
-      <span>MODEL ATLAS · 按任务与约束追踪模型前沿</span>
+      <span>AGI 地图 · 按任务与证据观察智能系统</span>
       <div><a href="#model-main">返回顶部 ↑</a><a href="https://youngjunning.com/">俊宁主页 ↗</a></div>
     </footer>
   </div></body></html>;

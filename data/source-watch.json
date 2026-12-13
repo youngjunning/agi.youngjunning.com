@@ -1,0 +1,7 @@
+[
+  { "id": "openai-agents", "category": "智能体", "name": "OpenAI Agents SDK", "repository": "openai/openai-agents-python" },
+  { "id": "langgraph", "category": "智能体", "name": "LangGraph", "repository": "langchain-ai/langgraph" },
+  { "id": "transformers", "category": "模型工具", "name": "Transformers", "repository": "huggingface/transformers" },
+  { "id": "vllm", "category": "推理系统", "name": "vLLM", "repository": "vllm-project/vllm" },
+  { "id": "lm-evaluation-harness", "category": "评测", "name": "LM Evaluation Harness", "repository": "EleutherAI/lm-evaluation-harness" }
+]

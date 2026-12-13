@@ -6,7 +6,9 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "scan:sources": "node scripts/scan-sources.mjs",
+    "test:scan": "node --test scripts/scan-sources.test.mjs"
   },
   "dependencies": {
     "lucide-react": "1.66.0",
