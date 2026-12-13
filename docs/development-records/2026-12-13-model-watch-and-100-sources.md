@@ -8,8 +8,8 @@
 - 实现：`data/feed-sources.json`、`scripts/scan-feed.mjs`、`scripts/scan-models.mjs`、`data/feed.json`、`data/model-catalog.json`、`/models`、`/models/catalog`、每日 Actions 工作流。
 - 初验：模型扫描 28/28 组织成功，生成 244 条最近 180 天扫描到的仓库；信息流扫描生成 487 条最近 45 天动态。对瞬时网络失败增加一次重试后，重复扫描达到 100/100 来源成功且数据文件无变化。历史保留修正后 20 项扫描测试、TypeScript 检查、生产构建、diff 检查通过；模型扫描重复执行无数据变化。
 - 评审：默认 CLI 经本机 Ollama 转发两次遇 502；本次命令临时改用官方端点后评审运行成功，第一轮发现成功扫描会丢失 180 天内旧仓库，已修复；第二轮发现新目录页遗漏于显式站点地图，已补入；第三轮未发现待修复缺陷。全局 CLI 配置未改动。
-- 预发：未验证。
+- 预发：GitHub PR #4 的 Vercel Preview 部署 `dpl_7JbF3NM6AbeUBUpaaxUBVtcK4URJ` 为 Ready；通过 Vercel CLI 的受保护页面回读，`/updates` 显示 100 来源，`/models` 与 `/models/catalog` 显示 244 个仓库，`/sitemap.xml` 包含目录页，均返回 HTTP 200。
 - 发布：未发生。
 - 留观：待在 GitHub Actions 手动运行并核对自动提交与 Vercel 部署。
-- 业务回读：本地快照与静态构建已验证，线上页面未验证。
-- 下一步：复测暂时失败来源、页面、独立评审与 GitHub/Vercel 交付。
+- 业务回读：预发静态页面已回读；生产域名及每日 GitHub Actions 待合并后验证。
+- 下一步：合并 PR #4，核对生产部署与域名，再手动触发每日 GitHub Actions 验证全链路。
