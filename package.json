@@ -6,9 +6,13 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "scan:sources": "node scripts/scan-sources.mjs",
+    "scan:feed": "node scripts/scan-feed.mjs",
+    "test:scan": "node --test scripts/scan-sources.test.mjs scripts/scan-feed.test.mjs"
   },
   "dependencies": {
+    "fast-xml-parser": "5.12.1",
     "lucide-react": "1.66.0",
     "next": "16.4.6",
     "react": "19.2.9",
@@ -20,5 +24,7 @@
     "@types/react-dom": "19.2.3",
     "typescript": "6.0.3"
   },
-  "engines": { "node": "24.x" }
+  "engines": {
+    "node": "24.x"
+  }
 }

@@ -1,6 +1,6 @@
-# 模型宇宙
+# AGI 地图
 
-独立站点：[agi.youngjunning.com](https://agi.youngjunning.com)。站内资料是按页面日期固定的公开来源快照；选型时请打开条目来源核对最新版本、价格和许可。
+独立站点：[agi.youngjunning.com](https://agi.youngjunning.com)。首页按模型能力、Agent 系统、评测证据与运行基础组织内容；原模型宇宙保留在 `/models`。站内资料是按页面日期固定的公开来源快照；选型时请打开条目来源核对最新版本、价格和许可。
 
 ## 本地运行
 
@@ -9,4 +9,10 @@ npm ci
 npm run dev
 ```
 
-`npm run build` 构建五个页面。站点部署在 Vercel，域名解析由阿里云管理。原硅基紫升 `/models` 页面在新站上线后撤出，不设置跳转。
+`npm run build` 构建站点。站点部署在 Vercel，域名解析由阿里云管理。原硅基紫升 `/models` 页面在新站上线后撤出，不设置跳转。
+
+## 来源更新
+
+`npm run scan:feed` 从 `data/feed-sources.json` 中列出的公开 RSS 与 GitHub Releases 读取条目，只把标题、来源、领域、日期和原始链接写入 `data/feed.json`。`/updates` 展示最近 45 天的静态信息流，可按领域筛选和搜索。来源失败时保留该来源已有条目；全部来源失败时扫描失败，不覆盖数据。相同结果不会修改文件。
+
+`npm run scan:sources` 可手动更新官方稳定 Release 快照，独立于每日信息流。`.github/workflows/scan-sources.yml` 每天北京时间 08:37 运行信息流扫描，也支持手动触发。工作流先运行测试、采集与构建；数据变化后用 `GITHUB_TOKEN` 提交到 `main`，Vercel 的 Git 集成随新提交部署。无需常驻 server、数据库、额外密钥或自动创建 PR 权限。扫描结果只是来源线索，不自动修改模型排名、评测结论或许可证判断。GitHub 定时任务可能延迟，工作流失败时应查看 Actions 日志。
