@@ -9,7 +9,8 @@
 - 初验：模型扫描 28/28 组织成功，生成 244 条最近 180 天扫描到的仓库；信息流扫描生成 487 条最近 45 天动态。对瞬时网络失败增加一次重试后，重复扫描达到 100/100 来源成功且数据文件无变化。历史保留修正后 20 项扫描测试、TypeScript 检查、生产构建、diff 检查通过；模型扫描重复执行无数据变化。
 - 评审：默认 CLI 经本机 Ollama 转发两次遇 502；本次命令临时改用官方端点后评审运行成功，第一轮发现成功扫描会丢失 180 天内旧仓库，已修复；第二轮发现新目录页遗漏于显式站点地图，已补入；第三轮未发现待修复缺陷。全局 CLI 配置未改动。
 - 预发：GitHub PR #4 的 Vercel Preview 部署 `dpl_7JbF3NM6AbeUBUpaaxUBVtcK4URJ` 为 Ready；通过 Vercel CLI 的受保护页面回读，`/updates` 显示 100 来源，`/models` 与 `/models/catalog` 显示 244 个仓库，`/sitemap.xml` 包含目录页，均返回 HTTP 200。
-- 发布：未发生。
-- 留观：待在 GitHub Actions 手动运行并核对自动提交与 Vercel 部署。
-- 业务回读：预发静态页面已回读；生产域名及每日 GitHub Actions 待合并后验证。
-- 下一步：合并 PR #4，核对生产部署与域名，再手动触发每日 GitHub Actions 验证全链路。
+- Git 交付：功能提交 `358b3ac`、预发记录提交 `5d04fb0` 经 GitHub PR #4 合入 `main`，合并提交 `a0d19e8`。
+- 发布：Vercel 生产部署 `dpl_GXDrbsS4S8Jkie2p2M1B9RbWzMoB` 为 Ready，别名包含 `agi.youngjunning.com`。
+- 留观：手动触发 GitHub Actions 运行 `49087757712`，结果成功；20 项测试、生产构建通过，信息流 487 条、100/100 来源，模型目录 244 条、28/28 组织。两份数据均无变化，因此本次运行没有自动提交。
+- 业务回读：生产域名下 `/updates`、`/models`、`/models/catalog`、`/sota` 与 `/sitemap.xml` 均返回 HTTP 200，100 来源、244 仓库、新模型和 sitemap 路径均可在响应中确认。浏览器视觉工具超时，未取得页面截图；HTML 与部署回读不代替视觉验收。
+- 下一步：观察下一次产生新数据的定时运行，核对 Actions 自动提交、Vercel 后续部署与页面最新条目。
