@@ -9,7 +9,8 @@
     "typecheck": "tsc --noEmit",
     "scan:sources": "node scripts/scan-sources.mjs",
     "scan:feed": "node scripts/scan-feed.mjs",
-    "test:scan": "node --test scripts/scan-sources.test.mjs scripts/scan-feed.test.mjs"
+    "scan:models": "node scripts/scan-models.mjs",
+    "test:scan": "node --test scripts/scan-sources.test.mjs scripts/scan-feed.test.mjs scripts/scan-models.test.mjs"
   },
   "dependencies": {
     "fast-xml-parser": "5.12.1",

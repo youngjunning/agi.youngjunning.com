@@ -1,4 +1,4 @@
-name: Update AGI feed
+name: Update AGI feed and models
 
 on:
   schedule:
@@ -27,17 +27,18 @@ jobs:
       - run: npm run scan:feed
         env:
           GH_TOKEN: ${{ github.token }}
+      - run: npm run scan:models
       - run: npm run build
       - name: Commit public source snapshots
         run: |
-          if git diff --quiet -- data/feed.json; then
+          if git diff --quiet -- data/feed.json data/model-catalog.json; then
             echo "No source changes"
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/feed.json
-          git commit -m "data: refresh AGI source feed"
+          git add data/feed.json data/model-catalog.json
+          git commit -m "data: refresh AGI feed and model catalog"
           git fetch origin main
           git rebase origin/main
           git push origin HEAD:main

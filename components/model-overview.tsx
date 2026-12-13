@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import { ArrowUpRight, ShieldCheck } from 'lucide-react';
 import { modelSnapshotDate, modelTracks } from '@/lib/model-landscape';
+import modelCatalog from '@/data/model-catalog.json';
 import { macModelCandidates } from '@/lib/macos-model-guide';
 import { systemOneCandidates } from '@/lib/system-one-guide';
 
@@ -23,6 +24,7 @@ export function ModelOverview() {
     { href: '/system-one', code: '02 / DECIDE', title: 'System One', description: `${systemOneCandidates.length} 个决策模型与服务，覆盖托管、开放权重和多模态。` },
     { href: '/open-small', code: '03 / LOCAL', title: '开源小模型', description: `${macModelCandidates.length} 个本地与小模型条目，关注设备、量化与许可证。` },
     { href: '/method', code: '04 / METHOD', title: '评测口径', description: '理解 SOTA 的任务、证据、预算和业务实测边界。' },
+    { href: '/models/catalog', code: '05 / DAILY', title: '官方模型仓库', description: '每天扫描官方组织的新建仓库，追踪模型动向与原始来源。' },
   ];
 
   return <main className="model-atlas" id="model-main">
@@ -51,5 +53,6 @@ export function ModelOverview() {
       <header><span className="model-section-kicker">EXPLORE THE ATLAS</span><h2 id="model-directory-title">选择一个方向，进入独立页面。</h2><p>子站导航用于页面切换；总览只负责建立地图，不再把所有内容堆进一个长页面。</p></header>
       <div>{sections.map((section) => <Link href={section.href} key={section.href}><span>{section.code}</span><strong>{section.title}</strong><p>{section.description}</p><ArrowUpRight size={18} aria-hidden="true" /></Link>)}</div>
     </section>
+    <section className="model-daily" aria-labelledby="model-daily-title"><header><span className="model-section-kicker">DAILY MODEL WATCH</span><h2 id="model-daily-title">最近出现的模型仓库</h2><p>每日扫描官方组织。这里展示仓库创建记录；能力判断请看带来源的模型雷达。</p></header><div className="model-daily-grid">{modelCatalog.items.slice(0, 6).map((item) => <a key={item.id} href={item.url} target="_blank" rel="noopener noreferrer"><span>{item.source} · <time dateTime={item.publishedAt}>{item.publishedAt.slice(0, 10)}</time></span><strong>{item.title} ↗</strong></a>)}</div><Link className="model-daily-more" href="/models/catalog">查看全部 {modelCatalog.items.length} 个仓库 →</Link></section>
   </main>;
 }

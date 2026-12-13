@@ -1,0 +1,2445 @@
+{
+  "schemaVersion": 1,
+  "items": [
+    {
+      "id": "901cf1e5245589b40682",
+      "sourceId": "hf-nvidia",
+      "source": "NVIDIA Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "EgoHand-v2-EA",
+      "publishedAt": "2026-12-11T20:41:39.000Z",
+      "url": "https://huggingface.co/nvidia/EgoHand-v2-EA"
+    },
+    {
+      "id": "2adeb31678f003a01c81",
+      "sourceId": "hf-nvidia",
+      "source": "NVIDIA Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "NV-KERMT-70M-v2-1",
+      "publishedAt": "2026-12-11T19:13:44.000Z",
+      "url": "https://huggingface.co/nvidia/NV-KERMT-70M-v2-1"
+    },
+    {
+      "id": "a813e656f3154fcdecbe",
+      "sourceId": "hf-microsoft",
+      "source": "Microsoft Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "moge-2-vitb-normal",
+      "publishedAt": "2026-12-11T03:57:35.000Z",
+      "url": "https://huggingface.co/microsoft/moge-2-vitb-normal"
+    },
+    {
+      "id": "6a1addbc4cc5eb5bc127",
+      "sourceId": "hf-microsoft",
+      "source": "Microsoft Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "moge-2-vits-normal",
+      "publishedAt": "2026-12-11T03:55:30.000Z",
+      "url": "https://huggingface.co/microsoft/moge-2-vits-normal"
+    },
+    {
+      "id": "205280b3150839bb625c",
+      "sourceId": "hf-microsoft",
+      "source": "Microsoft Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "moge-2-vitl-normal",
+      "publishedAt": "2026-12-11T03:53:27.000Z",
+      "url": "https://huggingface.co/microsoft/moge-2-vitl-normal"
+    },
+    {
+      "id": "87e162773f8b48ab6a84",
+      "sourceId": "hf-microsoft",
+      "source": "Microsoft Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "moge-2-vitl",
+      "publishedAt": "2026-12-11T03:50:48.000Z",
+      "url": "https://huggingface.co/microsoft/moge-2-vitl"
+    },
+    {
+      "id": "2ee3849061e3d7e7cab1",
+      "sourceId": "hf-microsoft",
+      "source": "Microsoft Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "moge-3-vitg",
+      "publishedAt": "2026-12-11T02:53:07.000Z",
+      "url": "https://huggingface.co/microsoft/moge-3-vitg"
+    },
+    {
+      "id": "4cf0470229e1e882c97a",
+      "sourceId": "hf-microsoft",
+      "source": "Microsoft Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "moge-3-vitl",
+      "publishedAt": "2026-12-11T02:47:08.000Z",
+      "url": "https://huggingface.co/microsoft/moge-3-vitl"
+    },
+    {
+      "id": "bc8c00047f55e53dad02",
+      "sourceId": "hf-coherelabs",
+      "source": "Cohere Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "North-Mini-Code-1.0-dspark",
+      "publishedAt": "2026-12-10T22:09:20.000Z",
+      "url": "https://huggingface.co/CohereLabs/North-Mini-Code-1.0-dspark"
+    },
+    {
+      "id": "3adadfd652ca24ad7c74",
+      "sourceId": "hf-baai",
+      "source": "BAAI Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "VerdiWM",
+      "publishedAt": "2026-12-10T06:53:02.000Z",
+      "url": "https://huggingface.co/BAAI/VerdiWM"
+    },
+    {
+      "id": "1f9c07c6e58cfde8d179",
+      "sourceId": "hf-baai",
+      "source": "BAAI Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "HAI",
+      "publishedAt": "2026-12-09T14:16:53.000Z",
+      "url": "https://huggingface.co/BAAI/HAI"
+    },
+    {
+      "id": "29fce70488a9535108cc",
+      "sourceId": "hf-tencent",
+      "source": "Tencent Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "WePocketModel1.0-2B-MLX-4bit",
+      "publishedAt": "2026-12-09T09:34:34.000Z",
+      "url": "https://huggingface.co/tencent/WePocketModel1.0-2B-MLX-4bit"
+    },
+    {
+      "id": "4a6a1d649104971aa281",
+      "sourceId": "hf-google",
+      "source": "Google Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "magenta-realtime-3",
+      "publishedAt": "2026-12-07T16:20:48.000Z",
+      "url": "https://huggingface.co/google/magenta-realtime-3"
+    },
+    {
+      "id": "9157c815d5b9c0470442",
+      "sourceId": "hf-tencent",
+      "source": "Tencent Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "WeMM-Embedding-9B-GGUF",
+      "publishedAt": "2026-12-07T10:44:36.000Z",
+      "url": "https://huggingface.co/tencent/WeMM-Embedding-9B-GGUF"
+    },
+    {
+      "id": "ef08c56784bacc38b347",
+      "sourceId": "hf-tencent",
+      "source": "Tencent Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "WeMM-Embedding-4B-GGUF",
+      "publishedAt": "2026-12-07T10:44:25.000Z",
+      "url": "https://huggingface.co/tencent/WeMM-Embedding-4B-GGUF"
+    },
+    {
+      "id": "aa8b40fd8fdeb6d255d7",
+      "sourceId": "hf-tencent",
+      "source": "Tencent Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "WeMM-Embedding-2B-GGUF",
+      "publishedAt": "2026-12-07T10:44:13.000Z",
+      "url": "https://huggingface.co/tencent/WeMM-Embedding-2B-GGUF"
+    },
+    {
+      "id": "3fda70357477701b22c9",
+      "sourceId": "hf-tencent",
+      "source": "Tencent Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "WeMM-Embedding-Omni-35B-A3B-GGUF",
+      "publishedAt": "2026-12-07T10:43:59.000Z",
+      "url": "https://huggingface.co/tencent/WeMM-Embedding-Omni-35B-A3B-GGUF"
+    },
+    {
+      "id": "52a4f215ea1cf3436baf",
+      "sourceId": "hf-tencent",
+      "source": "Tencent Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "WeMM-Embedding-Omni-9B-GGUF",
+      "publishedAt": "2026-12-07T10:43:46.000Z",
+      "url": "https://huggingface.co/tencent/WeMM-Embedding-Omni-9B-GGUF"
+    },
+    {
+      "id": "c9ce32e7df532671a2d0",
+      "sourceId": "hf-tencent",
+      "source": "Tencent Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "WeMM-Embedding-Omni-5B-GGUF",
+      "publishedAt": "2026-12-07T10:43:26.000Z",
+      "url": "https://huggingface.co/tencent/WeMM-Embedding-Omni-5B-GGUF"
+    },
+    {
+      "id": "fcf092bbf3f3094eb38e",
+      "sourceId": "hf-tencent",
+      "source": "Tencent Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "WeMM-Embedding-Omni-3B-GGUF",
+      "publishedAt": "2026-12-07T10:43:16.000Z",
+      "url": "https://huggingface.co/tencent/WeMM-Embedding-Omni-3B-GGUF"
+    },
+    {
+      "id": "34c544368d658b4533a0",
+      "sourceId": "hf-tencent",
+      "source": "Tencent Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "WeMM-Embedding-Omni-0.9B-GGUF",
+      "publishedAt": "2026-12-07T10:43:05.000Z",
+      "url": "https://huggingface.co/tencent/WeMM-Embedding-Omni-0.9B-GGUF"
+    },
+    {
+      "id": "7144c4e592eaa5ad088d",
+      "sourceId": "hf-tencent",
+      "source": "Tencent Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "WeMM-Embedding-Omni-35B-A3B-FP8",
+      "publishedAt": "2026-12-07T10:42:52.000Z",
+      "url": "https://huggingface.co/tencent/WeMM-Embedding-Omni-35B-A3B-FP8"
+    },
+    {
+      "id": "651156b6fa3af3b2be1b",
+      "sourceId": "hf-tencent",
+      "source": "Tencent Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "WeMM-Embedding-Omni-9B-FP8",
+      "publishedAt": "2026-12-07T10:42:40.000Z",
+      "url": "https://huggingface.co/tencent/WeMM-Embedding-Omni-9B-FP8"
+    },
+    {
+      "id": "0abc177b365e277e4795",
+      "sourceId": "hf-tencent",
+      "source": "Tencent Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "WeMM-Embedding-Omni-5B-FP8",
+      "publishedAt": "2026-12-07T10:42:29.000Z",
+      "url": "https://huggingface.co/tencent/WeMM-Embedding-Omni-5B-FP8"
+    },
+    {
+      "id": "27fa18c7a85aaf39a646",
+      "sourceId": "hf-tencent",
+      "source": "Tencent Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "WeMM-Embedding-Omni-3B-FP8",
+      "publishedAt": "2026-12-07T10:42:17.000Z",
+      "url": "https://huggingface.co/tencent/WeMM-Embedding-Omni-3B-FP8"
+    },
+    {
+      "id": "263bdd7be769817c751c",
+      "sourceId": "hf-tencent",
+      "source": "Tencent Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "WeMM-Embedding-Omni-0.9B-FP8",
+      "publishedAt": "2026-12-07T10:42:04.000Z",
+      "url": "https://huggingface.co/tencent/WeMM-Embedding-Omni-0.9B-FP8"
+    },
+    {
+      "id": "7a7553658301216d2969",
+      "sourceId": "hf-tencent",
+      "source": "Tencent Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "WeMM-Embedding-Omni-35B-A3B",
+      "publishedAt": "2026-12-07T10:41:50.000Z",
+      "url": "https://huggingface.co/tencent/WeMM-Embedding-Omni-35B-A3B"
+    },
+    {
+      "id": "474ca15a9dd86a9d3a2a",
+      "sourceId": "hf-allenai",
+      "source": "Allen Institute Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "LitAgent-Single-SFT-9B-lgb6a0-2n-12-04-2026",
+      "publishedAt": "2026-12-06T22:59:53.000Z",
+      "url": "https://huggingface.co/allenai/LitAgent-Single-SFT-9B-lgb6a0-2n-12-04-2026"
+    },
+    {
+      "id": "e8b62c6321a6aa77ce11",
+      "sourceId": "hf-allenai",
+      "source": "Allen Institute Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "false-negative-filter",
+      "publishedAt": "2026-12-05T02:06:10.000Z",
+      "url": "https://huggingface.co/allenai/false-negative-filter"
+    },
+    {
+      "id": "fa3a4b900847a8dd95c2",
+      "sourceId": "hf-allenai",
+      "source": "Allen Institute Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "specter3-late",
+      "publishedAt": "2026-12-04T22:17:21.000Z",
+      "url": "https://huggingface.co/allenai/specter3-late"
+    },
+    {
+      "id": "f87b4e5dd9a4081a50df",
+      "sourceId": "hf-allenai",
+      "source": "Allen Institute Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "specter3-large",
+      "publishedAt": "2026-12-04T22:16:58.000Z",
+      "url": "https://huggingface.co/allenai/specter3-large"
+    },
+    {
+      "id": "669a1c43d621bcb02896",
+      "sourceId": "hf-allenai",
+      "source": "Allen Institute Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "specter3-small",
+      "publishedAt": "2026-12-04T22:15:28.000Z",
+      "url": "https://huggingface.co/allenai/specter3-small"
+    },
+    {
+      "id": "eabfeaceb9184cd8ef00",
+      "sourceId": "hf-allenai",
+      "source": "Allen Institute Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "specter3-base",
+      "publishedAt": "2026-12-04T22:12:26.000Z",
+      "url": "https://huggingface.co/allenai/specter3-base"
+    },
+    {
+      "id": "ecba3279dd8a8858d5c9",
+      "sourceId": "hf-coherelabs",
+      "source": "Cohere Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "cohere-transcribe-2.0-nano-vllm",
+      "publishedAt": "2026-12-04T16:26:34.000Z",
+      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano-vllm"
+    },
+    {
+      "id": "1c42253878bba3a5d3f1",
+      "sourceId": "hf-coherelabs",
+      "source": "Cohere Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "cohere-transcribe-2.0-vllm",
+      "publishedAt": "2026-12-04T16:26:29.000Z",
+      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-vllm"
+    },
+    {
+      "id": "bde8841b7e4fb8e36e25",
+      "sourceId": "hf-coherelabs",
+      "source": "Cohere Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "cohere-transcribe-2.0-nano",
+      "publishedAt": "2026-12-04T16:26:26.000Z",
+      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano"
+    },
+    {
+      "id": "6db4baca74358cd11f93",
+      "sourceId": "hf-coherelabs",
+      "source": "Cohere Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "cohere-transcribe-2.0",
+      "publishedAt": "2026-12-04T16:26:20.000Z",
+      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0"
+    },
+    {
+      "id": "e92152ecb59a0d595e12",
+      "sourceId": "hf-black-forest-labs",
+      "source": "Black Forest Labs Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "flung-8b",
+      "publishedAt": "2026-12-04T09:17:50.000Z",
+      "url": "https://huggingface.co/black-forest-labs/flung-8b"
+    },
+    {
+      "id": "b98354d9a3280873b04a",
+      "sourceId": "hf-microsoft",
+      "source": "Microsoft Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "Sico-GUI-9B",
+      "publishedAt": "2026-12-04T07:06:55.000Z",
+      "url": "https://huggingface.co/microsoft/Sico-GUI-9B"
+    },
+    {
+      "id": "fc1b6d82c43281996932",
+      "sourceId": "hf-microsoft",
+      "source": "Microsoft Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "Sico-GUI-4B",
+      "publishedAt": "2026-12-04T07:06:52.000Z",
+      "url": "https://huggingface.co/microsoft/Sico-GUI-4B"
+    },
+    {
+      "id": "fdb89162137d351bba02",
+      "sourceId": "hf-microsoft",
+      "source": "Microsoft Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "Sico-GUI-2B",
+      "publishedAt": "2026-12-04T07:06:50.000Z",
+      "url": "https://huggingface.co/microsoft/Sico-GUI-2B"
+    },
+    {
+      "id": "46d0e7b3a8cfaac046d8",
+      "sourceId": "hf-microsoft",
+      "source": "Microsoft Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "Sico-GUI-0.8B",
+      "publishedAt": "2026-12-04T07:06:48.000Z",
+      "url": "https://huggingface.co/microsoft/Sico-GUI-0.8B"
+    },
+    {
+      "id": "cf0d3ce01be8b2a9e947",
+      "sourceId": "hf-nvidia",
+      "source": "NVIDIA Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "failure-gen-yam-bimanual-inference",
+      "publishedAt": "2026-12-03T22:44:49.000Z",
+      "url": "https://huggingface.co/nvidia/failure-gen-yam-bimanual-inference"
+    },
+    {
+      "id": "7b7c31d0b328c7d5bef3",
+      "sourceId": "qwen-models",
+      "source": "Qwen Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "Qwen4-35B-A3B-FP8",
+      "publishedAt": "2026-12-03T02:46:44.000Z",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8"
+    },
+    {
+      "id": "479aad624a0c93775df3",
+      "sourceId": "qwen-models",
+      "source": "Qwen Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "Qwen4-35B-A3B",
+      "publishedAt": "2026-12-03T02:45:46.000Z",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+    },
+    {
+      "id": "1869631e1f1901e8cc7e",
+      "sourceId": "hf-nvidia",
+      "source": "NVIDIA Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "asenavln-4b",
+      "publishedAt": "2026-12-02T18:48:45.000Z",
+      "url": "https://huggingface.co/nvidia/asenavln-4b"
+    },
+    {
+      "id": "d9ca8fa1cbc4a4580f7a",
+      "sourceId": "hf-allenai",
+      "source": "Allen Institute Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "Molmo3-8B",
+      "publishedAt": "2026-12-02T17:07:11.000Z",
+      "url": "https://huggingface.co/allenai/Molmo3-8B"
+    },
+    {
+      "id": "2f096b18d9ac8c9df923",
+      "sourceId": "hf-allenai",
+      "source": "Allen Institute Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "vernier",
+      "publishedAt": "2026-12-02T11:50:06.000Z",
+      "url": "https://huggingface.co/allenai/vernier"
+    },
+    {
+      "id": "04e3ddabafb2b7a0981c",
+      "sourceId": "hf-baai",
+      "source": "BAAI Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "VTLA_model",
+      "publishedAt": "2026-12-02T08:42:22.000Z",
+      "url": "https://huggingface.co/BAAI/VTLA_model"
+    },
+    {
+      "id": "b7c60367a863aa65d39f",
+      "sourceId": "hf-ibm-granite",
+      "source": "IBM Granite Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "granite-vision-5.0-4b-GGUF",
+      "publishedAt": "2026-12-01T22:49:13.000Z",
+      "url": "https://huggingface.co/ibm-granite/granite-vision-5.0-4b-GGUF"
+    },
+    {
+      "id": "638e4d02c75fdd85d39c",
+      "sourceId": "hf-google",
+      "source": "Google Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "medgemma-2-26B-A4B-it",
+      "publishedAt": "2026-12-01T10:30:53.000Z",
+      "url": "https://huggingface.co/google/medgemma-2-26B-A4B-it"
+    },
+    {
+      "id": "dbabec44097e4175255c",
+      "sourceId": "hf-google",
+      "source": "Google Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "medgemma-2-E4B-it",
+      "publishedAt": "2026-12-01T10:29:45.000Z",
+      "url": "https://huggingface.co/google/medgemma-2-E4B-it"
+    },
+    {
+      "id": "cc0f079b3b54d675c326",
+      "sourceId": "hf-microsoft",
+      "source": "Microsoft Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "vermeer-L-esm6B-multiscale",
+      "publishedAt": "2026-11-30T20:10:35.000Z",
+      "url": "https://huggingface.co/microsoft/vermeer-L-esm6B-multiscale"
+    },
+    {
+      "id": "76a21b9db7d71465082a",
+      "sourceId": "hf-microsoft",
+      "source": "Microsoft Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "vermeer-L-CA",
+      "publishedAt": "2026-11-30T20:09:33.000Z",
+      "url": "https://huggingface.co/microsoft/vermeer-L-CA"
+    },
+    {
+      "id": "ced09c284c54bce3be74",
+      "sourceId": "hf-allenai",
+      "source": "Allen Institute Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "molmoweb2_4B",
+      "publishedAt": "2026-11-30T19:56:55.000Z",
+      "url": "https://huggingface.co/allenai/molmoweb2_4B"
+    },
+    {
+      "id": "b49e5b53dafd922e3b6d",
+      "sourceId": "hf-allenai",
+      "source": "Allen Institute Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "molmoweb2_9B",
+      "publishedAt": "2026-11-30T19:54:05.000Z",
+      "url": "https://huggingface.co/allenai/molmoweb2_9B"
+    },
+    {
+      "id": "d83ffffc58be10a2f3f6",
+      "sourceId": "hf-allenai",
+      "source": "Allen Institute Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "molmoweb2_9B_stage2",
+      "publishedAt": "2026-11-30T19:51:54.000Z",
+      "url": "https://huggingface.co/allenai/molmoweb2_9B_stage2"
+    },
+    {
+      "id": "1e058e6577eea14a8dcd",
+      "sourceId": "hf-allenai",
+      "source": "Allen Institute Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "molmoweb2_9B_stage1",
+      "publishedAt": "2026-11-30T19:49:44.000Z",
+      "url": "https://huggingface.co/allenai/molmoweb2_9B_stage1"
+    },
+    {
+      "id": "2ff5516e144f7f4f22ac",
+      "sourceId": "hf-nvidia",
+      "source": "NVIDIA Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "Alpamayo2-Edge-Robotics",
+      "publishedAt": "2026-11-30T17:35:42.000Z",
+      "url": "https://huggingface.co/nvidia/Alpamayo2-Edge-Robotics"
+    },
+    {
+      "id": "ff7c6a9db274d606e91a",
+      "sourceId": "hf-allenai",
+      "source": "Allen Institute Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "DR-Tulu2-4B",
+      "publishedAt": "2026-11-30T10:42:06.000Z",
+      "url": "https://huggingface.co/allenai/DR-Tulu2-4B"
+    },
+    {
+      "id": "244742e12f76c9a9eeb2",
+      "sourceId": "hf-baai",
+      "source": "BAAI Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "Innata-0-WAM-RoboCasa365-OriginalCmd",
+      "publishedAt": "2026-11-30T04:06:27.000Z",
+      "url": "https://huggingface.co/BAAI/Innata-0-WAM-RoboCasa365-OriginalCmd"
+    },
+    {
+      "id": "e99a7092175b0339579d",
+      "sourceId": "hf-allenai",
+      "source": "Allen Institute Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "molmoweb2_4B_stage2",
+      "publishedAt": "2026-11-26T23:15:02.000Z",
+      "url": "https://huggingface.co/allenai/molmoweb2_4B_stage2"
+    },
+    {
+      "id": "eddcdc7fe230006201fe",
+      "sourceId": "hf-allenai",
+      "source": "Allen Institute Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "molmoweb2_4B_stage1",
+      "publishedAt": "2026-11-26T23:13:36.000Z",
+      "url": "https://huggingface.co/allenai/molmoweb2_4B_stage1"
+    },
+    {
+      "id": "73883774b2cd68b89adf",
+      "sourceId": "hf-microsoft",
+      "source": "Microsoft Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "CogACT2-RoboDojo",
+      "publishedAt": "2026-11-26T15:53:40.000Z",
+      "url": "https://huggingface.co/microsoft/CogACT2-RoboDojo"
+    },
+    {
+      "id": "c2dc050734112c446c76",
+      "sourceId": "hf-microsoft",
+      "source": "Microsoft Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "CogACT2-RoboTwin-CleanRandom",
+      "publishedAt": "2026-11-26T15:53:39.000Z",
+      "url": "https://huggingface.co/microsoft/CogACT2-RoboTwin-CleanRandom"
+    },
+    {
+      "id": "fc0a38832a72e3f8fc6f",
+      "sourceId": "hf-microsoft",
+      "source": "Microsoft Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "CogACT2-RoboTwin-Clean",
+      "publishedAt": "2026-11-26T15:53:38.000Z",
+      "url": "https://huggingface.co/microsoft/CogACT2-RoboTwin-Clean"
+    },
+    {
+      "id": "9b0f84c58827eb09b39f",
+      "sourceId": "hf-ibm-granite",
+      "source": "IBM Granite Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "granite-docling-v2-500m-mlx",
+      "publishedAt": "2026-11-26T13:23:52.000Z",
+      "url": "https://huggingface.co/ibm-granite/granite-docling-v2-500m-mlx"
+    },
+    {
+      "id": "ba2eb20a37b7c9b88f71",
+      "sourceId": "hf-ibm-granite",
+      "source": "IBM Granite Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "granite-docling-v2-2b-mlx",
+      "publishedAt": "2026-11-26T13:22:59.000Z",
+      "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b-mlx"
+    },
+    {
+      "id": "83d848f754c27de184c1",
+      "sourceId": "hf-baai",
+      "source": "BAAI Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "Innata-0-WAM-RoboDojo",
+      "publishedAt": "2026-11-26T11:38:01.000Z",
+      "url": "https://huggingface.co/BAAI/Innata-0-WAM-RoboDojo"
+    },
+    {
+      "id": "a0165a97ecfb6b59d79a",
+      "sourceId": "hf-baai",
+      "source": "BAAI Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "Innata-0-Understanding",
+      "publishedAt": "2026-11-26T11:38:00.000Z",
+      "url": "https://huggingface.co/BAAI/Innata-0-Understanding"
+    },
+    {
+      "id": "a55c8f1868ca12499219",
+      "sourceId": "hf-baai",
+      "source": "BAAI Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "Innata-0-WAM-RoboCasa365",
+      "publishedAt": "2026-11-26T11:38:00.000Z",
+      "url": "https://huggingface.co/BAAI/Innata-0-WAM-RoboCasa365"
+    },
+    {
+      "id": "35f2eff544a75d50e4aa",
+      "sourceId": "hf-baai",
+      "source": "BAAI Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "Innata-0-ACWM",
+      "publishedAt": "2026-11-26T11:37:59.000Z",
+      "url": "https://huggingface.co/BAAI/Innata-0-ACWM"
+    },
+    {
+      "id": "9826a37d17dda586d123",
+      "sourceId": "hf-openbmb",
+      "source": "OpenBMB Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "MiniCPM5-15B-A2.5B-Q3_gud-LCO-GGUF",
+      "publishedAt": "2026-11-26T10:17:56.000Z",
+      "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B-Q3_gud-LCO-GGUF"
+    },
+    {
+      "id": "1dcc4f84767d25e80a1b",
+      "sourceId": "hf-openbmb",
+      "source": "OpenBMB Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "MiniCPM5-15B-A2.5B-Q4_K_M-LCO-GGUF",
+      "publishedAt": "2026-11-26T10:16:48.000Z",
+      "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B-Q4_K_M-LCO-GGUF"
+    },
+    {
+      "id": "664609cd9c71198e6995",
+      "sourceId": "hf-nvidia",
+      "source": "NVIDIA Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "MiniMax-H3-FP8",
+      "publishedAt": "2026-11-25T17:37:00.000Z",
+      "url": "https://huggingface.co/nvidia/MiniMax-H3-FP8"
+    },
+    {
+      "id": "83d2585ed35cc522dfd7",
+      "sourceId": "hf-nvidia",
+      "source": "NVIDIA Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "MiniMax-H3-NVFP4",
+      "publishedAt": "2026-11-25T17:36:23.000Z",
+      "url": "https://huggingface.co/nvidia/MiniMax-H3-NVFP4"
+    },
+    {
+      "id": "57a01ec287a16e62896c",
+      "sourceId": "hf-openbmb",
+      "source": "OpenBMB Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "MiniCPM5-15B-A2.5B-LiteRT",
+      "publishedAt": "2026-11-25T13:02:55.000Z",
+      "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B-LiteRT"
+    },
+    {
+      "id": "c6f7260339b9a87f989a",
+      "sourceId": "hf-nvidia",
+      "source": "NVIDIA Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "CodonFM-Encodon-5B-CDWT-v1",
+      "publishedAt": "2026-11-25T02:17:40.000Z",
+      "url": "https://huggingface.co/nvidia/CodonFM-Encodon-5B-CDWT-v1"
+    },
+    {
+      "id": "9d518705199246cc9587",
+      "sourceId": "hf-nvidia",
+      "source": "NVIDIA Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "CodonFM-Encodon-5B-v1",
+      "publishedAt": "2026-11-24T21:21:14.000Z",
+      "url": "https://huggingface.co/nvidia/CodonFM-Encodon-5B-v1"
+    },
+    {
+      "id": "89afb6dcb62d19b4e6ea",
+      "sourceId": "hf-openbmb",
+      "source": "OpenBMB Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "MiniCPM5-15B-A2.5B-GPTQ",
+      "publishedAt": "2026-11-24T16:38:02.000Z",
+      "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B-GPTQ"
+    },
+    {
+      "id": "56352fcb4d4927a9db3c",
+      "sourceId": "hf-nvidia",
+      "source": "NVIDIA Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "Halos-Safety-Reasoner",
+      "publishedAt": "2026-11-23T23:57:11.000Z",
+      "url": "https://huggingface.co/nvidia/Halos-Safety-Reasoner"
+    },
+    {
+      "id": "15f7ae1fa1a465726dd6",
+      "sourceId": "hf-ibm-granite",
+      "source": "IBM Granite Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "granite-docling-v2-2b",
+      "publishedAt": "2026-11-23T14:03:57.000Z",
+      "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b"
+    },
+    {
+      "id": "3dace821f7e07f69dcda",
+      "sourceId": "hf-openbmb",
+      "source": "OpenBMB Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "MiniCPM5-15B-A2.5B-DSpark-GGUF",
+      "publishedAt": "2026-11-23T09:06:02.000Z",
+      "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B-DSpark-GGUF"
+    },
+    {
+      "id": "3ad8e90d0482f1c74cc0",
+      "sourceId": "hf-openbmb",
+      "source": "OpenBMB Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "MiniCPM5-15B-A2.5B-DSpark",
+      "publishedAt": "2026-11-23T09:05:06.000Z",
+      "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B-DSpark"
+    },
+    {
+      "id": "e1f1b80a8e35d6853b72",
+      "sourceId": "hf-nvidia",
+      "source": "NVIDIA Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "Ising-Decoder-SurfaceCode-Experimental-Ultra",
+      "publishedAt": "2026-11-21T01:16:57.000Z",
+      "url": "https://huggingface.co/nvidia/Ising-Decoder-SurfaceCode-Experimental-Ultra"
+    },
+    {
+      "id": "4394aa16553e4ac1e2d3",
+      "sourceId": "hf-nvidia",
+      "source": "NVIDIA Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "Ising-Decoder-ColorCode-Experimental-Ultra",
+      "publishedAt": "2026-11-21T01:16:56.000Z",
+      "url": "https://huggingface.co/nvidia/Ising-Decoder-ColorCode-Experimental-Ultra"
+    },
+    {
+      "id": "86a072042b9d2db3b2d7",
+      "sourceId": "hf-nvidia",
+      "source": "NVIDIA Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "NVIDIA-Nemotron-3.5-Bolt-E2B-BF16",
+      "publishedAt": "2026-11-18T20:44:33.000Z",
+      "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-BF16"
+    },
+    {
+      "id": "9a56a35f1cbbd33ac9bb",
+      "sourceId": "hf-nvidia",
+      "source": "NVIDIA Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "NVIDIA-Nemotron-3.5-Bolt-E2B-2GB",
+      "publishedAt": "2026-11-18T20:44:14.000Z",
+      "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB"
+    },
+    {
+      "id": "50fd29ef11d64a6ac555",
+      "sourceId": "hf-nvidia",
+      "source": "NVIDIA Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "Nemotron-3.5-Rerank-1B-NVFP4",
+      "publishedAt": "2026-11-18T20:07:45.000Z",
+      "url": "https://huggingface.co/nvidia/Nemotron-3.5-Rerank-1B-NVFP4"
+    },
+    {
+      "id": "234dd4ca34ee7aaea2d9",
+      "sourceId": "hf-openbmb",
+      "source": "OpenBMB Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "MiniCPM5-15B-A2.5B-MLX",
+      "publishedAt": "2026-11-18T13:00:33.000Z",
+      "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B-MLX"
+    },
+    {
+      "id": "a428acdaa954714198a1",
+      "sourceId": "hf-openbmb",
+      "source": "OpenBMB Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "MiniCPM5-15B-A2.5B-GGUF",
+      "publishedAt": "2026-11-18T13:00:12.000Z",
+      "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B-GGUF"
+    },
+    {
+      "id": "d432c2444447c2611724",
+      "sourceId": "hf-openbmb",
+      "source": "OpenBMB Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "MiniCPM5-15B-A2.5B-Base",
+      "publishedAt": "2026-11-18T12:58:46.000Z",
+      "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B-Base"
+    },
+    {
+      "id": "3cbc9d62742de5b9b04a",
+      "sourceId": "hf-openbmb",
+      "source": "OpenBMB Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "MiniCPM5-15B-A2.5B-Midtrain",
+      "publishedAt": "2026-11-18T12:58:30.000Z",
+      "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B-Midtrain"
+    },
+    {
+      "id": "705205cbe13468bc9df1",
+      "sourceId": "hf-openbmb",
+      "source": "OpenBMB Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "MiniCPM5-15B-A2.5B-SFT",
+      "publishedAt": "2026-11-18T12:58:15.000Z",
+      "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B-SFT"
+    },
+    {
+      "id": "8eb5062b143a8a3b8892",
+      "sourceId": "hf-openbmb",
+      "source": "OpenBMB Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "MiniCPM5-15B-A2.5B",
+      "publishedAt": "2026-11-18T12:49:58.000Z",
+      "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B"
+    },
+    {
+      "id": "daa05ce902c1b304dadc",
+      "sourceId": "mistral-models",
+      "source": "Mistral Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "Mistral-Multimodal-Embed-1B",
+      "publishedAt": "2026-11-18T10:39:58.000Z",
+      "url": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B"
+    },
+    {
+      "id": "82e8ca69b754aa42914d",
+      "sourceId": "hf-black-forest-labs",
+      "source": "Black Forest Labs Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "hf-spaces-moderation-client",
+      "publishedAt": "2026-11-16T20:20:56.000Z",
+      "url": "https://huggingface.co/black-forest-labs/hf-spaces-moderation-client"
+    },
+    {
+      "id": "eda0e8b5d893fe37e7b7",
+      "sourceId": "hf-stabilityai",
+      "source": "Stability AI Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "sdxl-turbo_m1.0_npu",
+      "publishedAt": "2026-11-09T12:06:39.000Z",
+      "url": "https://huggingface.co/stabilityai/sdxl-turbo_m1.0_npu"
+    },
+    {
+      "id": "f6de200bf2487d0c7bda",
+      "sourceId": "hf-minimaxai",
+      "source": "MiniMax Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "MiniMax-H3-Image-PE",
+      "publishedAt": "2026-11-08T15:35:23.000Z",
+      "url": "https://huggingface.co/MiniMaxAI/MiniMax-H3-Image-PE"
+    },
+    {
+      "id": "f4e8ce6220df06e6c19b",
+      "sourceId": "hf-nousresearch",
+      "source": "Nous Research Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "Arete-27B",
+      "publishedAt": "2026-11-06T19:31:28.000Z",
+      "url": "https://huggingface.co/NousResearch/Arete-27B"
+    },
+    {
+      "id": "f41632de01855704bb5d",
+      "sourceId": "hf-bytedance-seed",
+      "source": "ByteDance Seed Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "Cola2",
+      "publishedAt": "2026-11-06T06:59:36.000Z",
+      "url": "https://huggingface.co/ByteDance-Seed/Cola2"
+    },
+    {
+      "id": "2653e2b60c5075ff696a",
+      "sourceId": "hf-bytedance-seed",
+      "source": "ByteDance Seed Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "Qwen3-30B-A3B-MoE-SAE",
+      "publishedAt": "2026-11-05T13:38:56.000Z",
+      "url": "https://huggingface.co/ByteDance-Seed/Qwen3-30B-A3B-MoE-SAE"
+    },
+    {
+      "id": "7cd6c2260f0178f8cc8e",
+      "sourceId": "hf-bytedance-seed",
+      "source": "ByteDance Seed Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "Cross-Layer-TopK-CLT",
+      "publishedAt": "2026-11-05T06:56:16.000Z",
+      "url": "https://huggingface.co/ByteDance-Seed/Cross-Layer-TopK-CLT"
+    },
+    {
+      "id": "683186261dbbbeb0dc10",
+      "sourceId": "hf-baai",
+      "source": "BAAI Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "PingPongRealWorldRL",
+      "publishedAt": "2026-11-03T06:57:36.000Z",
+      "url": "https://huggingface.co/BAAI/PingPongRealWorldRL"
+    },
+    {
+      "id": "f841d7a6d6b4d1e37e28",
+      "sourceId": "hf-minimaxai",
+      "source": "MiniMax Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "MiniMax-H3-Image",
+      "publishedAt": "2026-11-03T06:34:36.000Z",
+      "url": "https://huggingface.co/MiniMaxAI/MiniMax-H3-Image"
+    },
+    {
+      "id": "b21e69ff21626d9263ea",
+      "sourceId": "hf-sentence-transformers",
+      "source": "Sentence Transformers Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "merged-mpnet-base",
+      "publishedAt": "2026-11-02T15:52:44.000Z",
+      "url": "https://huggingface.co/sentence-transformers/merged-mpnet-base"
+    },
+    {
+      "id": "f4a904d03d800a16a777",
+      "sourceId": "hf-moonshotai",
+      "source": "Moonshot AI Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "Kimi-K3.1-Pro",
+      "publishedAt": "2026-11-02T04:13:51.000Z",
+      "url": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro"
+    },
+    {
+      "id": "7f81fc7805c404dcb346",
+      "sourceId": "hf-ibm-granite",
+      "source": "IBM Granite Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "granite-embedding-748m-vision-r2",
+      "publishedAt": "2026-10-30T21:37:33.000Z",
+      "url": "https://huggingface.co/ibm-granite/granite-embedding-748m-vision-r2"
+    },
+    {
+      "id": "6dba610f4a48dc8acdef",
+      "sourceId": "hf-bytedance-seed",
+      "source": "ByteDance Seed Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "GenFirst",
+      "publishedAt": "2026-10-29T03:26:09.000Z",
+      "url": "https://huggingface.co/ByteDance-Seed/GenFirst"
+    },
+    {
+      "id": "d0c16395bb0b683ff83c",
+      "sourceId": "hf-ibm-granite",
+      "source": "IBM Granite Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "granite-speech-5.0-2b-ONNX",
+      "publishedAt": "2026-10-28T21:55:20.000Z",
+      "url": "https://huggingface.co/ibm-granite/granite-speech-5.0-2b-ONNX"
+    },
+    {
+      "id": "e1714752d78188fdd5e8",
+      "sourceId": "hf-liquidai",
+      "source": "Liquid AI Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "d1-Omni-2B-GGUF",
+      "publishedAt": "2026-10-27T19:04:00.000Z",
+      "url": "https://huggingface.co/LiquidAI/d1-Omni-2B-GGUF"
+    },
+    {
+      "id": "fcd4c596776a7ad5cd31",
+      "sourceId": "hf-liquidai",
+      "source": "Liquid AI Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "d1-2B-GGUF",
+      "publishedAt": "2026-10-27T19:03:14.000Z",
+      "url": "https://huggingface.co/LiquidAI/d1-2B-GGUF"
+    },
+    {
+      "id": "70467329d40373da0a61",
+      "sourceId": "hf-liquidai",
+      "source": "Liquid AI Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "LFM3-Audio-2B-GGUF",
+      "publishedAt": "2026-10-27T16:38:08.000Z",
+      "url": "https://huggingface.co/LiquidAI/LFM3-Audio-2B-GGUF"
+    },
+    {
+      "id": "023171c648b5422220b6",
+      "sourceId": "hf-liquidai",
+      "source": "Liquid AI Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "LFM3-1.7B-MLX-5bit",
+      "publishedAt": "2026-10-27T13:56:51.000Z",
+      "url": "https://huggingface.co/LiquidAI/LFM3-1.7B-MLX-5bit"
+    },
+    {
+      "id": "0a8390dd044747f5e8a8",
+      "sourceId": "hf-liquidai",
+      "source": "Liquid AI Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "LFM3-Omni-2B-MLX-4bit",
+      "publishedAt": "2026-10-27T13:33:55.000Z",
+      "url": "https://huggingface.co/LiquidAI/LFM3-Omni-2B-MLX-4bit"
+    },
+    {
+      "id": "27ebac681c139892b7e3",
+      "sourceId": "hf-liquidai",
+      "source": "Liquid AI Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "LFM3-Audio-2B-MLX-4bit",
+      "publishedAt": "2026-10-27T11:52:27.000Z",
+      "url": "https://huggingface.co/LiquidAI/LFM3-Audio-2B-MLX-4bit"
+    },
+    {
+      "id": "9497c2db17f9b909b225",
+      "sourceId": "hf-liquidai",
+      "source": "Liquid AI Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "LFM3-Audio-2B-MLX-8bit",
+      "publishedAt": "2026-10-27T11:50:37.000Z",
+      "url": "https://huggingface.co/LiquidAI/LFM3-Audio-2B-MLX-8bit"
+    },
+    {
+      "id": "6c3081063f8225997412",
+      "sourceId": "hf-liquidai",
+      "source": "Liquid AI Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "LFM3-Audio-2B-MLX-bf16",
+      "publishedAt": "2026-10-27T11:49:36.000Z",
+      "url": "https://huggingface.co/LiquidAI/LFM3-Audio-2B-MLX-bf16"
+    },
+    {
+      "id": "0ee6a890cc9cbc6f790d",
+      "sourceId": "hf-liquidai",
+      "source": "Liquid AI Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "LFM3-Omni-2B-MLX-8bit",
+      "publishedAt": "2026-10-27T11:48:36.000Z",
+      "url": "https://huggingface.co/LiquidAI/LFM3-Omni-2B-MLX-8bit"
+    },
+    {
+      "id": "cf8512c9c855a00aeb0f",
+      "sourceId": "hf-liquidai",
+      "source": "Liquid AI Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "LFM3-Omni-2B-MLX-bf16",
+      "publishedAt": "2026-10-27T11:47:05.000Z",
+      "url": "https://huggingface.co/LiquidAI/LFM3-Omni-2B-MLX-bf16"
+    },
+    {
+      "id": "61de35aafc662124a6c9",
+      "sourceId": "hf-liquidai",
+      "source": "Liquid AI Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "d1-2B-MLX-4bit",
+      "publishedAt": "2026-10-27T11:42:45.000Z",
+      "url": "https://huggingface.co/LiquidAI/d1-2B-MLX-4bit"
+    },
+    {
+      "id": "db45d2730d5d88b48e5b",
+      "sourceId": "hf-liquidai",
+      "source": "Liquid AI Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "d1-2B-MLX-8bit",
+      "publishedAt": "2026-10-27T11:41:07.000Z",
+      "url": "https://huggingface.co/LiquidAI/d1-2B-MLX-8bit"
+    },
+    {
+      "id": "e95a98f139858283bc49",
+      "sourceId": "hf-liquidai",
+      "source": "Liquid AI Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "d1-Omni-2B-ONNX",
+      "publishedAt": "2026-10-27T11:40:16.000Z",
+      "url": "https://huggingface.co/LiquidAI/d1-Omni-2B-ONNX"
+    },
+    {
+      "id": "0697ecfe69716748c944",
+      "sourceId": "hf-liquidai",
+      "source": "Liquid AI Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "d1-Omni-2B-MLX-8bit",
+      "publishedAt": "2026-10-27T11:39:17.000Z",
+      "url": "https://huggingface.co/LiquidAI/d1-Omni-2B-MLX-8bit"
+    },
+    {
+      "id": "aee1685e10d675e14fb4",
+      "sourceId": "hf-liquidai",
+      "source": "Liquid AI Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "d1-2B-MLX-fp16",
+      "publishedAt": "2026-10-27T11:38:33.000Z",
+      "url": "https://huggingface.co/LiquidAI/d1-2B-MLX-fp16"
+    },
+    {
+      "id": "ac149222b70713988022",
+      "sourceId": "hf-stabilityai",
+      "source": "Stability AI Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "sdxl-base_m1.0_npu",
+      "publishedAt": "2026-10-26T16:26:44.000Z",
+      "url": "https://huggingface.co/stabilityai/sdxl-base_m1.0_npu"
+    },
+    {
+      "id": "d6e7df09a40e5e92d396",
+      "sourceId": "hf-stabilityai",
+      "source": "Stability AI Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "stable-diffusion-3.5-medium_m1.0_npu",
+      "publishedAt": "2026-10-26T16:25:13.000Z",
+      "url": "https://huggingface.co/stabilityai/stable-diffusion-3.5-medium_m1.0_npu"
+    },
+    {
+      "id": "d424ccd2fa4a6f7b3121",
+      "sourceId": "hf-openbmb",
+      "source": "OpenBMB Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "MiniCPM-OCR-Jev-gguf",
+      "publishedAt": "2026-10-26T09:12:41.000Z",
+      "url": "https://huggingface.co/openbmb/MiniCPM-OCR-Jev-gguf"
+    },
+    {
+      "id": "21dd10df004f5ef5510d",
+      "sourceId": "hf-openbmb",
+      "source": "OpenBMB Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "MiniCPM-OCR-1.0-DSpark-gguf",
+      "publishedAt": "2026-10-26T08:46:38.000Z",
+      "url": "https://huggingface.co/openbmb/MiniCPM-OCR-1.0-DSpark-gguf"
+    },
+    {
+      "id": "540228a069c2a8099824",
+      "sourceId": "hf-openbmb",
+      "source": "OpenBMB Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "MiniCPM-OCR-1.0-DSpark",
+      "publishedAt": "2026-10-26T08:46:24.000Z",
+      "url": "https://huggingface.co/openbmb/MiniCPM-OCR-1.0-DSpark"
+    },
+    {
+      "id": "b9d422043679f5bdba01",
+      "sourceId": "hf-baai",
+      "source": "BAAI Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "MS-Human-700",
+      "publishedAt": "2026-10-25T13:50:09.000Z",
+      "url": "https://huggingface.co/BAAI/MS-Human-700"
+    },
+    {
+      "id": "b299bd1e7f9922aa42c5",
+      "sourceId": "hf-ibm-granite",
+      "source": "IBM Granite Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "granite-switch-4.1-30b-GGUF",
+      "publishedAt": "2026-10-22T22:00:51.000Z",
+      "url": "https://huggingface.co/ibm-granite/granite-switch-4.1-30b-GGUF"
+    },
+    {
+      "id": "d729a3467a3e2faa5bd3",
+      "sourceId": "hf-ibm-granite",
+      "source": "IBM Granite Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "granite-switch-4.1-8b-GGUF",
+      "publishedAt": "2026-10-22T22:00:51.000Z",
+      "url": "https://huggingface.co/ibm-granite/granite-switch-4.1-8b-GGUF"
+    },
+    {
+      "id": "2eb678169a42e5138185",
+      "sourceId": "hf-minimaxai",
+      "source": "MiniMax Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "MiniMax-M3.1-Flash",
+      "publishedAt": "2026-10-17T06:37:50.000Z",
+      "url": "https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash"
+    },
+    {
+      "id": "cac24968e5aa0d5bf28d",
+      "sourceId": "deepseek-models",
+      "source": "DeepSeek Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "DeepSeek-V4.1-Flash-1017",
+      "publishedAt": "2026-10-17T02:40:38.000Z",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017"
+    },
+    {
+      "id": "201bb3937ca1d21999d1",
+      "sourceId": "mistral-models",
+      "source": "Mistral Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "Mistral-Large-4-1T-A52B-NVFP4",
+      "publishedAt": "2026-10-15T19:09:41.000Z",
+      "url": "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B-NVFP4"
+    },
+    {
+      "id": "fed49de61c04d2c7b26c",
+      "sourceId": "hf-primeintellect",
+      "source": "Prime Intellect Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "DeepSeek-V4.1-Flash-bf16",
+      "publishedAt": "2026-10-15T00:16:19.000Z",
+      "url": "https://huggingface.co/PrimeIntellect/DeepSeek-V4.1-Flash-bf16"
+    },
+    {
+      "id": "85116ce0977b13bcf261",
+      "sourceId": "hf-ibm-granite",
+      "source": "IBM Granite Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "granite-switch-4.1-8b",
+      "publishedAt": "2026-10-14T21:38:09.000Z",
+      "url": "https://huggingface.co/ibm-granite/granite-switch-4.1-8b"
+    },
+    {
+      "id": "a497e469d565ccbca0ee",
+      "sourceId": "hf-ibm-granite",
+      "source": "IBM Granite Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "granite-switch-4.1-30b",
+      "publishedAt": "2026-10-14T21:23:12.000Z",
+      "url": "https://huggingface.co/ibm-granite/granite-switch-4.1-30b"
+    },
+    {
+      "id": "37ffb07af50ad22fba16",
+      "sourceId": "hf-ibm-granite",
+      "source": "IBM Granite Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "granite-speech-5.0-2b-GGUF",
+      "publishedAt": "2026-10-14T21:06:49.000Z",
+      "url": "https://huggingface.co/ibm-granite/granite-speech-5.0-2b-GGUF"
+    },
+    {
+      "id": "2be47e63ac6221bd4aee",
+      "sourceId": "hf-black-forest-labs",
+      "source": "Black Forest Labs Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "flux-3-image-klein-pup",
+      "publishedAt": "2026-10-14T20:40:29.000Z",
+      "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-pup"
+    },
+    {
+      "id": "a32db806ebeb7807e66f",
+      "sourceId": "mistral-models",
+      "source": "Mistral Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "Timestral-123M",
+      "publishedAt": "2026-10-14T17:51:04.000Z",
+      "url": "https://huggingface.co/mistralai/Timestral-123M"
+    },
+    {
+      "id": "94ce2d062943b1046eaf",
+      "sourceId": "mistral-models",
+      "source": "Mistral Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "Timestral-28M",
+      "publishedAt": "2026-10-14T17:50:53.000Z",
+      "url": "https://huggingface.co/mistralai/Timestral-28M"
+    },
+    {
+      "id": "113450c8b1125391437f",
+      "sourceId": "hf-ibm-granite",
+      "source": "IBM Granite Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "granite-vision-5.0-4b",
+      "publishedAt": "2026-10-14T15:47:02.000Z",
+      "url": "https://huggingface.co/ibm-granite/granite-vision-5.0-4b"
+    },
+    {
+      "id": "e5d2bc16de92d6a0baa6",
+      "sourceId": "mistral-models",
+      "source": "Mistral Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "Timestral-5M",
+      "publishedAt": "2026-10-14T13:41:13.000Z",
+      "url": "https://huggingface.co/mistralai/Timestral-5M"
+    },
+    {
+      "id": "5a9bda72c1d1f8342cc7",
+      "sourceId": "hf-black-forest-labs",
+      "source": "Black Forest Labs Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "flux-3-image-klein-comfy",
+      "publishedAt": "2026-10-14T12:00:13.000Z",
+      "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-comfy"
+    },
+    {
+      "id": "966584a0f435221c50f0",
+      "sourceId": "mistral-models",
+      "source": "Mistral Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "Timestral-209M",
+      "publishedAt": "2026-10-14T08:52:36.000Z",
+      "url": "https://huggingface.co/mistralai/Timestral-209M"
+    },
+    {
+      "id": "0deda4e2e5f1a4139180",
+      "sourceId": "hf-stepfun-ai",
+      "source": "StepFun Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "Step-5-Preview-NVFP4",
+      "publishedAt": "2026-10-14T02:59:00.000Z",
+      "url": "https://huggingface.co/stepfun-ai/Step-5-Preview-NVFP4"
+    },
+    {
+      "id": "fdfa7d470e108afa14d3",
+      "sourceId": "hf-black-forest-labs",
+      "source": "Black Forest Labs Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "flux-3-image-klein",
+      "publishedAt": "2026-10-13T10:58:40.000Z",
+      "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein"
+    },
+    {
+      "id": "7ced3ff173c2a6de2da9",
+      "sourceId": "hf-black-forest-labs",
+      "source": "Black Forest Labs Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "flux-3-image-klein-base",
+      "publishedAt": "2026-10-13T10:19:46.000Z",
+      "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein-base"
+    },
+    {
+      "id": "9a468bdac7a6ddf1d728",
+      "sourceId": "hf-servicenow-ai",
+      "source": "ServiceNow AI Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "Apriel-Voice-27B-preview",
+      "publishedAt": "2026-10-13T09:07:53.000Z",
+      "url": "https://huggingface.co/ServiceNow-AI/Apriel-Voice-27B-preview"
+    },
+    {
+      "id": "167c7efa09e6db366774",
+      "sourceId": "qwen-models",
+      "source": "Qwen Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "Qwen-Image-2.1-Turbo",
+      "publishedAt": "2026-10-09T04:50:01.000Z",
+      "url": "https://huggingface.co/Qwen/Qwen-Image-2.1-Turbo"
+    },
+    {
+      "id": "12029d5c336bcf6fa381",
+      "sourceId": "mistral-models",
+      "source": "Mistral Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "LIDstral-Arabic",
+      "publishedAt": "2026-10-08T11:37:05.000Z",
+      "url": "https://huggingface.co/mistralai/LIDstral-Arabic"
+    },
+    {
+      "id": "a91e404b2bda93f1a36e",
+      "sourceId": "mistral-models",
+      "source": "Mistral Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "Voxtral-Mini-4B-Realtime-Arabic",
+      "publishedAt": "2026-10-08T11:36:06.000Z",
+      "url": "https://huggingface.co/mistralai/Voxtral-Mini-4B-Realtime-Arabic"
+    },
+    {
+      "id": "ede2abcb80a97402fa07",
+      "sourceId": "hf-ibm-granite",
+      "source": "IBM Granite Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "granite-speech-5.0-2b",
+      "publishedAt": "2026-10-07T16:10:49.000Z",
+      "url": "https://huggingface.co/ibm-granite/granite-speech-5.0-2b"
+    },
+    {
+      "id": "6b5123305cb498f2a0d2",
+      "sourceId": "hf-primeintellect",
+      "source": "Prime Intellect Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "Qwen3.5-4B-untied",
+      "publishedAt": "2026-10-05T05:03:19.000Z",
+      "url": "https://huggingface.co/PrimeIntellect/Qwen3.5-4B-untied"
+    },
+    {
+      "id": "a9d83f86a422c1638a17",
+      "sourceId": "hf-primeintellect",
+      "source": "Prime Intellect Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "Qwen3-4B-Instruct-2507-untied",
+      "publishedAt": "2026-10-05T05:02:35.000Z",
+      "url": "https://huggingface.co/PrimeIntellect/Qwen3-4B-Instruct-2507-untied"
+    },
+    {
+      "id": "9f8a29979d00df349a29",
+      "sourceId": "hf-primeintellect",
+      "source": "Prime Intellect Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "Qwen3-0.6B-Reverse-Text-SFT-untied",
+      "publishedAt": "2026-10-05T00:22:12.000Z",
+      "url": "https://huggingface.co/PrimeIntellect/Qwen3-0.6B-Reverse-Text-SFT-untied"
+    },
+    {
+      "id": "41c9f8ddc8693723533b",
+      "sourceId": "hf-primeintellect",
+      "source": "Prime Intellect Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "Qwen3-0.6B-untied",
+      "publishedAt": "2026-10-05T00:21:42.000Z",
+      "url": "https://huggingface.co/PrimeIntellect/Qwen3-0.6B-untied"
+    },
+    {
+      "id": "b47b62310276c9158009",
+      "sourceId": "hf-primeintellect",
+      "source": "Prime Intellect Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "Qwen3.5-0.8B-Reverse-Text-RL",
+      "publishedAt": "2026-10-04T19:01:20.000Z",
+      "url": "https://huggingface.co/PrimeIntellect/Qwen3.5-0.8B-Reverse-Text-RL"
+    },
+    {
+      "id": "53195900ceaa3e6f78b7",
+      "sourceId": "hf-primeintellect",
+      "source": "Prime Intellect Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "Qwen3.5-0.8B-Reverse-Text-SFT",
+      "publishedAt": "2026-10-04T19:01:05.000Z",
+      "url": "https://huggingface.co/PrimeIntellect/Qwen3.5-0.8B-Reverse-Text-SFT"
+    },
+    {
+      "id": "c4fda3af13f4dabfb7ca",
+      "sourceId": "hf-ibm-granite",
+      "source": "IBM Granite Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "ensemble-forecasting-with-ibm-granite-time-series",
+      "publishedAt": "2026-10-01T16:28:23.000Z",
+      "url": "https://huggingface.co/ibm-granite/ensemble-forecasting-with-ibm-granite-time-series"
+    },
+    {
+      "id": "065672dd5c7a1fa2ab87",
+      "sourceId": "hf-ibm-granite",
+      "source": "IBM Granite Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "granite-4.1-8b-llmon-preview",
+      "publishedAt": "2026-10-01T14:00:06.000Z",
+      "url": "https://huggingface.co/ibm-granite/granite-4.1-8b-llmon-preview"
+    },
+    {
+      "id": "da867975a5a80708b836",
+      "sourceId": "mistral-models",
+      "source": "Mistral Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "Mistral-Large-4-1T-A52B",
+      "publishedAt": "2026-09-30T18:35:13.000Z",
+      "url": "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B"
+    },
+    {
+      "id": "c81bf8d963ba538dfff1",
+      "sourceId": "hf-baai",
+      "source": "BAAI Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "AREX-2",
+      "publishedAt": "2026-09-29T17:56:21.000Z",
+      "url": "https://huggingface.co/BAAI/AREX-2"
+    },
+    {
+      "id": "f03a1aea02d05a7e7880",
+      "sourceId": "hf-xiaomimimo",
+      "source": "Xiaomi MiMo Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "MiMo-V2.6-Flash-MOPD",
+      "publishedAt": "2026-09-27T04:01:00.000Z",
+      "url": "https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Flash-MOPD"
+    },
+    {
+      "id": "1d24c97a353b6f912c63",
+      "sourceId": "hf-xiaomimimo",
+      "source": "Xiaomi MiMo Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "MiMo-V2.6-Pro-MOPD",
+      "publishedAt": "2026-09-27T03:58:00.000Z",
+      "url": "https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Pro-MOPD"
+    },
+    {
+      "id": "ce12d6ce94ea0b1fcd82",
+      "sourceId": "hf-google",
+      "source": "Google Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "cellgemma-e4b",
+      "publishedAt": "2026-09-27T03:08:55.000Z",
+      "url": "https://huggingface.co/google/cellgemma-e4b"
+    },
+    {
+      "id": "66099d3e9e178de110e6",
+      "sourceId": "hf-primeintellect",
+      "source": "Prime Intellect Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "DeepSeek-V4-Flash-Base-bf16",
+      "publishedAt": "2026-09-22T17:14:44.000Z",
+      "url": "https://huggingface.co/PrimeIntellect/DeepSeek-V4-Flash-Base-bf16"
+    },
+    {
+      "id": "9566d6b0848ab169374a",
+      "sourceId": "hf-black-forest-labs",
+      "source": "Black Forest Labs Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "flux-3-action-droid",
+      "publishedAt": "2026-09-22T10:39:28.000Z",
+      "url": "https://huggingface.co/black-forest-labs/flux-3-action-droid"
+    },
+    {
+      "id": "9fc4f9bbb7014592a63b",
+      "sourceId": "hf-black-forest-labs",
+      "source": "Black Forest Labs Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "flux-3-action-so101",
+      "publishedAt": "2026-09-22T10:39:06.000Z",
+      "url": "https://huggingface.co/black-forest-labs/flux-3-action-so101"
+    },
+    {
+      "id": "9cb25040e003bf7baf03",
+      "sourceId": "hf-black-forest-labs",
+      "source": "Black Forest Labs Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "flux-3-action-base",
+      "publishedAt": "2026-09-22T10:36:43.000Z",
+      "url": "https://huggingface.co/black-forest-labs/flux-3-action-base"
+    },
+    {
+      "id": "3f93d1ce366fa79836c6",
+      "sourceId": "hf-xiaomimimo",
+      "source": "Xiaomi MiMo Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "MiMo-V2.6-Distill-Qwen-9B",
+      "publishedAt": "2026-09-21T18:18:40.000Z",
+      "url": "https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Distill-Qwen-9B"
+    },
+    {
+      "id": "35263ae93b4bd058754a",
+      "sourceId": "hf-xiaomimimo",
+      "source": "Xiaomi MiMo Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "MiMo-V2.6-Flash-RL",
+      "publishedAt": "2026-09-21T15:39:51.000Z",
+      "url": "https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Flash-RL"
+    },
+    {
+      "id": "6f92c274a23e32dd53ed",
+      "sourceId": "hf-xiaomimimo",
+      "source": "Xiaomi MiMo Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "MiMo-V2.6-Pro-RL",
+      "publishedAt": "2026-09-21T15:39:33.000Z",
+      "url": "https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Pro-RL"
+    },
+    {
+      "id": "413e4ee860ab5e965ff1",
+      "sourceId": "qwen-models",
+      "source": "Qwen Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "Qwen-Image-2.1-PE-I2I",
+      "publishedAt": "2026-09-20T08:46:47.000Z",
+      "url": "https://huggingface.co/Qwen/Qwen-Image-2.1-PE-I2I"
+    },
+    {
+      "id": "5eedd09eb4922e0c4f48",
+      "sourceId": "qwen-models",
+      "source": "Qwen Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "Qwen-Image-2.1-PE-T2I",
+      "publishedAt": "2026-09-20T08:45:29.000Z",
+      "url": "https://huggingface.co/Qwen/Qwen-Image-2.1-PE-T2I"
+    },
+    {
+      "id": "aeb26c41ce00351891d8",
+      "sourceId": "hf-stepfun-ai",
+      "source": "StepFun Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "Step-5-Preview-BF16",
+      "publishedAt": "2026-09-20T03:52:06.000Z",
+      "url": "https://huggingface.co/stepfun-ai/Step-5-Preview-BF16"
+    },
+    {
+      "id": "d0580aa676e852758477",
+      "sourceId": "hf-stepfun-ai",
+      "source": "StepFun Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "Step-5-Preview",
+      "publishedAt": "2026-09-20T03:15:06.000Z",
+      "url": "https://huggingface.co/stepfun-ai/Step-5-Preview"
+    },
+    {
+      "id": "b771ac66fa6961e7246d",
+      "sourceId": "hf-baai",
+      "source": "BAAI Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "Brainmu-Spike",
+      "publishedAt": "2026-09-16T10:18:58.000Z",
+      "url": "https://huggingface.co/BAAI/Brainmu-Spike"
+    },
+    {
+      "id": "d39e2bba89e702de0b41",
+      "sourceId": "hf-primeintellect",
+      "source": "Prime Intellect Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "DeepSeek-V4-Flash-0731-bf16",
+      "publishedAt": "2026-09-14T19:00:26.000Z",
+      "url": "https://huggingface.co/PrimeIntellect/DeepSeek-V4-Flash-0731-bf16"
+    },
+    {
+      "id": "4e50efa7abaa8516227d",
+      "sourceId": "hf-google",
+      "source": "Google Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "embeddinggemma-2",
+      "publishedAt": "2026-09-14T14:53:42.000Z",
+      "url": "https://huggingface.co/google/embeddinggemma-2"
+    },
+    {
+      "id": "3cc50d0356230bcbb995",
+      "sourceId": "qwen-models",
+      "source": "Qwen Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "Qwen-Image-2.1",
+      "publishedAt": "2026-09-14T03:47:26.000Z",
+      "url": "https://huggingface.co/Qwen/Qwen-Image-2.1"
+    },
+    {
+      "id": "42eedd7634608199749c",
+      "sourceId": "hf-baai",
+      "source": "BAAI Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "AIDD",
+      "publishedAt": "2026-09-10T02:21:00.000Z",
+      "url": "https://huggingface.co/BAAI/AIDD"
+    },
+    {
+      "id": "5c348986a15182f2f224",
+      "sourceId": "deepseek-models",
+      "source": "DeepSeek Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "DeepSeek-V4.1-Flash",
+      "publishedAt": "2026-09-10T02:17:58.000Z",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash"
+    },
+    {
+      "id": "63d631c9f4c6e41a8342",
+      "sourceId": "hf-coherelabs",
+      "source": "Cohere Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "tiny-aya-base-32K",
+      "publishedAt": "2026-09-08T15:11:52.000Z",
+      "url": "https://huggingface.co/CohereLabs/tiny-aya-base-32K"
+    },
+    {
+      "id": "680ae09faa32ecea5c8d",
+      "sourceId": "hf-baai",
+      "source": "BAAI Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "ConsiSpace",
+      "publishedAt": "2026-09-04T12:16:11.000Z",
+      "url": "https://huggingface.co/BAAI/ConsiSpace"
+    },
+    {
+      "id": "5541db861f6821a7d1d3",
+      "sourceId": "hf-baai",
+      "source": "BAAI Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "Recon2Reason-Reasoning-4B",
+      "publishedAt": "2026-09-03T08:02:42.000Z",
+      "url": "https://huggingface.co/BAAI/Recon2Reason-Reasoning-4B"
+    },
+    {
+      "id": "3156e55b27ce9c4c79d8",
+      "sourceId": "hf-coherelabs",
+      "source": "Cohere Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "tiny-aya-en-thinker",
+      "publishedAt": "2026-09-02T15:29:28.000Z",
+      "url": "https://huggingface.co/CohereLabs/tiny-aya-en-thinker"
+    },
+    {
+      "id": "f43c96eba6d88bbdeb15",
+      "sourceId": "hf-coherelabs",
+      "source": "Cohere Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "tiny-aya-l2-thinker",
+      "publishedAt": "2026-09-02T15:22:12.000Z",
+      "url": "https://huggingface.co/CohereLabs/tiny-aya-l2-thinker"
+    },
+    {
+      "id": "1d69ba816a58f8294c8c",
+      "sourceId": "hf-google",
+      "source": "Google Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "gnm-v3",
+      "publishedAt": "2026-09-01T17:03:30.000Z",
+      "url": "https://huggingface.co/google/gnm-v3"
+    },
+    {
+      "id": "7f595fc256c3122c062e",
+      "sourceId": "hf-jinaai",
+      "source": "Jina AI Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "jina-ocr-v1",
+      "publishedAt": "2026-09-01T07:55:38.000Z",
+      "url": "https://huggingface.co/jinaai/jina-ocr-v1"
+    },
+    {
+      "id": "20c9f9de702fe722311f",
+      "sourceId": "deepseek-models",
+      "source": "DeepSeek Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "DeepSeek-V4-Flash-Vision-Exp",
+      "publishedAt": "2026-08-31T06:16:18.000Z",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-Vision-Exp"
+    },
+    {
+      "id": "8fa15b72d360726f82c6",
+      "sourceId": "qwen-models",
+      "source": "Qwen Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "Qwen-Drive-1.0-4B",
+      "publishedAt": "2026-08-27T08:14:27.000Z",
+      "url": "https://huggingface.co/Qwen/Qwen-Drive-1.0-4B"
+    },
+    {
+      "id": "e73a961a2af515c50eac",
+      "sourceId": "hf-zai-org",
+      "source": "Z.ai Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "GLM-5.3-Flash-BF16",
+      "publishedAt": "2026-08-25T06:45:05.000Z",
+      "url": "https://huggingface.co/zai-org/GLM-5.3-Flash-BF16"
+    },
+    {
+      "id": "112f87e2cbb33b7fa7fe",
+      "sourceId": "hf-zai-org",
+      "source": "Z.ai Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "GLM-5.3-BF16",
+      "publishedAt": "2026-08-25T06:43:55.000Z",
+      "url": "https://huggingface.co/zai-org/GLM-5.3-BF16"
+    },
+    {
+      "id": "5302786105ea2e93f144",
+      "sourceId": "hf-zai-org",
+      "source": "Z.ai Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "GLM-5.3-Flash",
+      "publishedAt": "2026-08-25T06:43:14.000Z",
+      "url": "https://huggingface.co/zai-org/GLM-5.3-Flash"
+    },
+    {
+      "id": "4424584ee706d4b4f373",
+      "sourceId": "hf-zai-org",
+      "source": "Z.ai Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "GLM-5.3",
+      "publishedAt": "2026-08-25T06:42:50.000Z",
+      "url": "https://huggingface.co/zai-org/GLM-5.3"
+    },
+    {
+      "id": "3d72f61333f55bdf5a17",
+      "sourceId": "hf-google",
+      "source": "Google Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "timesfm-3.0-pytorch",
+      "publishedAt": "2026-08-24T22:05:51.000Z",
+      "url": "https://huggingface.co/google/timesfm-3.0-pytorch"
+    },
+    {
+      "id": "611ad27beb84f4519a3e",
+      "sourceId": "qwen-models",
+      "source": "Qwen Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "Qwen3.8-Flash-Next-FP8",
+      "publishedAt": "2026-08-24T08:25:23.000Z",
+      "url": "https://huggingface.co/Qwen/Qwen3.8-Flash-Next-FP8"
+    },
+    {
+      "id": "eb79656c925ccbff0eee",
+      "sourceId": "qwen-models",
+      "source": "Qwen Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "Qwen3.8-Flash-Next",
+      "publishedAt": "2026-08-24T08:24:59.000Z",
+      "url": "https://huggingface.co/Qwen/Qwen3.8-Flash-Next"
+    },
+    {
+      "id": "9536f8ac7de9fd4ba062",
+      "sourceId": "hf-google",
+      "source": "Google Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "tipsv1-g14-lowres",
+      "publishedAt": "2026-08-19T16:41:21.000Z",
+      "url": "https://huggingface.co/google/tipsv1-g14-lowres"
+    },
+    {
+      "id": "e11d88f393daa355d00a",
+      "sourceId": "hf-google",
+      "source": "Google Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "tipsv1-g14",
+      "publishedAt": "2026-08-19T16:40:35.000Z",
+      "url": "https://huggingface.co/google/tipsv1-g14"
+    },
+    {
+      "id": "99e40f2d8ba62f155bd4",
+      "sourceId": "hf-google",
+      "source": "Google Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "tipsv1-so400m14",
+      "publishedAt": "2026-08-19T15:02:28.000Z",
+      "url": "https://huggingface.co/google/tipsv1-so400m14"
+    },
+    {
+      "id": "f9592b3a319e469ac67b",
+      "sourceId": "hf-google",
+      "source": "Google Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "tipsv1-l14",
+      "publishedAt": "2026-08-19T14:56:11.000Z",
+      "url": "https://huggingface.co/google/tipsv1-l14"
+    },
+    {
+      "id": "94767724b44d98bc3775",
+      "sourceId": "hf-google",
+      "source": "Google Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "tipsv1-b14",
+      "publishedAt": "2026-08-19T14:48:47.000Z",
+      "url": "https://huggingface.co/google/tipsv1-b14"
+    },
+    {
+      "id": "495b84d36797d3aed8be",
+      "sourceId": "hf-google",
+      "source": "Google Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "tipsv1-s14",
+      "publishedAt": "2026-08-19T14:43:49.000Z",
+      "url": "https://huggingface.co/google/tipsv1-s14"
+    },
+    {
+      "id": "873be9374146db727f66",
+      "sourceId": "hf-coherelabs",
+      "source": "Cohere Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "North-Small-Translate-1.0-w4a16",
+      "publishedAt": "2026-08-14T18:35:28.000Z",
+      "url": "https://huggingface.co/CohereLabs/North-Small-Translate-1.0-w4a16"
+    },
+    {
+      "id": "425ce7e071084dbf2946",
+      "sourceId": "hf-coherelabs",
+      "source": "Cohere Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "North-Small-Translate-1.0",
+      "publishedAt": "2026-08-14T18:35:27.000Z",
+      "url": "https://huggingface.co/CohereLabs/North-Small-Translate-1.0"
+    },
+    {
+      "id": "f793aa5c2b8349b883fa",
+      "sourceId": "hf-coherelabs",
+      "source": "Cohere Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "North-Small-Translate-1.0-fp8",
+      "publishedAt": "2026-08-14T18:35:25.000Z",
+      "url": "https://huggingface.co/CohereLabs/North-Small-Translate-1.0-fp8"
+    },
+    {
+      "id": "034c2462b05d2238837f",
+      "sourceId": "qwen-models",
+      "source": "Qwen Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "Qwen3.8-27B-FP8",
+      "publishedAt": "2026-08-13T08:01:58.000Z",
+      "url": "https://huggingface.co/Qwen/Qwen3.8-27B-FP8"
+    },
+    {
+      "id": "b96a45c2e08370dfb4cd",
+      "sourceId": "deepseek-models",
+      "source": "DeepSeek Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "DeepSeek-V4-Pro-0813",
+      "publishedAt": "2026-08-13T03:05:06.000Z",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro-0813"
+    },
+    {
+      "id": "39a86a8b6d4d6cda9bd4",
+      "sourceId": "hf-coherelabs",
+      "source": "Cohere Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "North-Micro-Vision-Instruct",
+      "publishedAt": "2026-08-10T13:20:37.000Z",
+      "url": "https://huggingface.co/CohereLabs/North-Micro-Vision-Instruct"
+    },
+    {
+      "id": "2bc2cf30ffd56fe14edd",
+      "sourceId": "qwen-models",
+      "source": "Qwen Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "Qwen3.8-2.4T-A95B",
+      "publishedAt": "2026-08-08T01:50:52.000Z",
+      "url": "https://huggingface.co/Qwen/Qwen3.8-2.4T-A95B"
+    },
+    {
+      "id": "f1718a36a4bd5b8782cd",
+      "sourceId": "qwen-models",
+      "source": "Qwen Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "Qwen3.8-2.4T-A95B-FP8",
+      "publishedAt": "2026-08-08T01:49:49.000Z",
+      "url": "https://huggingface.co/Qwen/Qwen3.8-2.4T-A95B-FP8"
+    },
+    {
+      "id": "7f4a080681f7ab2ffb23",
+      "sourceId": "hf-minimaxai",
+      "source": "MiniMax Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "MiniMax-Music3",
+      "publishedAt": "2026-08-07T12:23:29.000Z",
+      "url": "https://huggingface.co/MiniMaxAI/MiniMax-Music3"
+    },
+    {
+      "id": "ca26bca182f697df2bca",
+      "sourceId": "qwen-models",
+      "source": "Qwen Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "Qwen3.8-27B",
+      "publishedAt": "2026-08-05T08:22:59.000Z",
+      "url": "https://huggingface.co/Qwen/Qwen3.8-27B"
+    },
+    {
+      "id": "e9ff22500873e9827abc",
+      "sourceId": "hf-google",
+      "source": "Google Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "tabfm-1.1.0-pytorch",
+      "publishedAt": "2026-07-31T16:21:45.000Z",
+      "url": "https://huggingface.co/google/tabfm-1.1.0-pytorch"
+    },
+    {
+      "id": "a1a747f4e1222f585211",
+      "sourceId": "deepseek-models",
+      "source": "DeepSeek Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "DeepSeek-V4-Flash-0731",
+      "publishedAt": "2026-07-31T07:30:24.000Z",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-0731"
+    },
+    {
+      "id": "1f0e60fded5cff012ee3",
+      "sourceId": "hf-minimaxai",
+      "source": "MiniMax Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "MiniMax-H3",
+      "publishedAt": "2026-07-28T10:45:18.000Z",
+      "url": "https://huggingface.co/MiniMaxAI/MiniMax-H3"
+    },
+    {
+      "id": "02bf4ec0b4bc4d416c6c",
+      "sourceId": "hf-coherelabs",
+      "source": "Cohere Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "North-Mini-Code-1.0-eagle",
+      "publishedAt": "2026-07-24T19:12:35.000Z",
+      "url": "https://huggingface.co/CohereLabs/North-Mini-Code-1.0-eagle"
+    },
+    {
+      "id": "ffe1fb58114df4938827",
+      "sourceId": "hf-jinaai",
+      "source": "Jina AI Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "jina-reranker-v3.5-mlx",
+      "publishedAt": "2026-07-24T08:11:14.000Z",
+      "url": "https://huggingface.co/jinaai/jina-reranker-v3.5-mlx"
+    },
+    {
+      "id": "ea02c80b4b0bd1b562db",
+      "sourceId": "hf-jinaai",
+      "source": "Jina AI Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "jina-reranker-v3.5-GGUF",
+      "publishedAt": "2026-07-24T07:56:05.000Z",
+      "url": "https://huggingface.co/jinaai/jina-reranker-v3.5-GGUF"
+    },
+    {
+      "id": "6eb0b7e57e94aedf1efd",
+      "sourceId": "hf-primeintellect",
+      "source": "Prime Intellect Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "Laguna-XS.2-jlens",
+      "publishedAt": "2026-07-17T16:44:52.000Z",
+      "url": "https://huggingface.co/PrimeIntellect/Laguna-XS.2-jlens"
+    },
+    {
+      "id": "bf51382aab72999921c6",
+      "sourceId": "hf-primeintellect",
+      "source": "Prime Intellect Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "inkling-jlens",
+      "publishedAt": "2026-07-17T00:29:52.000Z",
+      "url": "https://huggingface.co/PrimeIntellect/inkling-jlens"
+    },
+    {
+      "id": "507d9a774b79059e287f",
+      "sourceId": "mistral-models",
+      "source": "Mistral Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "Shieldstral-1.0-3B",
+      "publishedAt": "2026-07-16T10:24:13.000Z",
+      "url": "https://huggingface.co/mistralai/Shieldstral-1.0-3B"
+    },
+    {
+      "id": "6558eff039f4fe36e2b2",
+      "sourceId": "hf-jinaai",
+      "source": "Jina AI Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "jina-reranker-v3.5",
+      "publishedAt": "2026-07-14T10:01:14.000Z",
+      "url": "https://huggingface.co/jinaai/jina-reranker-v3.5"
+    },
+    {
+      "id": "4ea61d0b2045224ae59f",
+      "sourceId": "hf-xiaomimimo",
+      "source": "Xiaomi MiMo Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "MiMo-V2.5-DFlash",
+      "publishedAt": "2026-07-03T11:18:28.000Z",
+      "url": "https://huggingface.co/XiaomiMiMo/MiMo-V2.5-DFlash"
+    },
+    {
+      "id": "8afa830570ae6a39db67",
+      "sourceId": "hf-bytedance-seed",
+      "source": "ByteDance Seed Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "PAR",
+      "publishedAt": "2026-07-03T00:07:55.000Z",
+      "url": "https://huggingface.co/ByteDance-Seed/PAR"
+    },
+    {
+      "id": "8d80cb94a02d997e5a85",
+      "sourceId": "mistral-models",
+      "source": "Mistral Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "Leanstral-1.5-119B-A6B",
+      "publishedAt": "2026-07-01T16:43:19.000Z",
+      "url": "https://huggingface.co/mistralai/Leanstral-1.5-119B-A6B"
+    },
+    {
+      "id": "962405b7232cbbdae706",
+      "sourceId": "hf-google",
+      "source": "Google Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "tabfm-1.0.0-jax",
+      "publishedAt": "2026-06-29T23:04:41.000Z",
+      "url": "https://huggingface.co/google/tabfm-1.0.0-jax"
+    },
+    {
+      "id": "27d324df069815e3a5e3",
+      "sourceId": "deepseek-models",
+      "source": "DeepSeek Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "eagle3_gemma4_12b_ttt7",
+      "publishedAt": "2026-06-28T12:37:17.000Z",
+      "url": "https://huggingface.co/deepseek-ai/eagle3_gemma4_12b_ttt7"
+    },
+    {
+      "id": "8cc9ea139028318c4cb9",
+      "sourceId": "deepseek-models",
+      "source": "DeepSeek Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "eagle3_qwen3_14b_ttt7",
+      "publishedAt": "2026-06-28T12:36:20.000Z",
+      "url": "https://huggingface.co/deepseek-ai/eagle3_qwen3_14b_ttt7"
+    },
+    {
+      "id": "7f8567ec77fa4abf249f",
+      "sourceId": "deepseek-models",
+      "source": "DeepSeek Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "eagle3_qwen3_8b_ttt7",
+      "publishedAt": "2026-06-28T12:35:29.000Z",
+      "url": "https://huggingface.co/deepseek-ai/eagle3_qwen3_8b_ttt7"
+    },
+    {
+      "id": "a7c5725dec71abaa34ef",
+      "sourceId": "deepseek-models",
+      "source": "DeepSeek Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "eagle3_qwen3_4b_ttt7",
+      "publishedAt": "2026-06-28T12:34:59.000Z",
+      "url": "https://huggingface.co/deepseek-ai/eagle3_qwen3_4b_ttt7"
+    },
+    {
+      "id": "f8ea5e7e4d84d96f83f7",
+      "sourceId": "deepseek-models",
+      "source": "DeepSeek Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "dflash_gemma4_12b_block7",
+      "publishedAt": "2026-06-28T12:33:24.000Z",
+      "url": "https://huggingface.co/deepseek-ai/dflash_gemma4_12b_block7"
+    },
+    {
+      "id": "1e2fc16b6b7dcd7736c0",
+      "sourceId": "deepseek-models",
+      "source": "DeepSeek Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "dflash_qwen3_14b_block7",
+      "publishedAt": "2026-06-28T12:31:30.000Z",
+      "url": "https://huggingface.co/deepseek-ai/dflash_qwen3_14b_block7"
+    },
+    {
+      "id": "18a0cfaa912b6f5d6ee6",
+      "sourceId": "deepseek-models",
+      "source": "DeepSeek Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "dflash_qwen3_8b_block7",
+      "publishedAt": "2026-06-28T12:30:07.000Z",
+      "url": "https://huggingface.co/deepseek-ai/dflash_qwen3_8b_block7"
+    },
+    {
+      "id": "40878acbca1fb3c8f6ac",
+      "sourceId": "deepseek-models",
+      "source": "DeepSeek Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "dflash_qwen3_4b_block7",
+      "publishedAt": "2026-06-28T12:29:12.000Z",
+      "url": "https://huggingface.co/deepseek-ai/dflash_qwen3_4b_block7"
+    },
+    {
+      "id": "3e673cee336bd32f1caa",
+      "sourceId": "deepseek-models",
+      "source": "DeepSeek Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "dspark_gemma4_12b_block7",
+      "publishedAt": "2026-06-28T12:27:36.000Z",
+      "url": "https://huggingface.co/deepseek-ai/dspark_gemma4_12b_block7"
+    },
+    {
+      "id": "3308391701c1100916d4",
+      "sourceId": "deepseek-models",
+      "source": "DeepSeek Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "dspark_qwen3_14b_block7",
+      "publishedAt": "2026-06-28T12:25:33.000Z",
+      "url": "https://huggingface.co/deepseek-ai/dspark_qwen3_14b_block7"
+    },
+    {
+      "id": "8a255abcc5f64078692c",
+      "sourceId": "qwen-models",
+      "source": "Qwen Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "Qwen3-ForcedAligner-0.6B-hf",
+      "publishedAt": "2026-06-26T08:42:01.000Z",
+      "url": "https://huggingface.co/Qwen/Qwen3-ForcedAligner-0.6B-hf"
+    },
+    {
+      "id": "b2aa15b678d730bd074d",
+      "sourceId": "qwen-models",
+      "source": "Qwen Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "Qwen3-ASR-0.6B-hf",
+      "publishedAt": "2026-06-26T08:39:00.000Z",
+      "url": "https://huggingface.co/Qwen/Qwen3-ASR-0.6B-hf"
+    },
+    {
+      "id": "ca9fd26ec79c6a6ae1cb",
+      "sourceId": "hf-coherelabs",
+      "source": "Cohere Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "cohere-transcribe-arabic-07-2026",
+      "publishedAt": "2026-06-18T19:44:59.000Z",
+      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-arabic-07-2026"
+    }
+  ]
+}

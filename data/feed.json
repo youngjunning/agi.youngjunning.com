@@ -2,6 +2,16 @@
   "schemaVersion": 1,
   "items": [
     {
+      "id": "b8a2251eb2c0033875d8",
+      "sourceId": "promptfoo",
+      "source": "Promptfoo",
+      "category": "评测",
+      "kind": "版本",
+      "title": "Promptfoo 0.128.0",
+      "publishedAt": "2026-12-13T07:33:50.000Z",
+      "url": "https://github.com/promptfoo/promptfoo/releases/tag/0.128.0"
+    },
+    {
       "id": "4e5be9533d10f5a25f59",
       "sourceId": "litellm",
       "source": "LiteLLM",
@@ -162,6 +172,36 @@
       "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.3"
     },
     {
+      "id": "079333dc24dfa216e99f",
+      "sourceId": "phoenix",
+      "source": "Arize Phoenix",
+      "category": "评测",
+      "kind": "版本",
+      "title": "Arize Phoenix 23.0.0",
+      "publishedAt": "2026-12-11T22:00:05.000Z",
+      "url": "https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-v23.0.0"
+    },
+    {
+      "id": "f4981232111434074285",
+      "sourceId": "langfuse",
+      "source": "Langfuse",
+      "category": "评测",
+      "kind": "版本",
+      "title": "Langfuse v4.98.0",
+      "publishedAt": "2026-12-11T21:49:19.000Z",
+      "url": "https://github.com/langfuse/langfuse/releases/tag/v4.98.0"
+    },
+    {
+      "id": "901cf1e5245589b40682",
+      "sourceId": "hf-nvidia",
+      "source": "NVIDIA Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "EgoHand-v2-EA",
+      "publishedAt": "2026-12-11T20:41:39.000Z",
+      "url": "https://huggingface.co/nvidia/EgoHand-v2-EA"
+    },
+    {
       "id": "2e704767775667bc5bfc",
       "sourceId": "claude-code",
       "source": "Claude Code",
@@ -170,6 +210,16 @@
       "title": "Claude Code v2.1.346",
       "publishedAt": "2026-12-11T19:54:56.000Z",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.346"
+    },
+    {
+      "id": "2adeb31678f003a01c81",
+      "sourceId": "hf-nvidia",
+      "source": "NVIDIA Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "NV-KERMT-70M-v2-1",
+      "publishedAt": "2026-12-11T19:13:44.000Z",
+      "url": "https://huggingface.co/nvidia/NV-KERMT-70M-v2-1"
     },
     {
       "id": "c530ccf1893932c2fbed",
@@ -182,6 +232,26 @@
       "url": "https://openai.com/index/introducing-gpt-6-3-astra"
     },
     {
+      "id": "81347a491d44a8a806f0",
+      "sourceId": "crewai",
+      "source": "CrewAI",
+      "category": "智能体",
+      "kind": "版本",
+      "title": "CrewAI 1.15.52",
+      "publishedAt": "2026-12-11T18:52:28.000Z",
+      "url": "https://github.com/crewAIInc/crewAI/releases/tag/1.15.52"
+    },
+    {
+      "id": "52bce7ee3a369de35f27",
+      "sourceId": "pydantic-ai",
+      "source": "Pydantic AI",
+      "category": "智能体",
+      "kind": "版本",
+      "title": "Pydantic AI v2.81.0",
+      "publishedAt": "2026-12-11T18:51:02.000Z",
+      "url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.81.0"
+    },
+    {
       "id": "0ccddec4cba8231cf3ea",
       "sourceId": "google-research",
       "source": "Google Research",
@@ -190,6 +260,16 @@
       "title": "10 years: From a landmark paper to one million AI eye screenings",
       "publishedAt": "2026-12-11T17:00:02.000Z",
       "url": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/"
+    },
+    {
+      "id": "b99c0e83f86348cd6e62",
+      "sourceId": "mcp-registry",
+      "source": "MCP Registry",
+      "category": "Agent Runtime",
+      "kind": "版本",
+      "title": "MCP Registry v1.8.26",
+      "publishedAt": "2026-12-11T15:44:22.000Z",
+      "url": "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.26"
     },
     {
       "id": "c15bef7450e2c4bc4043",
@@ -212,6 +292,16 @@
       "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/"
     },
     {
+      "id": "997d6d3140026837bf06",
+      "sourceId": "agno",
+      "source": "Agno",
+      "category": "智能体",
+      "kind": "版本",
+      "title": "Agno v3.3.3",
+      "publishedAt": "2026-12-11T14:56:50.000Z",
+      "url": "https://github.com/agno-agi/agno/releases/tag/v3.3.3"
+    },
+    {
       "id": "2facd0b0efac07860a7c",
       "sourceId": "cloudflare-ai",
       "source": "Cloudflare AI",
@@ -220,6 +310,16 @@
       "title": "Open-sourcing Infire: Lessons from building an inference engine in Rust",
       "publishedAt": "2026-12-11T14:00:00.000Z",
       "url": "https://blog.cloudflare.com/open-sourcing-infire/"
+    },
+    {
+      "id": "fec3804cf74246d64973",
+      "sourceId": "mcp-registry",
+      "source": "MCP Registry",
+      "category": "Agent Runtime",
+      "kind": "版本",
+      "title": "MCP Registry v1.8.25",
+      "publishedAt": "2026-12-11T09:29:23.000Z",
+      "url": "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.25"
     },
     {
       "id": "540a8f8ffb2b751f35b6",
@@ -272,6 +372,56 @@
       "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.1"
     },
     {
+      "id": "a813e656f3154fcdecbe",
+      "sourceId": "hf-microsoft",
+      "source": "Microsoft Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "moge-2-vitb-normal",
+      "publishedAt": "2026-12-11T03:57:35.000Z",
+      "url": "https://huggingface.co/microsoft/moge-2-vitb-normal"
+    },
+    {
+      "id": "6a1addbc4cc5eb5bc127",
+      "sourceId": "hf-microsoft",
+      "source": "Microsoft Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "moge-2-vits-normal",
+      "publishedAt": "2026-12-11T03:55:30.000Z",
+      "url": "https://huggingface.co/microsoft/moge-2-vits-normal"
+    },
+    {
+      "id": "205280b3150839bb625c",
+      "sourceId": "hf-microsoft",
+      "source": "Microsoft Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "moge-2-vitl-normal",
+      "publishedAt": "2026-12-11T03:53:27.000Z",
+      "url": "https://huggingface.co/microsoft/moge-2-vitl-normal"
+    },
+    {
+      "id": "87e162773f8b48ab6a84",
+      "sourceId": "hf-microsoft",
+      "source": "Microsoft Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "moge-2-vitl",
+      "publishedAt": "2026-12-11T03:50:48.000Z",
+      "url": "https://huggingface.co/microsoft/moge-2-vitl"
+    },
+    {
+      "id": "2ee3849061e3d7e7cab1",
+      "sourceId": "hf-microsoft",
+      "source": "Microsoft Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "moge-3-vitg",
+      "publishedAt": "2026-12-11T02:53:07.000Z",
+      "url": "https://huggingface.co/microsoft/moge-3-vitg"
+    },
+    {
       "id": "4be738c5634130298fe5",
       "sourceId": "openhands",
       "source": "OpenHands",
@@ -282,6 +432,16 @@
       "url": "https://github.com/OpenHands/OpenHands/releases/tag/v1.53.0"
     },
     {
+      "id": "1895e3d0fa24144895f9",
+      "sourceId": "mlflow",
+      "source": "MLflow",
+      "category": "评测",
+      "kind": "版本",
+      "title": "MLflow v3.12.1",
+      "publishedAt": "2026-12-11T02:10:22.000Z",
+      "url": "https://github.com/mlflow/mlflow/releases/tag/v3.12.1"
+    },
+    {
       "id": "596762f30636b0c9b6e0",
       "sourceId": "microsoft-research",
       "source": "Microsoft Research",
@@ -290,6 +450,16 @@
       "title": "Research Shaping the Future of AI: Microsoft at NeurIPS 2026",
       "publishedAt": "2026-12-11T02:00:19.000Z",
       "url": "https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026/"
+    },
+    {
+      "id": "3c70189e21387b595501",
+      "sourceId": "mcp-registry",
+      "source": "MCP Registry",
+      "category": "Agent Runtime",
+      "kind": "版本",
+      "title": "MCP Registry v1.8.24",
+      "publishedAt": "2026-12-11T00:50:06.000Z",
+      "url": "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.24"
     },
     {
       "id": "490fc3710df8175bf137",
@@ -342,6 +512,26 @@
       "url": "https://openai.com/business/customer-stories/mozilla-firefox-security"
     },
     {
+      "id": "55d45f70f56e09608db3",
+      "sourceId": "playwright-mcp",
+      "source": "Playwright MCP",
+      "category": "Computer Use",
+      "kind": "版本",
+      "title": "Playwright MCP v0.0.87",
+      "publishedAt": "2026-12-10T22:52:22.000Z",
+      "url": "https://github.com/microsoft/playwright-mcp/releases/tag/v0.0.87"
+    },
+    {
+      "id": "bc8c00047f55e53dad02",
+      "sourceId": "hf-coherelabs",
+      "source": "Cohere Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "North-Mini-Code-1.0-dspark",
+      "publishedAt": "2026-12-10T22:09:20.000Z",
+      "url": "https://huggingface.co/CohereLabs/North-Mini-Code-1.0-dspark"
+    },
+    {
       "id": "9383ff8e5d104f1ef5d3",
       "sourceId": "claude-code",
       "source": "Claude Code",
@@ -370,6 +560,16 @@
       "title": "Programmatic tool calling in GitHub Copilot",
       "publishedAt": "2026-12-10T19:34:24.000Z",
       "url": "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/"
+    },
+    {
+      "id": "5481269def0d7f530e1f",
+      "sourceId": "livekit-agents",
+      "source": "LiveKit Agents",
+      "category": "Agent Runtime",
+      "kind": "版本",
+      "title": "LiveKit Agents 1.9.2",
+      "publishedAt": "2026-12-10T19:21:57.000Z",
+      "url": "https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.2"
     },
     {
       "id": "413991a54afca56ae059",
@@ -762,6 +962,16 @@
       "url": "https://huggingface.co/blog/allenai/google-cloud-neurips"
     },
     {
+      "id": "67c1b3742460ad02ee22",
+      "sourceId": "langfuse",
+      "source": "Langfuse",
+      "category": "评测",
+      "kind": "版本",
+      "title": "Langfuse v4.97.0",
+      "publishedAt": "2026-12-10T15:03:32.000Z",
+      "url": "https://github.com/langfuse/langfuse/releases/tag/v4.97.0"
+    },
+    {
       "id": "454c1a6080b4d980ec7b",
       "sourceId": "deepmind-news",
       "source": "Google DeepMind",
@@ -770,6 +980,16 @@
       "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
       "publishedAt": "2026-12-10T13:59:25.000Z",
       "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"
+    },
+    {
+      "id": "abe9799d9c6c39791815",
+      "sourceId": "langfuse",
+      "source": "Langfuse",
+      "category": "评测",
+      "kind": "版本",
+      "title": "Langfuse v4.96.0",
+      "publishedAt": "2026-12-10T10:14:50.000Z",
+      "url": "https://github.com/langfuse/langfuse/releases/tag/v4.96.0"
     },
     {
       "id": "83f53d7fcbd43b0dff8a",
@@ -782,6 +1002,16 @@
       "url": "https://huggingface.co/blog/qvac/transcribepsy2"
     },
     {
+      "id": "5045eaba71cc14599e69",
+      "sourceId": "mastra",
+      "source": "Mastra",
+      "category": "Agent Runtime",
+      "kind": "版本",
+      "title": "Mastra 1.89.0",
+      "publishedAt": "2026-12-10T08:00:19.000Z",
+      "url": "https://github.com/mastra-ai/mastra/releases/tag/%40mastra/core%401.89.0"
+    },
+    {
       "id": "4009cd96dd7293702503",
       "sourceId": "openai-news",
       "source": "OpenAI News",
@@ -790,6 +1020,26 @@
       "title": "Reconstructing molecular structures with AI",
       "publishedAt": "2026-12-10T08:00:00.000Z",
       "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai"
+    },
+    {
+      "id": "3adadfd652ca24ad7c74",
+      "sourceId": "hf-baai",
+      "source": "BAAI Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "VerdiWM",
+      "publishedAt": "2026-12-10T06:53:02.000Z",
+      "url": "https://huggingface.co/BAAI/VerdiWM"
+    },
+    {
+      "id": "2e10e8f912fa17e417b7",
+      "sourceId": "mlflow",
+      "source": "MLflow",
+      "category": "评测",
+      "kind": "版本",
+      "title": "MLflow v3.8.2",
+      "publishedAt": "2026-12-10T06:52:50.000Z",
+      "url": "https://github.com/mlflow/mlflow/releases/tag/v3.8.2"
     },
     {
       "id": "44c0612fc059f8898bc8",
@@ -852,6 +1102,16 @@
       "url": "https://www.anthropic.com/news/risk-report-updates"
     },
     {
+      "id": "91dc6ae97a94ba850977",
+      "sourceId": "phoenix",
+      "source": "Arize Phoenix",
+      "category": "评测",
+      "kind": "版本",
+      "title": "Arize Phoenix 22.3.0",
+      "publishedAt": "2026-12-09T23:14:00.000Z",
+      "url": "https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-v22.3.0"
+    },
+    {
       "id": "24af17d4f6e9c01a9376",
       "sourceId": "google-ai",
       "source": "Google AI",
@@ -862,6 +1122,26 @@
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
     },
     {
+      "id": "a9f3e8bf079f60475694",
+      "sourceId": "inspect-ai",
+      "source": "Inspect AI",
+      "category": "评测",
+      "kind": "版本",
+      "title": "Inspect AI 0.3.297",
+      "publishedAt": "2026-12-09T20:55:17.000Z",
+      "url": "https://github.com/UKGovernmentBEIS/inspect_ai/releases/tag/0.3.297"
+    },
+    {
+      "id": "3fcef20a20a4bfe3b548",
+      "sourceId": "opencode",
+      "source": "OpenCode",
+      "category": "开发工具",
+      "kind": "版本",
+      "title": "OpenCode v2.5.1",
+      "publishedAt": "2026-12-09T20:39:51.000Z",
+      "url": "https://github.com/anomalyco/opencode/releases/tag/v2.5.1"
+    },
+    {
       "id": "4c4af2f7b88d62ce61c9",
       "sourceId": "claude-code",
       "source": "Claude Code",
@@ -870,6 +1150,26 @@
       "title": "Claude Code v2.1.341",
       "publishedAt": "2026-12-09T20:25:55.000Z",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.341"
+    },
+    {
+      "id": "7294a31133f932e7f80a",
+      "sourceId": "mastra",
+      "source": "Mastra",
+      "category": "Agent Runtime",
+      "kind": "版本",
+      "title": "Mastra 1.88.0",
+      "publishedAt": "2026-12-09T20:00:10.000Z",
+      "url": "https://github.com/mastra-ai/mastra/releases/tag/%40mastra/core%401.88.0"
+    },
+    {
+      "id": "0d757289b09a23bc9abd",
+      "sourceId": "browserless",
+      "source": "Browserless",
+      "category": "Browser Agent",
+      "kind": "版本",
+      "title": "Browserless v2.66.0",
+      "publishedAt": "2026-12-09T19:46:51.000Z",
+      "url": "https://github.com/browserless/browserless/releases/tag/v2.66.0"
     },
     {
       "id": "28093f77227eb7cb7696",
@@ -890,6 +1190,16 @@
       "title": "Google ADK v2.16.1",
       "publishedAt": "2026-12-09T18:38:31.000Z",
       "url": "https://github.com/google/adk-python/releases/tag/v2.16.1"
+    },
+    {
+      "id": "9ac30d0bffeccb463427",
+      "sourceId": "openai-agents-js",
+      "source": "OpenAI Agents JS",
+      "category": "智能体",
+      "kind": "版本",
+      "title": "OpenAI Agents JS 0.23.2",
+      "publishedAt": "2026-12-09T18:24:32.000Z",
+      "url": "https://github.com/openai/openai-agents-js/releases/tag/%40openai/agents%400.23.2"
     },
     {
       "id": "ef488c591331a9f81377",
@@ -932,6 +1242,46 @@
       "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/"
     },
     {
+      "id": "f9cd79384bf87e872c22",
+      "sourceId": "chrome-devtools-mcp",
+      "source": "Chrome DevTools MCP",
+      "category": "Browser Agent",
+      "kind": "版本",
+      "title": "Chrome DevTools MCP 1.16.0",
+      "publishedAt": "2026-12-09T14:53:12.000Z",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp/releases/tag/chrome-devtools-mcp-v1.16.0"
+    },
+    {
+      "id": "1f9c07c6e58cfde8d179",
+      "sourceId": "hf-baai",
+      "source": "BAAI Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "HAI",
+      "publishedAt": "2026-12-09T14:16:53.000Z",
+      "url": "https://huggingface.co/BAAI/HAI"
+    },
+    {
+      "id": "6e021ea7ab555e0f2708",
+      "sourceId": "browserless",
+      "source": "Browserless",
+      "category": "Browser Agent",
+      "kind": "版本",
+      "title": "Browserless v2.65.2",
+      "publishedAt": "2026-12-09T12:46:03.000Z",
+      "url": "https://github.com/browserless/browserless/releases/tag/v2.65.2"
+    },
+    {
+      "id": "c520c8fd9ddc2956937f",
+      "sourceId": "trl",
+      "source": "Hugging Face TRL",
+      "category": "运行基础",
+      "kind": "版本",
+      "title": "Hugging Face TRL v1.20.0",
+      "publishedAt": "2026-12-09T12:41:21.000Z",
+      "url": "https://github.com/huggingface/trl/releases/tag/v1.20.0"
+    },
+    {
       "id": "fa78c6cd46833590216c",
       "sourceId": "puppeteer",
       "source": "Puppeteer",
@@ -940,6 +1290,16 @@
       "title": "Puppeteer 26.1.0",
       "publishedAt": "2026-12-09T11:49:02.000Z",
       "url": "https://github.com/puppeteer/puppeteer/releases/tag/puppeteer-v26.1.0"
+    },
+    {
+      "id": "29fce70488a9535108cc",
+      "sourceId": "hf-tencent",
+      "source": "Tencent Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "WePocketModel1.0-2B-MLX-4bit",
+      "publishedAt": "2026-12-09T09:34:34.000Z",
+      "url": "https://huggingface.co/tencent/WePocketModel1.0-2B-MLX-4bit"
     },
     {
       "id": "d07834eb3d561c9210d3",
@@ -952,6 +1312,46 @@
       "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use"
     },
     {
+      "id": "5012b4ff4d691c873d09",
+      "sourceId": "mlflow",
+      "source": "MLflow",
+      "category": "评测",
+      "kind": "版本",
+      "title": "MLflow v3.18.1",
+      "publishedAt": "2026-12-09T06:45:37.000Z",
+      "url": "https://github.com/mlflow/mlflow/releases/tag/v3.18.1"
+    },
+    {
+      "id": "f9a9015c8eeea9577a2f",
+      "sourceId": "opencode",
+      "source": "OpenCode",
+      "category": "开发工具",
+      "kind": "版本",
+      "title": "OpenCode v2.5.0",
+      "publishedAt": "2026-12-09T05:18:41.000Z",
+      "url": "https://github.com/anomalyco/opencode/releases/tag/v2.5.0"
+    },
+    {
+      "id": "89ae53d6e4ee57b17620",
+      "sourceId": "pydantic-ai",
+      "source": "Pydantic AI",
+      "category": "智能体",
+      "kind": "版本",
+      "title": "Pydantic AI v1.107.12",
+      "publishedAt": "2026-12-09T00:09:35.000Z",
+      "url": "https://github.com/pydantic/pydantic-ai/releases/tag/v1.107.12"
+    },
+    {
+      "id": "cf2c25ae6764015031e3",
+      "sourceId": "pydantic-ai",
+      "source": "Pydantic AI",
+      "category": "智能体",
+      "kind": "版本",
+      "title": "Pydantic AI v2.80.0",
+      "publishedAt": "2026-12-09T00:06:06.000Z",
+      "url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.80.0"
+    },
+    {
       "id": "39b148bd8d8c41677030",
       "sourceId": "hugging-face",
       "source": "Hugging Face Blog",
@@ -962,6 +1362,16 @@
       "url": "https://huggingface.co/blog/recall-eval"
     },
     {
+      "id": "30a17e52b7929ad01616",
+      "sourceId": "inspect-ai",
+      "source": "Inspect AI",
+      "category": "评测",
+      "kind": "版本",
+      "title": "Inspect AI 0.3.296",
+      "publishedAt": "2026-12-08T23:23:45.000Z",
+      "url": "https://github.com/UKGovernmentBEIS/inspect_ai/releases/tag/0.3.296"
+    },
+    {
       "id": "224620cc20888f0d8d90",
       "sourceId": "gemini-cli",
       "source": "Gemini CLI",
@@ -970,6 +1380,16 @@
       "title": "Gemini CLI v0.73.0",
       "publishedAt": "2026-12-08T22:45:44.000Z",
       "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0"
+    },
+    {
+      "id": "a6d5dbc82ff0e970cf0c",
+      "sourceId": "crewai",
+      "source": "CrewAI",
+      "category": "智能体",
+      "kind": "版本",
+      "title": "CrewAI 1.15.51",
+      "publishedAt": "2026-12-08T22:39:36.000Z",
+      "url": "https://github.com/crewAIInc/crewAI/releases/tag/1.15.51"
     },
     {
       "id": "ca5273349a795b8efe2d",
@@ -1012,6 +1432,16 @@
       "url": "https://github.com/browser-use/browser-use/releases/tag/1.0.12"
     },
     {
+      "id": "e82681e76ff7bb44aabb",
+      "sourceId": "agno",
+      "source": "Agno",
+      "category": "智能体",
+      "kind": "版本",
+      "title": "Agno v3.3.2",
+      "publishedAt": "2026-12-08T21:27:21.000Z",
+      "url": "https://github.com/agno-agi/agno/releases/tag/v3.3.2"
+    },
+    {
       "id": "8930167b62139fb93b1e",
       "sourceId": "google-ai",
       "source": "Google AI",
@@ -1040,6 +1470,36 @@
       "title": "Qwen Code v0.29.7",
       "publishedAt": "2026-12-08T16:49:56.000Z",
       "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.7"
+    },
+    {
+      "id": "23f1e0454cb741ece0d9",
+      "sourceId": "mcp-typescript",
+      "source": "MCP TypeScript SDK",
+      "category": "Agent Runtime",
+      "kind": "版本",
+      "title": "MCP TypeScript SDK v2.5.0",
+      "publishedAt": "2026-12-08T15:44:59.000Z",
+      "url": "https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/v2.5.0"
+    },
+    {
+      "id": "60909681bde0e21ea281",
+      "sourceId": "semantic-kernel",
+      "source": "Semantic Kernel",
+      "category": "智能体",
+      "kind": "版本",
+      "title": "Semantic Kernel 1.48.0",
+      "publishedAt": "2026-12-08T15:20:01.000Z",
+      "url": "https://github.com/microsoft/semantic-kernel/releases/tag/python-1.48.0"
+    },
+    {
+      "id": "df18ea759701e770a5bb",
+      "sourceId": "agent-framework",
+      "source": "Microsoft Agent Framework",
+      "category": "智能体",
+      "kind": "版本",
+      "title": "Microsoft Agent Framework 1.27.0",
+      "publishedAt": "2026-12-08T15:16:29.000Z",
+      "url": "https://github.com/microsoft/agent-framework/releases/tag/python-1.27.0"
     },
     {
       "id": "6a9eb522e698d9c499c9",
@@ -1072,6 +1532,16 @@
       "url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0"
     },
     {
+      "id": "72c063fde2d23133f09e",
+      "sourceId": "phoenix",
+      "source": "Arize Phoenix",
+      "category": "评测",
+      "kind": "版本",
+      "title": "Arize Phoenix 22.2.0",
+      "publishedAt": "2026-12-08T09:21:38.000Z",
+      "url": "https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-v22.2.0"
+    },
+    {
       "id": "6e720a665ec56d087e1e",
       "sourceId": "openai-news",
       "source": "OpenAI News",
@@ -1080,6 +1550,16 @@
       "title": "Perplexity builds and secures AI search with Codex and Daybreak",
       "publishedAt": "2026-12-08T08:00:00.000Z",
       "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex"
+    },
+    {
+      "id": "9a38283a3da589b79b69",
+      "sourceId": "opencode",
+      "source": "OpenCode",
+      "category": "开发工具",
+      "kind": "版本",
+      "title": "OpenCode v2.4.6",
+      "publishedAt": "2026-12-08T06:21:40.000Z",
+      "url": "https://github.com/anomalyco/opencode/releases/tag/v2.4.6"
     },
     {
       "id": "9d9823e93f22dcd61429",
@@ -1112,6 +1592,16 @@
       "url": "https://blogs.nvidia.com/blog/neurips-open-models-research/"
     },
     {
+      "id": "1b9496004bd07ca4929a",
+      "sourceId": "browserless",
+      "source": "Browserless",
+      "category": "Browser Agent",
+      "kind": "版本",
+      "title": "Browserless v2.65.1",
+      "publishedAt": "2026-12-07T22:01:07.000Z",
+      "url": "https://github.com/browserless/browserless/releases/tag/v2.65.1"
+    },
+    {
       "id": "03ca4b746f60414a380c",
       "sourceId": "claude-code",
       "source": "Claude Code",
@@ -1142,6 +1632,16 @@
       "url": "https://github.com/huggingface/transformers/releases/tag/v5.27.0"
     },
     {
+      "id": "4a6a1d649104971aa281",
+      "sourceId": "hf-google",
+      "source": "Google Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "magenta-realtime-3",
+      "publishedAt": "2026-12-07T16:20:48.000Z",
+      "url": "https://huggingface.co/google/magenta-realtime-3"
+    },
+    {
       "id": "ab063f13a4c384540f5e",
       "sourceId": "qwen-code",
       "source": "Qwen Code",
@@ -1150,6 +1650,56 @@
       "title": "Qwen Code v0.29.6",
       "publishedAt": "2026-12-07T16:11:35.000Z",
       "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.6"
+    },
+    {
+      "id": "bd44f9042e04c8a6c995",
+      "sourceId": "agno",
+      "source": "Agno",
+      "category": "智能体",
+      "kind": "版本",
+      "title": "Agno v3.3.1",
+      "publishedAt": "2026-12-07T14:10:35.000Z",
+      "url": "https://github.com/agno-agi/agno/releases/tag/v3.3.1"
+    },
+    {
+      "id": "9157c815d5b9c0470442",
+      "sourceId": "hf-tencent",
+      "source": "Tencent Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "WeMM-Embedding-9B-GGUF",
+      "publishedAt": "2026-12-07T10:44:36.000Z",
+      "url": "https://huggingface.co/tencent/WeMM-Embedding-9B-GGUF"
+    },
+    {
+      "id": "ef08c56784bacc38b347",
+      "sourceId": "hf-tencent",
+      "source": "Tencent Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "WeMM-Embedding-4B-GGUF",
+      "publishedAt": "2026-12-07T10:44:25.000Z",
+      "url": "https://huggingface.co/tencent/WeMM-Embedding-4B-GGUF"
+    },
+    {
+      "id": "aa8b40fd8fdeb6d255d7",
+      "sourceId": "hf-tencent",
+      "source": "Tencent Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "WeMM-Embedding-2B-GGUF",
+      "publishedAt": "2026-12-07T10:44:13.000Z",
+      "url": "https://huggingface.co/tencent/WeMM-Embedding-2B-GGUF"
+    },
+    {
+      "id": "3fda70357477701b22c9",
+      "sourceId": "hf-tencent",
+      "source": "Tencent Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "WeMM-Embedding-Omni-35B-A3B-GGUF",
+      "publishedAt": "2026-12-07T10:43:59.000Z",
+      "url": "https://huggingface.co/tencent/WeMM-Embedding-Omni-35B-A3B-GGUF"
     },
     {
       "id": "0a030ec2866a7d1704b1",
@@ -1180,6 +1730,16 @@
       "title": "Harness Adapters for All, Now!",
       "publishedAt": "2026-12-07T00:00:00.000Z",
       "url": "https://huggingface.co/blog/harness-adapters-for-all"
+    },
+    {
+      "id": "474ca15a9dd86a9d3a2a",
+      "sourceId": "hf-allenai",
+      "source": "Allen Institute Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "LitAgent-Single-SFT-9B-lgb6a0-2n-12-04-2026",
+      "publishedAt": "2026-12-06T22:59:53.000Z",
+      "url": "https://huggingface.co/allenai/LitAgent-Single-SFT-9B-lgb6a0-2n-12-04-2026"
     },
     {
       "id": "c7e5fbfad4d2aeeec205",
@@ -1222,6 +1782,16 @@
       "url": "https://github.com/ray-project/ray/releases/tag/ray-2.61.0"
     },
     {
+      "id": "e8b62c6321a6aa77ce11",
+      "sourceId": "hf-allenai",
+      "source": "Allen Institute Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "false-negative-filter",
+      "publishedAt": "2026-12-05T02:06:10.000Z",
+      "url": "https://huggingface.co/allenai/false-negative-filter"
+    },
+    {
       "id": "4dc1b7a8c0508de0bbda",
       "sourceId": "anthropic-news",
       "source": "Anthropic News",
@@ -1242,6 +1812,46 @@
       "url": "https://github.com/sgl-project/sglang/releases/tag/v1.0.0"
     },
     {
+      "id": "fa3a4b900847a8dd95c2",
+      "sourceId": "hf-allenai",
+      "source": "Allen Institute Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "specter3-late",
+      "publishedAt": "2026-12-04T22:17:21.000Z",
+      "url": "https://huggingface.co/allenai/specter3-late"
+    },
+    {
+      "id": "f87b4e5dd9a4081a50df",
+      "sourceId": "hf-allenai",
+      "source": "Allen Institute Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "specter3-large",
+      "publishedAt": "2026-12-04T22:16:58.000Z",
+      "url": "https://huggingface.co/allenai/specter3-large"
+    },
+    {
+      "id": "669a1c43d621bcb02896",
+      "sourceId": "hf-allenai",
+      "source": "Allen Institute Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "specter3-small",
+      "publishedAt": "2026-12-04T22:15:28.000Z",
+      "url": "https://huggingface.co/allenai/specter3-small"
+    },
+    {
+      "id": "90bf4fed4b19c4d55fa8",
+      "sourceId": "crewai",
+      "source": "CrewAI",
+      "category": "智能体",
+      "kind": "版本",
+      "title": "CrewAI 1.15.50",
+      "publishedAt": "2026-12-04T22:04:00.000Z",
+      "url": "https://github.com/crewAIInc/crewAI/releases/tag/1.15.50"
+    },
+    {
       "id": "14955a9bc6cc8ed076c7",
       "sourceId": "claude-agent-sdk",
       "source": "Claude Agent SDK",
@@ -1260,6 +1870,56 @@
       "title": "Goose v1.62.0",
       "publishedAt": "2026-12-04T18:39:36.000Z",
       "url": "https://github.com/aaif-goose/goose/releases/tag/v1.62.0"
+    },
+    {
+      "id": "bd830e5c585e75ccca2f",
+      "sourceId": "inspect-ai",
+      "source": "Inspect AI",
+      "category": "评测",
+      "kind": "版本",
+      "title": "Inspect AI 0.3.295",
+      "publishedAt": "2026-12-04T17:22:38.000Z",
+      "url": "https://github.com/UKGovernmentBEIS/inspect_ai/releases/tag/0.3.295"
+    },
+    {
+      "id": "ecba3279dd8a8858d5c9",
+      "sourceId": "hf-coherelabs",
+      "source": "Cohere Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "cohere-transcribe-2.0-nano-vllm",
+      "publishedAt": "2026-12-04T16:26:34.000Z",
+      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano-vllm"
+    },
+    {
+      "id": "1c42253878bba3a5d3f1",
+      "sourceId": "hf-coherelabs",
+      "source": "Cohere Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "cohere-transcribe-2.0-vllm",
+      "publishedAt": "2026-12-04T16:26:29.000Z",
+      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-vllm"
+    },
+    {
+      "id": "bde8841b7e4fb8e36e25",
+      "sourceId": "hf-coherelabs",
+      "source": "Cohere Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "cohere-transcribe-2.0-nano",
+      "publishedAt": "2026-12-04T16:26:26.000Z",
+      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano"
+    },
+    {
+      "id": "6db4baca74358cd11f93",
+      "sourceId": "hf-coherelabs",
+      "source": "Cohere Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "cohere-transcribe-2.0",
+      "publishedAt": "2026-12-04T16:26:20.000Z",
+      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0"
     },
     {
       "id": "e7551dee97c1f93891f0",
@@ -1290,6 +1950,16 @@
       "title": "Ash: a leading Physical AI model built for the edge",
       "publishedAt": "2026-12-04T15:30:06.000Z",
       "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
+    },
+    {
+      "id": "e92152ecb59a0d595e12",
+      "sourceId": "hf-black-forest-labs",
+      "source": "Black Forest Labs Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "flung-8b",
+      "publishedAt": "2026-12-04T09:17:50.000Z",
+      "url": "https://huggingface.co/black-forest-labs/flung-8b"
     },
     {
       "id": "a976c1664f369552e011",
@@ -1330,6 +2000,16 @@
       "title": "Sierra completes 3 months of work in 2 days with Codex",
       "publishedAt": "2026-12-04T00:00:00.000Z",
       "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex"
+    },
+    {
+      "id": "cf0d3ce01be8b2a9e947",
+      "sourceId": "hf-nvidia",
+      "source": "NVIDIA Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "failure-gen-yam-bimanual-inference",
+      "publishedAt": "2026-12-03T22:44:49.000Z",
+      "url": "https://huggingface.co/nvidia/failure-gen-yam-bimanual-inference"
     },
     {
       "id": "2b43126f3da26b225f4a",
@@ -1412,6 +2092,26 @@
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
     },
     {
+      "id": "58abc7a5bb8f59b5366e",
+      "sourceId": "mastra",
+      "source": "Mastra",
+      "category": "Agent Runtime",
+      "kind": "版本",
+      "title": "Mastra 1.87.0",
+      "publishedAt": "2026-12-03T01:00:05.000Z",
+      "url": "https://github.com/mastra-ai/mastra/releases/tag/%40mastra/core%401.87.0"
+    },
+    {
+      "id": "b415e067279314085e1d",
+      "sourceId": "promptfoo",
+      "source": "Promptfoo",
+      "category": "评测",
+      "kind": "版本",
+      "title": "Promptfoo 0.127.0",
+      "publishedAt": "2026-12-02T22:46:07.000Z",
+      "url": "https://github.com/promptfoo/promptfoo/releases/tag/0.127.0"
+    },
+    {
       "id": "b29cd02dde08de0185eb",
       "sourceId": "openai-news",
       "source": "OpenAI News",
@@ -1422,6 +2122,26 @@
       "url": "https://openai.com/index/the-demand-for-frontier-intelligence"
     },
     {
+      "id": "1869631e1f1901e8cc7e",
+      "sourceId": "hf-nvidia",
+      "source": "NVIDIA Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "asenavln-4b",
+      "publishedAt": "2026-12-02T18:48:45.000Z",
+      "url": "https://huggingface.co/nvidia/asenavln-4b"
+    },
+    {
+      "id": "228dd2ce684a40137975",
+      "sourceId": "livekit-agents",
+      "source": "LiveKit Agents",
+      "category": "Agent Runtime",
+      "kind": "版本",
+      "title": "LiveKit Agents 1.9.1",
+      "publishedAt": "2026-12-02T18:37:13.000Z",
+      "url": "https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.1"
+    },
+    {
       "id": "df4d582138149c864442",
       "sourceId": "transformers",
       "source": "Transformers",
@@ -1430,6 +2150,16 @@
       "title": "Transformers v5.25.1",
       "publishedAt": "2026-12-02T17:30:34.000Z",
       "url": "https://github.com/huggingface/transformers/releases/tag/v5.25.1"
+    },
+    {
+      "id": "caabf5dc5b57e26968d6",
+      "sourceId": "optimum",
+      "source": "Hugging Face Optimum",
+      "category": "运行基础",
+      "kind": "版本",
+      "title": "Hugging Face Optimum v2.3.1",
+      "publishedAt": "2026-12-02T15:19:14.000Z",
+      "url": "https://github.com/huggingface/optimum/releases/tag/v2.3.1"
     },
     {
       "id": "8d911eb36001a8ea18e1",
@@ -1450,6 +2180,26 @@
       "title": "Browser Use 1.0.11",
       "publishedAt": "2026-12-02T14:40:52.000Z",
       "url": "https://github.com/browser-use/browser-use/releases/tag/1.0.11"
+    },
+    {
+      "id": "ef26a6850e01e4e9931c",
+      "sourceId": "chrome-devtools-mcp",
+      "source": "Chrome DevTools MCP",
+      "category": "Browser Agent",
+      "kind": "版本",
+      "title": "Chrome DevTools MCP 1.15.0",
+      "publishedAt": "2026-12-02T12:51:36.000Z",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp/releases/tag/chrome-devtools-mcp-v1.15.0"
+    },
+    {
+      "id": "04e3ddabafb2b7a0981c",
+      "sourceId": "hf-baai",
+      "source": "BAAI Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "VTLA_model",
+      "publishedAt": "2026-12-02T08:42:22.000Z",
+      "url": "https://huggingface.co/BAAI/VTLA_model"
     },
     {
       "id": "196c5010c91f50c87786",
@@ -1512,6 +2262,16 @@
       "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/"
     },
     {
+      "id": "b7c60367a863aa65d39f",
+      "sourceId": "hf-ibm-granite",
+      "source": "IBM Granite Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "granite-vision-5.0-4b-GGUF",
+      "publishedAt": "2026-12-01T22:49:13.000Z",
+      "url": "https://huggingface.co/ibm-granite/granite-vision-5.0-4b-GGUF"
+    },
+    {
       "id": "5e20da20ee6193447f08",
       "sourceId": "playwright",
       "source": "Playwright",
@@ -1530,6 +2290,16 @@
       "title": "OpenAI Agents SDK v0.26.2",
       "publishedAt": "2026-12-01T18:40:44.000Z",
       "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.26.2"
+    },
+    {
+      "id": "f159129d3ab66c1684a0",
+      "sourceId": "openai-agents-js",
+      "source": "OpenAI Agents JS",
+      "category": "智能体",
+      "kind": "版本",
+      "title": "OpenAI Agents JS 0.23.1",
+      "publishedAt": "2026-12-01T18:17:11.000Z",
+      "url": "https://github.com/openai/openai-agents-js/releases/tag/%40openai/agents%400.23.1"
     },
     {
       "id": "b3a2cbf3b0d4c5f22c5c",
@@ -1570,6 +2340,26 @@
       "title": "LangGraph 1.2.25",
       "publishedAt": "2026-12-01T15:43:20.000Z",
       "url": "https://github.com/langchain-ai/langgraph/releases/tag/1.2.25"
+    },
+    {
+      "id": "638e4d02c75fdd85d39c",
+      "sourceId": "hf-google",
+      "source": "Google Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "medgemma-2-26B-A4B-it",
+      "publishedAt": "2026-12-01T10:30:53.000Z",
+      "url": "https://huggingface.co/google/medgemma-2-26B-A4B-it"
+    },
+    {
+      "id": "dbabec44097e4175255c",
+      "sourceId": "hf-google",
+      "source": "Google Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "medgemma-2-E4B-it",
+      "publishedAt": "2026-12-01T10:29:45.000Z",
+      "url": "https://huggingface.co/google/medgemma-2-E4B-it"
     },
     {
       "id": "b84e219ff43e3a585809",
@@ -1632,6 +2422,16 @@
       "url": "https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal/"
     },
     {
+      "id": "c884607055f723729cfd",
+      "sourceId": "openai-agents-js",
+      "source": "OpenAI Agents JS",
+      "category": "智能体",
+      "kind": "版本",
+      "title": "OpenAI Agents JS 0.23.0",
+      "publishedAt": "2026-11-30T19:08:51.000Z",
+      "url": "https://github.com/openai/openai-agents-js/releases/tag/%40openai/agents%400.23.0"
+    },
+    {
       "id": "b9f9e32e694d9a37f7c2",
       "sourceId": "openai-agents",
       "source": "OpenAI Agents SDK",
@@ -1640,6 +2440,26 @@
       "title": "OpenAI Agents SDK v0.26.1",
       "publishedAt": "2026-11-30T18:53:08.000Z",
       "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.26.1"
+    },
+    {
+      "id": "f9366eddcbcd38c52871",
+      "sourceId": "tensorflow",
+      "source": "TensorFlow",
+      "category": "运行基础",
+      "kind": "版本",
+      "title": "TensorFlow v2.22.0",
+      "publishedAt": "2026-11-30T18:02:07.000Z",
+      "url": "https://github.com/tensorflow/tensorflow/releases/tag/v2.22.0"
+    },
+    {
+      "id": "2ff5516e144f7f4f22ac",
+      "sourceId": "hf-nvidia",
+      "source": "NVIDIA Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "Alpamayo2-Edge-Robotics",
+      "publishedAt": "2026-11-30T17:35:42.000Z",
+      "url": "https://huggingface.co/nvidia/Alpamayo2-Edge-Robotics"
     },
     {
       "id": "b87677b6ad6745b13bf9",
@@ -1722,6 +2542,16 @@
       "url": "https://github.com/browser-use/browser-use/releases/tag/1.0.10"
     },
     {
+      "id": "244742e12f76c9a9eeb2",
+      "sourceId": "hf-baai",
+      "source": "BAAI Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "Innata-0-WAM-RoboCasa365-OriginalCmd",
+      "publishedAt": "2026-11-30T04:06:27.000Z",
+      "url": "https://huggingface.co/BAAI/Innata-0-WAM-RoboCasa365-OriginalCmd"
+    },
+    {
       "id": "940ee6f9a672f7748cd3",
       "sourceId": "ollama",
       "source": "Ollama",
@@ -1782,6 +2612,36 @@
       "url": "https://github.com/ollama/ollama/releases/tag/v0.40.19"
     },
     {
+      "id": "9b0f84c58827eb09b39f",
+      "sourceId": "hf-ibm-granite",
+      "source": "IBM Granite Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "granite-docling-v2-500m-mlx",
+      "publishedAt": "2026-11-26T13:23:52.000Z",
+      "url": "https://huggingface.co/ibm-granite/granite-docling-v2-500m-mlx"
+    },
+    {
+      "id": "ba2eb20a37b7c9b88f71",
+      "sourceId": "hf-ibm-granite",
+      "source": "IBM Granite Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "granite-docling-v2-2b-mlx",
+      "publishedAt": "2026-11-26T13:22:59.000Z",
+      "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b-mlx"
+    },
+    {
+      "id": "83d848f754c27de184c1",
+      "sourceId": "hf-baai",
+      "source": "BAAI Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "Innata-0-WAM-RoboDojo",
+      "publishedAt": "2026-11-26T11:38:01.000Z",
+      "url": "https://huggingface.co/BAAI/Innata-0-WAM-RoboDojo"
+    },
+    {
       "id": "a734da9d3a1d876054f8",
       "sourceId": "hugging-face",
       "source": "Hugging Face Blog",
@@ -1790,6 +2650,26 @@
       "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
       "publishedAt": "2026-11-26T11:37:17.000Z",
       "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench"
+    },
+    {
+      "id": "9826a37d17dda586d123",
+      "sourceId": "hf-openbmb",
+      "source": "OpenBMB Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "MiniCPM5-15B-A2.5B-Q3_gud-LCO-GGUF",
+      "publishedAt": "2026-11-26T10:17:56.000Z",
+      "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B-Q3_gud-LCO-GGUF"
+    },
+    {
+      "id": "1dcc4f84767d25e80a1b",
+      "sourceId": "hf-openbmb",
+      "source": "OpenBMB Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "MiniCPM5-15B-A2.5B-Q4_K_M-LCO-GGUF",
+      "publishedAt": "2026-11-26T10:16:48.000Z",
+      "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B-Q4_K_M-LCO-GGUF"
     },
     {
       "id": "033d4129d10c0f7348e1",
@@ -1822,6 +2702,16 @@
       "url": "https://huggingface.co/blog/training-swarms"
     },
     {
+      "id": "2bd230714f6e8b33d9ac",
+      "sourceId": "livekit-agents",
+      "source": "LiveKit Agents",
+      "category": "Agent Runtime",
+      "kind": "版本",
+      "title": "LiveKit Agents 1.9.0",
+      "publishedAt": "2026-11-25T18:33:32.000Z",
+      "url": "https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.0"
+    },
+    {
       "id": "a1c9eaa7fca437a278ff",
       "sourceId": "puppeteer",
       "source": "Puppeteer",
@@ -1830,6 +2720,16 @@
       "title": "Puppeteer 25.19.0",
       "publishedAt": "2026-11-25T17:43:26.000Z",
       "url": "https://github.com/puppeteer/puppeteer/releases/tag/puppeteer-v25.19.0"
+    },
+    {
+      "id": "927a6920366e72052e4f",
+      "sourceId": "trl",
+      "source": "Hugging Face TRL",
+      "category": "运行基础",
+      "kind": "版本",
+      "title": "Hugging Face TRL v1.19.0",
+      "publishedAt": "2026-11-25T17:28:02.000Z",
+      "url": "https://github.com/huggingface/trl/releases/tag/v1.19.0"
     },
     {
       "id": "c232ab95006f02e0b53c",
@@ -1850,6 +2750,16 @@
       "title": "Introducing Search for Agents",
       "publishedAt": "2026-11-25T14:00:00.000Z",
       "url": "https://blog.cloudflare.com/search-for-agents/"
+    },
+    {
+      "id": "57a01ec287a16e62896c",
+      "sourceId": "hf-openbmb",
+      "source": "OpenBMB Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "MiniCPM5-15B-A2.5B-LiteRT",
+      "publishedAt": "2026-11-25T13:02:55.000Z",
+      "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B-LiteRT"
     },
     {
       "id": "c2c8842a7701213d4c81",
@@ -1902,6 +2812,16 @@
       "url": "https://github.com/ray-project/ray/releases/tag/ray-2.57.2"
     },
     {
+      "id": "89afb6dcb62d19b4e6ea",
+      "sourceId": "hf-openbmb",
+      "source": "OpenBMB Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "MiniCPM5-15B-A2.5B-GPTQ",
+      "publishedAt": "2026-11-24T16:38:02.000Z",
+      "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B-GPTQ"
+    },
+    {
       "id": "417be228cec59f8a2ed9",
       "sourceId": "transformers",
       "source": "Transformers",
@@ -1920,6 +2840,16 @@
       "title": "How Gemini is changing the game for Golden State's organization and fans.",
       "publishedAt": "2026-11-24T16:00:00.000Z",
       "url": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/"
+    },
+    {
+      "id": "1570c3406374ca5c8909",
+      "sourceId": "chrome-devtools-mcp",
+      "source": "Chrome DevTools MCP",
+      "category": "Browser Agent",
+      "kind": "版本",
+      "title": "Chrome DevTools MCP 1.14.0",
+      "publishedAt": "2026-11-24T14:59:19.000Z",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp/releases/tag/chrome-devtools-mcp-v1.14.0"
     },
     {
       "id": "10ef75306f1db512480f",
@@ -2052,6 +2982,26 @@
       "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/"
     },
     {
+      "id": "15f7ae1fa1a465726dd6",
+      "sourceId": "hf-ibm-granite",
+      "source": "IBM Granite Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "granite-docling-v2-2b",
+      "publishedAt": "2026-11-23T14:03:57.000Z",
+      "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b"
+    },
+    {
+      "id": "3dace821f7e07f69dcda",
+      "sourceId": "hf-openbmb",
+      "source": "OpenBMB Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "MiniCPM5-15B-A2.5B-DSpark-GGUF",
+      "publishedAt": "2026-11-23T09:06:02.000Z",
+      "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B-DSpark-GGUF"
+    },
+    {
       "id": "10878202550bbbf922d1",
       "sourceId": "openai-news",
       "source": "OpenAI News",
@@ -2162,6 +3112,16 @@
       "url": "https://github.com/aaif-goose/goose/releases/tag/v1.60.2"
     },
     {
+      "id": "d98b10fe34a79cf811fe",
+      "sourceId": "tensorrt-llm",
+      "source": "TensorRT-LLM",
+      "category": "运行基础",
+      "kind": "版本",
+      "title": "TensorRT-LLM v1.3.0",
+      "publishedAt": "2026-11-20T02:45:00.000Z",
+      "url": "https://github.com/NVIDIA/TensorRT-LLM/releases/tag/v1.3.0"
+    },
+    {
       "id": "5b1f005070cf37dad453",
       "sourceId": "langgraph",
       "source": "LangGraph",
@@ -2262,6 +3222,16 @@
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/"
     },
     {
+      "id": "8cd82371d998702d5307",
+      "sourceId": "trl",
+      "source": "Hugging Face TRL",
+      "category": "运行基础",
+      "kind": "版本",
+      "title": "Hugging Face TRL v1.18.2",
+      "publishedAt": "2026-11-19T17:05:22.000Z",
+      "url": "https://github.com/huggingface/trl/releases/tag/v1.18.2"
+    },
+    {
       "id": "d47c74f9a7ce43a8bb22",
       "sourceId": "google-ai",
       "source": "Google AI",
@@ -2270,6 +3240,16 @@
       "title": "Walter Isaacson on curiosity and creativity in the AI age.",
       "publishedAt": "2026-11-19T17:00:00.000Z",
       "url": "https://blog.google/innovation-and-ai/technology/ai/dialogues-walter-isaacson/"
+    },
+    {
+      "id": "5d708a53ce471529babb",
+      "sourceId": "peft",
+      "source": "Hugging Face PEFT",
+      "category": "运行基础",
+      "kind": "版本",
+      "title": "Hugging Face PEFT v0.22.0",
+      "publishedAt": "2026-11-19T15:30:52.000Z",
+      "url": "https://github.com/huggingface/peft/releases/tag/v0.22.0"
     },
     {
       "id": "9342dbf934e428aa00c1",
@@ -2370,6 +3350,26 @@
       "title": "Why your fine-tuning job takes longer than the FLOPs say",
       "publishedAt": "2026-11-18T18:53:43.000Z",
       "url": "https://huggingface.co/blog/Dharma-AI/predicting-fine-tuning-time"
+    },
+    {
+      "id": "cfd25bbf053bae3104ca",
+      "sourceId": "playwright-mcp",
+      "source": "Playwright MCP",
+      "category": "Computer Use",
+      "kind": "版本",
+      "title": "Playwright MCP v0.0.86",
+      "publishedAt": "2026-11-18T18:50:38.000Z",
+      "url": "https://github.com/microsoft/playwright-mcp/releases/tag/v0.0.86"
+    },
+    {
+      "id": "268f6d7880f6db118de6",
+      "sourceId": "promptfoo",
+      "source": "Promptfoo",
+      "category": "评测",
+      "kind": "版本",
+      "title": "Promptfoo 0.126.0",
+      "publishedAt": "2026-11-18T18:30:50.000Z",
+      "url": "https://github.com/promptfoo/promptfoo/releases/tag/0.126.0"
     },
     {
       "id": "cac57b5217ba2caa29c8",
@@ -2522,6 +3522,16 @@
       "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering"
     },
     {
+      "id": "7143de9af0b19bbe07b5",
+      "sourceId": "triton-server",
+      "source": "Triton Inference Server",
+      "category": "运行基础",
+      "kind": "版本",
+      "title": "Triton Inference Server v2.75.0",
+      "publishedAt": "2026-11-17T21:06:27.000Z",
+      "url": "https://github.com/triton-inference-server/server/releases/tag/v2.75.0"
+    },
+    {
       "id": "8f6af8c44a4a1bfb5de3",
       "sourceId": "openai-news",
       "source": "OpenAI News",
@@ -2610,6 +3620,26 @@
       "title": "Claude Agent SDK v0.2.183",
       "publishedAt": "2026-11-16T23:06:15.000Z",
       "url": "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.183"
+    },
+    {
+      "id": "fa006710a1d73416740d",
+      "sourceId": "accelerate",
+      "source": "Hugging Face Accelerate",
+      "category": "运行基础",
+      "kind": "版本",
+      "title": "Hugging Face Accelerate v1.16.0",
+      "publishedAt": "2026-11-16T21:01:44.000Z",
+      "url": "https://github.com/huggingface/accelerate/releases/tag/v1.16.0"
+    },
+    {
+      "id": "82e8ca69b754aa42914d",
+      "sourceId": "hf-black-forest-labs",
+      "source": "Black Forest Labs Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "hf-spaces-moderation-client",
+      "publishedAt": "2026-11-16T20:20:56.000Z",
+      "url": "https://huggingface.co/black-forest-labs/hf-spaces-moderation-client"
     },
     {
       "id": "4c9c656647cd3a23c71c",
@@ -2790,6 +3820,26 @@
       "title": "Transformers v5.23.0",
       "publishedAt": "2026-11-13T14:10:57.000Z",
       "url": "https://github.com/huggingface/transformers/releases/tag/v5.23.0"
+    },
+    {
+      "id": "a84b976146b2b92a56b2",
+      "sourceId": "peft",
+      "source": "Hugging Face PEFT",
+      "category": "运行基础",
+      "kind": "版本",
+      "title": "Hugging Face PEFT v0.21.3",
+      "publishedAt": "2026-11-13T10:11:36.000Z",
+      "url": "https://github.com/huggingface/peft/releases/tag/v0.21.3"
+    },
+    {
+      "id": "cc868e3ee4201aef7201",
+      "sourceId": "agent-framework",
+      "source": "Microsoft Agent Framework",
+      "category": "智能体",
+      "kind": "版本",
+      "title": "Microsoft Agent Framework 1.26.0",
+      "publishedAt": "2026-11-13T08:28:16.000Z",
+      "url": "https://github.com/microsoft/agent-framework/releases/tag/python-1.26.0"
     },
     {
       "id": "f53e953e53520ae1eafd",
@@ -3102,6 +4152,16 @@
       "url": "https://www.anthropic.com/news/roadshow-launch"
     },
     {
+      "id": "d620014a6dbd5b12305f",
+      "sourceId": "datasets",
+      "source": "Hugging Face Datasets",
+      "category": "研究与模型",
+      "kind": "版本",
+      "title": "Hugging Face Datasets 5.2.0",
+      "publishedAt": "2026-11-09T21:40:43.000Z",
+      "url": "https://github.com/huggingface/datasets/releases/tag/5.2.0"
+    },
+    {
       "id": "2dcdb6cee137def0a3a6",
       "sourceId": "google-research",
       "source": "Google Research",
@@ -3142,6 +4202,16 @@
       "url": "https://openai.com/index/chatgpt-enterprise-aws-marketplace"
     },
     {
+      "id": "efcbc5d26d14a9801d76",
+      "sourceId": "playwright-mcp",
+      "source": "Playwright MCP",
+      "category": "Computer Use",
+      "kind": "版本",
+      "title": "Playwright MCP v0.0.85",
+      "publishedAt": "2026-11-09T18:28:53.000Z",
+      "url": "https://github.com/microsoft/playwright-mcp/releases/tag/v0.0.85"
+    },
+    {
       "id": "61e7ac7c7e624eb36dec",
       "sourceId": "nvidia-ai",
       "source": "NVIDIA AI",
@@ -3172,6 +4242,16 @@
       "url": "https://huggingface.co/blog/amazon/higher-order-pruning-experts"
     },
     {
+      "id": "eda0e8b5d893fe37e7b7",
+      "sourceId": "hf-stabilityai",
+      "source": "Stability AI Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "sdxl-turbo_m1.0_npu",
+      "publishedAt": "2026-11-09T12:06:39.000Z",
+      "url": "https://huggingface.co/stabilityai/sdxl-turbo_m1.0_npu"
+    },
+    {
       "id": "da926221605b541f9502",
       "sourceId": "metr",
       "source": "METR",
@@ -3192,6 +4272,26 @@
       "url": "https://openai.com/index/coderabbit-codex-daybreak"
     },
     {
+      "id": "f6de200bf2487d0c7bda",
+      "sourceId": "hf-minimaxai",
+      "source": "MiniMax Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "MiniMax-H3-Image-PE",
+      "publishedAt": "2026-11-08T15:35:23.000Z",
+      "url": "https://huggingface.co/MiniMaxAI/MiniMax-H3-Image-PE"
+    },
+    {
+      "id": "c3042283ca600ff9288c",
+      "sourceId": "agent-framework",
+      "source": "Microsoft Agent Framework",
+      "category": "智能体",
+      "kind": "版本",
+      "title": "Microsoft Agent Framework 1.25.0",
+      "publishedAt": "2026-11-07T15:52:42.000Z",
+      "url": "https://github.com/microsoft/agent-framework/releases/tag/python-1.25.0"
+    },
+    {
       "id": "02be4a11c1b8f44b2214",
       "sourceId": "google-adk",
       "source": "Google ADK",
@@ -3200,6 +4300,16 @@
       "title": "Google ADK v2.14.0",
       "publishedAt": "2026-11-07T00:58:18.000Z",
       "url": "https://github.com/google/adk-python/releases/tag/v2.14.0"
+    },
+    {
+      "id": "f4e8ce6220df06e6c19b",
+      "sourceId": "hf-nousresearch",
+      "source": "Nous Research Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "Arete-27B",
+      "publishedAt": "2026-11-06T19:31:28.000Z",
+      "url": "https://huggingface.co/NousResearch/Arete-27B"
     },
     {
       "id": "973433b4b88c1f008d87",
@@ -3220,6 +4330,26 @@
       "title": "Transformers v5.22.2",
       "publishedAt": "2026-11-06T15:43:27.000Z",
       "url": "https://github.com/huggingface/transformers/releases/tag/v5.22.2"
+    },
+    {
+      "id": "d023054a7fb654879ea4",
+      "sourceId": "opencompass",
+      "source": "OpenCompass",
+      "category": "评测",
+      "kind": "版本",
+      "title": "OpenCompass 0.5.5",
+      "publishedAt": "2026-11-06T08:08:44.000Z",
+      "url": "https://github.com/open-compass/opencompass/releases/tag/0.5.5"
+    },
+    {
+      "id": "f41632de01855704bb5d",
+      "sourceId": "hf-bytedance-seed",
+      "source": "ByteDance Seed Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "Cola2",
+      "publishedAt": "2026-11-06T06:59:36.000Z",
+      "url": "https://huggingface.co/ByteDance-Seed/Cola2"
     },
     {
       "id": "13e4c95dcbaa6d34090e",
@@ -3322,6 +4452,26 @@
       "url": "https://www.microsoft.com/en-us/research/blog/formally-verifying-agent-written-full-stack-web-apps-with-pdd-kit/"
     },
     {
+      "id": "2653e2b60c5075ff696a",
+      "sourceId": "hf-bytedance-seed",
+      "source": "ByteDance Seed Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "Qwen3-30B-A3B-MoE-SAE",
+      "publishedAt": "2026-11-05T13:38:56.000Z",
+      "url": "https://huggingface.co/ByteDance-Seed/Qwen3-30B-A3B-MoE-SAE"
+    },
+    {
+      "id": "2b4b3f9093a3046c024e",
+      "sourceId": "semantic-kernel",
+      "source": "Semantic Kernel",
+      "category": "智能体",
+      "kind": "版本",
+      "title": "Semantic Kernel 1.47.0",
+      "publishedAt": "2026-11-05T10:19:23.000Z",
+      "url": "https://github.com/microsoft/semantic-kernel/releases/tag/python-1.47.0"
+    },
+    {
       "id": "14e90e72d3401ddf817f",
       "sourceId": "openai-news",
       "source": "OpenAI News",
@@ -3350,6 +4500,16 @@
       "title": "Review of the \"Risks from automated R&D\" section in Anthropic's Risk Report (August 2026)",
       "publishedAt": "2026-11-05T08:00:00.000Z",
       "url": "https://metr.org/blog/2026-11-05-rd-section-anthropic-risk-report-august-2026-review/"
+    },
+    {
+      "id": "7cd6c2260f0178f8cc8e",
+      "sourceId": "hf-bytedance-seed",
+      "source": "ByteDance Seed Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "Cross-Layer-TopK-CLT",
+      "publishedAt": "2026-11-05T06:56:16.000Z",
+      "url": "https://huggingface.co/ByteDance-Seed/Cross-Layer-TopK-CLT"
     },
     {
       "id": "25fa4dd18ec78a48a923",
@@ -3472,6 +4632,16 @@
       "url": "https://blogs.nvidia.com/blog/ai-semiconductor-fabs/"
     },
     {
+      "id": "0767235d9224c0e27426",
+      "sourceId": "mooncake",
+      "source": "Mooncake",
+      "category": "运行基础",
+      "kind": "版本",
+      "title": "Mooncake v0.3.14",
+      "publishedAt": "2026-11-03T11:15:55.000Z",
+      "url": "https://github.com/kvcache-ai/Mooncake/releases/tag/v0.3.14"
+    },
+    {
       "id": "fc87a45dcfbf03d41725",
       "sourceId": "openai-news",
       "source": "OpenAI News",
@@ -3490,6 +4660,16 @@
       "title": "Cities Worldwide Build and Scale AI Services With NVIDIA Physical and Agentic AI",
       "publishedAt": "2026-11-03T07:00:12.000Z",
       "url": "https://blogs.nvidia.com/blog/cities-physical-agentic-ai-applications/"
+    },
+    {
+      "id": "f841d7a6d6b4d1e37e28",
+      "sourceId": "hf-minimaxai",
+      "source": "MiniMax Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "MiniMax-H3-Image",
+      "publishedAt": "2026-11-03T06:34:36.000Z",
+      "url": "https://huggingface.co/MiniMaxAI/MiniMax-H3-Image"
     },
     {
       "id": "63945bc794809749828f",
@@ -3522,6 +4702,26 @@
       "url": "https://github.com/sgl-project/sglang/releases/tag/v0.5.23"
     },
     {
+      "id": "53d05e962bad3f7720de",
+      "sourceId": "triton-server",
+      "source": "Triton Inference Server",
+      "category": "运行基础",
+      "kind": "版本",
+      "title": "Triton Inference Server v2.74.0",
+      "publishedAt": "2026-11-02T17:26:31.000Z",
+      "url": "https://github.com/triton-inference-server/server/releases/tag/v2.74.0"
+    },
+    {
+      "id": "b21e69ff21626d9263ea",
+      "sourceId": "hf-sentence-transformers",
+      "source": "Sentence Transformers Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "merged-mpnet-base",
+      "publishedAt": "2026-11-02T15:52:44.000Z",
+      "url": "https://huggingface.co/sentence-transformers/merged-mpnet-base"
+    },
+    {
       "id": "5a014341bc3fc0f1d8b6",
       "sourceId": "openai-news",
       "source": "OpenAI News",
@@ -3532,6 +4732,16 @@
       "url": "https://openai.com/index/lifeval"
     },
     {
+      "id": "f4a904d03d800a16a777",
+      "sourceId": "hf-moonshotai",
+      "source": "Moonshot AI Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "Kimi-K3.1-Pro",
+      "publishedAt": "2026-11-02T04:13:51.000Z",
+      "url": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro"
+    },
+    {
       "id": "4094d4340f9e66f9e2fc",
       "sourceId": "openai-news",
       "source": "OpenAI News",
@@ -3540,6 +4750,16 @@
       "title": "Qodo builds context into AI code review with Codex",
       "publishedAt": "2026-11-02T00:00:00.000Z",
       "url": "https://openai.com/index/qodo-codex-plugin"
+    },
+    {
+      "id": "7f81fc7805c404dcb346",
+      "sourceId": "hf-ibm-granite",
+      "source": "IBM Granite Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "granite-embedding-748m-vision-r2",
+      "publishedAt": "2026-10-30T21:37:33.000Z",
+      "url": "https://huggingface.co/ibm-granite/granite-embedding-748m-vision-r2"
     },
     {
       "id": "d5d3db1f3a9a150388c4",
