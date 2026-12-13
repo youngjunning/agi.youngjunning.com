@@ -1,6 +1,6 @@
 'use client';
 
-import { useMemo, useState, type CSSProperties, type ReactNode } from 'react';
+import { useLayoutEffect, useMemo, useRef, useState, type CSSProperties, type ReactNode } from 'react';
 import { ArrowUpRight, Cpu, Search, Sparkles } from 'lucide-react';
 import { modelCategories, modelSnapshotDate, modelTracks, type ModelAccess, type ModelCategory, type ModelEntry, type ModelTrack } from '@/lib/model-landscape';
 
@@ -50,6 +50,7 @@ function ModelPageIntro({ kicker, title, children }: { kicker: string; title: Re
 }
 
 export function ModelSotaRadar() {
+  const trackGridRef = useRef<HTMLDivElement>(null);
   const [category, setCategory] = useState<CategoryFilter>('全部');
   const [access, setAccess] = useState<AccessFilter>('全部');
   const [search, setSearch] = useState('');
@@ -59,6 +60,26 @@ export function ModelSotaRadar() {
     const models = visibleModels(track, access, query);
     return models.length ? [{ track, models }] : [];
   }), [access, category, query]);
+
+  useLayoutEffect(() => {
+    const grid = trackGridRef.current;
+    if (!grid || typeof ResizeObserver === 'undefined') return;
+    const sizeCard = (card: Element) => {
+      const wrapper = card.parentElement;
+      if (wrapper) wrapper.style.gridRowEnd = `span ${Math.ceil((card.getBoundingClientRect().height + 18) / 8)}`;
+    };
+    const cards = grid.querySelectorAll('.model-track-card');
+    cards.forEach(sizeCard);
+    grid.dataset.masonryReady = 'true';
+    const observer = new ResizeObserver((entries) => {
+      for (const entry of entries) sizeCard(entry.target);
+    });
+    cards.forEach((card) => observer.observe(card));
+    return () => {
+      observer.disconnect();
+      grid.removeAttribute('data-masonry-ready');
+    };
+  }, [filteredTracks]);
 
   return <main className="model-atlas model-subpage" id="model-main">
     <ModelPageIntro kicker={`SOTA RADAR / ${modelSnapshotDate}`} title={<>按方向看前沿，<br />按约束做选择。</>}>这里记录“在哪个任务上领先”，不制造一张失真的总榜。筛选开放权重或本地运行，可直接切换到可控部署视角。</ModelPageIntro>
@@ -73,7 +94,7 @@ export function ModelSotaRadar() {
         </div>
         <div className="model-result-count" aria-live="polite"><span>{String(filteredTracks.length).padStart(2, '0')} 个方向</span><i aria-hidden="true" /><span>{filteredTracks.reduce((sum, item) => sum + item.models.length, 0)} 个候选</span></div>
       </div>
-      {filteredTracks.length ? <div className="model-track-grid">{filteredTracks.map(({ track, models }) => <div key={track.id}><TrackCard track={track} models={models} /></div>)}</div> : <div className="model-empty"><Cpu size={34} aria-hidden="true" /><h2>没有匹配的模型</h2><p>换一个方向、获取方式或关键词。</p><button type="button" onClick={() => { setCategory('全部'); setAccess('全部'); setSearch(''); }}>清空筛选</button></div>}
+      {filteredTracks.length ? <div className="model-track-grid" ref={trackGridRef}>{filteredTracks.map(({ track, models }) => <div key={track.id}><TrackCard track={track} models={models} /></div>)}</div> : <div className="model-empty"><Cpu size={34} aria-hidden="true" /><h2>没有匹配的模型</h2><p>换一个方向、获取方式或关键词。</p><button type="button" onClick={() => { setCategory('全部'); setAccess('全部'); setSearch(''); }}>清空筛选</button></div>}
     </section>
   </main>;
 }
