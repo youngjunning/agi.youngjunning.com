@@ -36,7 +36,7 @@ export function ModelOverview() {
         <div className="model-live"><i aria-hidden="true" /><span>MODEL ATLAS / SNAPSHOT {modelSnapshotDate.replaceAll('-', '.')}</span></div>
         <h1><span>模型的前沿，</span><br /><em>不止一条线。</em></h1>
         <p>把综合推理、Coding Agent、多模态、图像、视频、语音、音乐、检索、System One 和开源小模型放进同一套可追踪地图。每个方向都有自己的页面和判断口径。</p>
-        <div className="model-hero-actions"><Link href="/sota">进入模型雷达 <span aria-hidden="true">↘</span></Link><Link href="/method">查看 SOTA 口径 <span aria-hidden="true">→</span></Link></div>
+        <div className="model-hero-actions"><Link href="/sota">进入模型雷达 <span aria-hidden="true">↘</span></Link><Link href="/open-small">开源小模型 <span aria-hidden="true">→</span></Link></div>
         <div className="model-hero-proof"><ShieldCheck size={15} aria-hidden="true" /><span>每个候选均附原始来源；排名随基准、版本和任务变化。</span></div>
       </div>
       <div className="model-orbit" aria-label="模型能力方向示意图">
