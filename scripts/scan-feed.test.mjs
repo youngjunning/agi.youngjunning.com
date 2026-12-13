@@ -71,6 +71,19 @@ test('accepts a configured package release tag without unrelated packages', () =
   assert.deepEqual(entries.map((entry) => entry.title), ['Vercel AI SDK 7.1.5']);
 });
 
+test('reads stable releases with publisher-specific tag prefixes', () => {
+  for (const [repository, tagPrefix, accepted, ignored] of [
+    ['openai/codex', 'rust-v', 'rust-v0.177.4', 'v0.177.4'],
+    ['browserbase/stagehand', '@browserbasehq/stagehand@', '@browserbasehq/stagehand@3.7.5', 'stagehand-server-v3/v3.7.7'],
+    ['puppeteer/puppeteer', 'puppeteer-v', 'puppeteer-v26.1.0', 'puppeteer-core-v26.1.0'],
+    ['ray-project/ray', 'ray-', 'ray-2.61.0', 'ray-2.61.0-rc1'],
+  ]) {
+    const source = { id: 'prefixed', name: 'Prefixed', repository, category: '开发工具', tagPrefix };
+    const releases = [accepted, ignored].map((tag_name) => ({ tag_name, html_url: `https://github.com/${repository}/releases/tag/${encodeURIComponent(tag_name)}`, published_at: '2026-12-12T00:00:00Z' }));
+    assert.deepEqual(parseReleases(releases, source).map((entry) => entry.url), [releases[0].html_url]);
+  }
+});
+
 test('retains recent history when sources remove entries from their feeds', () => {
   const old = [
     { id: 'a', sourceId: 'working', url: 'https://example.com/old', publishedAt: '2026-12-10T00:00:00Z' },
