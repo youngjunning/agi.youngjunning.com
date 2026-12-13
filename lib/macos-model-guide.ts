@@ -38,7 +38,7 @@ export type MacChipTier = {
   source: { label: string; href: string };
 };
 
-export const macModelSnapshotDate = '2026-11-22';
+export const macModelSnapshotDate = '2026-12-13';
 
 export const macChipTiers: MacChipTier[] = [
   {
@@ -137,6 +137,20 @@ export const macModelCandidates: MacModelCandidate[] = [
     source: { label: 'Ollama 官方制品', href: 'https://ollama.com/library/qwen3/tags' },
   },
   {
+    id: 'qwen3-5-4b',
+    family: 'Qwen3.5',
+    variant: '4B',
+    parameters: '4B',
+    artifact: 'Q4 · 3.3GB',
+    tasks: ['通用对话', '推理与代码', '多模态'],
+    minimumMemoryGb: 8,
+    comfortableMemoryGb: 8,
+    route: 'Ollama / GGUF / MLX',
+    license: 'Apache-2.0',
+    note: '8GB Mac 的新一代多模态入门候选；图像输入和长上下文仍需留足内存。',
+    source: { label: 'Ollama Q4 制品', href: 'https://ollama.com/library/qwen3.5:4b-q4_K_M' },
+  },
+  {
     id: 'phi-4-mini',
     family: 'Phi-4',
     variant: 'Mini Instruct',
@@ -191,6 +205,20 @@ export const macModelCandidates: MacModelCandidate[] = [
     license: 'Apache-2.0',
     note: '8GB 可短上下文探索；16GB 才更适合常驻使用。',
     source: { label: 'Ollama 官方制品', href: 'https://ollama.com/library/qwen3/tags' },
+  },
+  {
+    id: 'qwen3-5-9b',
+    family: 'Qwen3.5',
+    variant: '9B',
+    parameters: '9B',
+    artifact: 'Q4 · 6.6GB',
+    tasks: ['通用对话', '推理与代码', '多模态'],
+    minimumMemoryGb: 16,
+    comfortableMemoryGb: 16,
+    route: 'Ollama / GGUF / MLX',
+    license: 'Apache-2.0',
+    note: '16GB 档的多模态候选；256K 是制品上限，不代表本机可直接使用完整上下文。',
+    source: { label: 'Ollama Q4 制品', href: 'https://ollama.com/library/qwen3.5:9b-q4_K_M' },
   },
   {
     id: 'deepseek-r1-8b',
@@ -289,6 +317,20 @@ export const macModelCandidates: MacModelCandidate[] = [
     license: 'Gemma Terms',
     note: '32GB 可短上下文探索；36GB 以上才有更合理的系统余量。',
     source: { label: 'Google Gemma 4', href: 'https://ai.google.dev/gemma/docs/core' },
+  },
+  {
+    id: 'qwen3-8-27b',
+    family: 'Qwen3.8',
+    variant: '27B',
+    parameters: '27B',
+    artifact: 'Q4 · 18GB',
+    tasks: ['通用对话', '推理与代码', '多模态'],
+    minimumMemoryGb: 32,
+    comfortableMemoryGb: 36,
+    route: 'Ollama / GGUF / MLX',
+    license: 'Apache-2.0',
+    note: '32GB 仅作收紧上下文的探索；36GB 起更适合本地 Coding、Agent 与图像理解。',
+    source: { label: 'Ollama Q4 制品', href: 'https://ollama.com/library/qwen3.8:27b-q4_K_M' },
   },
   {
     id: 'qwen3-30b',
@@ -405,13 +447,13 @@ export const macModelCandidates: MacModelCandidate[] = [
 ];
 
 export const macMemoryTiers: MacMemoryTier[] = [
-  { memoryGb: 8, label: '轻量入门', safeModelClass: '1B–4B Q4', stretchModelClass: '7B–8B Q4 · 极短上下文', primaryUse: '分类、摘要、轻量问答、本地检索', candidateIds: ['qwen3-4b', 'phi-4-mini', 'qwen3-embedding-0-6b', 'qwen3-8b'], caveat: '系统与模型共享内存。8B 只能作为收紧上下文、关闭重型应用后的探索档。' },
-  { memoryGb: 16, label: '主流起点', safeModelClass: '7B–8B Q4', stretchModelClass: '12B–14B Q4', primaryUse: '日常对话、轻量 Coding、图片理解', candidateIds: ['qwen3-8b', 'deepseek-r1-8b', 'qwen3-vl-4b', 'gemma4-12b'], caveat: '适合单模型交互；长上下文、多模态输入和并发都会继续抬高内存。' },
-  { memoryGb: 18, label: 'Pro 入门档', safeModelClass: '8B–12B Q4', stretchModelClass: '14B Q4 · 短上下文', primaryUse: '中型对话、轻量 Coding、受限多模态', candidateIds: ['qwen3-14b', 'deepseek-r1-14b', 'gemma4-12b', 'qwen3-vl-4b'], caveat: '覆盖 18GB Pro 配置；比 16GB 多出的余量有限，14B 建议收紧上下文并关闭重型应用。' },
-  { memoryGb: 24, label: '本地工作台', safeModelClass: '12B–14B Q4', stretchModelClass: '24B Q4 · 短上下文', primaryUse: '本地 Agent、中型推理、受限多模态', candidateIds: ['gemma4-12b', 'qwen3-14b', 'deepseek-r1-14b', 'mistral-small-3-1'], caveat: '24B 只列为贴线探索，适合验证，不适合作为“后台应用全开”的舒适保证。' },
-  { memoryGb: 32, label: '专业本地', safeModelClass: '24B Q4', stretchModelClass: '30B–32B Q4', primaryUse: '多模态、本地 Coding Agent、较强推理', candidateIds: ['mistral-small-3-1', 'gemma4-26b', 'qwen3-30b', 'qwen3-32b'], caveat: 'Mistral 官方明确给出 32GB Mac 路径；30B–32B 仍需控制上下文和并发。' },
-  { memoryGb: 36, label: '32B 甜点位', safeModelClass: '30B–32B Q4', stretchModelClass: '32B 更长上下文', primaryUse: '32B 级推理、代码与本地 Agent', candidateIds: ['qwen3-30b', 'qwen3-coder-30b', 'qwen3-32b', 'deepseek-r1-32b'], caveat: '比 32GB 多出的余量适合上下文和 Agent 工具链；MoE 仍按总权重装载。' },
-  { memoryGb: 48, label: '32B 宽裕档', safeModelClass: '30B–32B Q4', stretchModelClass: '70B 低于 Q4 · 实验', primaryUse: '32B 长上下文、高质量本地 Agent', candidateIds: ['qwen3-coder-30b', 'qwen3-32b', 'deepseek-r1-32b', 'gemma4-31b'], caveat: '70B Q4 权重约 43GB，几乎没有系统与 KV 余量，因此本页不把它列为 48GB 可部署候选。' },
+  { memoryGb: 8, label: '轻量入门', safeModelClass: '1B–4B Q4', stretchModelClass: '7B–8B Q4 · 极短上下文', primaryUse: '分类、摘要、轻量问答、本地检索', candidateIds: ['qwen3-5-4b', 'phi-4-mini', 'qwen3-embedding-0-6b', 'qwen3-8b'], caveat: '系统与模型共享内存。8B 只能作为收紧上下文、关闭重型应用后的探索档。' },
+  { memoryGb: 16, label: '主流起点', safeModelClass: '7B–9B Q4', stretchModelClass: '12B–14B Q4', primaryUse: '日常对话、轻量 Coding、图片理解', candidateIds: ['qwen3-5-9b', 'deepseek-r1-8b', 'qwen3-vl-4b', 'gemma4-12b'], caveat: '适合单模型交互；长上下文、多模态输入和并发都会继续抬高内存。' },
+  { memoryGb: 18, label: 'Pro 入门档', safeModelClass: '9B–12B Q4', stretchModelClass: '14B Q4 · 短上下文', primaryUse: '中型对话、轻量 Coding、受限多模态', candidateIds: ['qwen3-5-9b', 'qwen3-14b', 'gemma4-12b', 'qwen3-vl-4b'], caveat: '覆盖 18GB Pro 配置；比 16GB 多出的余量有限，14B 建议收紧上下文并关闭重型应用。' },
+  { memoryGb: 24, label: '本地工作台', safeModelClass: '12B–14B Q4', stretchModelClass: '24B Q4 · 短上下文', primaryUse: '本地 Agent、中型推理、受限多模态', candidateIds: ['gemma4-12b', 'qwen3-5-9b', 'qwen3-14b', 'mistral-small-3-1'], caveat: '24B 只列为贴线探索，适合验证，不适合作为“后台应用全开”的舒适保证。' },
+  { memoryGb: 32, label: '专业本地', safeModelClass: '24B Q4', stretchModelClass: '27B–32B Q4 · 短上下文', primaryUse: '多模态、本地 Coding Agent、较强推理', candidateIds: ['mistral-small-3-1', 'qwen3-8-27b', 'gemma4-26b', 'qwen3-30b'], caveat: 'Qwen3.8 27B 在 32GB 只建议短上下文探索；30B–32B 仍需控制上下文和并发。' },
+  { memoryGb: 36, label: '32B 甜点位', safeModelClass: '27B–32B Q4', stretchModelClass: '32B 更长上下文', primaryUse: '32B 级推理、代码与本地 Agent', candidateIds: ['qwen3-8-27b', 'qwen3-30b', 'qwen3-coder-30b', 'deepseek-r1-32b'], caveat: '比 32GB 多出的余量适合上下文和 Agent 工具链；MoE 仍按总权重装载。' },
+  { memoryGb: 48, label: '32B 宽裕档', safeModelClass: '27B–32B Q4', stretchModelClass: '70B 低于 Q4 · 实验', primaryUse: '32B 长上下文、高质量本地 Agent', candidateIds: ['qwen3-8-27b', 'qwen3-coder-30b', 'deepseek-r1-32b', 'gemma4-31b'], caveat: '70B Q4 权重约 43GB，几乎没有系统与 KV 余量，因此本页不把它列为 48GB 可部署候选。' },
   { memoryGb: 64, label: '70B 实用线', safeModelClass: '32B 宽裕 / 70B Q4', stretchModelClass: '70B 中短上下文', primaryUse: '高质量推理、复杂 Coding、长任务', candidateIds: ['deepseek-r1-70b', 'llama-3-3-70b', 'qwen3-coder-30b', 'qwen3-32b'], caveat: '64GB 对 70B Q4 有约 21GB 余量；仍建议从 4K–8K 单并发起步。' },
   { memoryGb: 96, label: '70B 长上下文', safeModelClass: '70B Q4', stretchModelClass: '123B Q4 · 短上下文', primaryUse: '长上下文、RAG、多 Agent 编排', candidateIds: ['deepseek-r1-70b', 'llama-3-3-70b', 'mistral-large-123b', 'qwen3-coder-30b'], caveat: '123B Q4 约 73GB，96GB 只列为短上下文探索；标称 128K 不是本机默认配置。' },
   { memoryGb: 128, label: '本地服务站', safeModelClass: '123B Q4 / 70B 高精度', stretchModelClass: '123B 更长上下文', primaryUse: '高精度 70B、并发服务、多模型流水线', candidateIds: ['mistral-large-123b', 'deepseek-r1-70b', 'llama-3-3-70b', 'qwen3-coder-30b'], caveat: '123B Q4 约 73GB；剩余空间用于系统、KV cache、并发与更高精度。' },
