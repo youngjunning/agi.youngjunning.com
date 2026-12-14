@@ -2,6 +2,386 @@
   "schemaVersion": 1,
   "items": [
     {
+      "id": "35781009743f974d765e",
+      "sourceId": "mcp-registry",
+      "source": "MCP Registry",
+      "category": "Agent Runtime",
+      "kind": "版本",
+      "title": "MCP Registry v1.8.31",
+      "publishedAt": "2026-12-14T10:51:55.000Z",
+      "url": "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.31"
+    },
+    {
+      "id": "d3da20fec8e6a42eec98",
+      "sourceId": "mlflow",
+      "source": "MLflow",
+      "category": "评测",
+      "kind": "版本",
+      "title": "MLflow v3.8.3",
+      "publishedAt": "2026-12-14T09:52:13.000Z",
+      "url": "https://github.com/mlflow/mlflow/releases/tag/v3.8.3"
+    },
+    {
+      "id": "7cfe5777188cb5f47e47",
+      "sourceId": "mlflow",
+      "source": "MLflow",
+      "category": "评测",
+      "kind": "版本",
+      "title": "MLflow v3.12.2",
+      "publishedAt": "2026-12-14T09:51:14.000Z",
+      "url": "https://github.com/mlflow/mlflow/releases/tag/v3.12.2"
+    },
+    {
+      "id": "44d180b5ee48a808bb2c",
+      "sourceId": "arxiv-ai",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Learning Reusable Partial-Order Skills from Agent Traces",
+      "publishedAt": "2026-12-14T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.17451"
+    },
+    {
+      "id": "fcaa2bff0a6e5ca68b38",
+      "sourceId": "arxiv-ai",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Who Said What? Decomposing Modality Information in Multimodal Chain of Thought",
+      "publishedAt": "2026-12-14T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.17452"
+    },
+    {
+      "id": "20b06783e8d75cf82a3f",
+      "sourceId": "arxiv-ai",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "kind": "论文",
+      "title": "When Should Agents Build Reusable Tools?",
+      "publishedAt": "2026-12-14T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.17463"
+    },
+    {
+      "id": "4202f612865ab1d4ead6",
+      "sourceId": "arxiv-cl",
+      "source": "arXiv cs.CL",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Reasoning and learning about injected concepts in language models",
+      "publishedAt": "2026-12-14T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.17471"
+    },
+    {
+      "id": "37743c9b0f581768ddac",
+      "sourceId": "arxiv-cl",
+      "source": "arXiv cs.CL",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Language Models Demand New Computer Science",
+      "publishedAt": "2026-12-14T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.17472"
+    },
+    {
+      "id": "04c17a9679dcb4e1d972",
+      "sourceId": "arxiv-cl",
+      "source": "arXiv cs.CL",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Selective Tool-Context Calibration for MCP Agents",
+      "publishedAt": "2026-12-14T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.17474"
+    },
+    {
+      "id": "18021d869edfb620655f",
+      "sourceId": "arxiv-cl",
+      "source": "arXiv cs.CL",
+      "category": "论文",
+      "kind": "论文",
+      "title": "SynthDocQA: Infinite Ground Truth for File-Grounded Enterprise LLM Evaluation",
+      "publishedAt": "2026-12-14T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.17476"
+    },
+    {
+      "id": "e612dc10a842f1883cd5",
+      "sourceId": "arxiv-cl",
+      "source": "arXiv cs.CL",
+      "category": "论文",
+      "kind": "论文",
+      "title": "A Biomedical Text Corpora Dataset for Interpreting Clinical Vision-Language Models",
+      "publishedAt": "2026-12-14T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.17478"
+    },
+    {
+      "id": "8e6dbe2692b7312a0cc2",
+      "sourceId": "arxiv-lg",
+      "source": "arXiv cs.LG",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Predicting Neural Network Accuracy from Early Training: Activation-Based Taylor Importance and Input Redundancy",
+      "publishedAt": "2026-12-14T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.17505"
+    },
+    {
+      "id": "2d55559c6c17352e7af2",
+      "sourceId": "arxiv-ai",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Reading the Bench: Forecasting Appellate Outcomes from Judges' Words and Voices with Large Language Models",
+      "publishedAt": "2026-12-14T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.17521"
+    },
+    {
+      "id": "ce559844bbf75b9cf8bd",
+      "sourceId": "arxiv-lg",
+      "source": "arXiv cs.LG",
+      "category": "论文",
+      "kind": "论文",
+      "title": "LENS: A Log-Evidence-Grounded Neuro-Symbolic Agent for Large-Scale Analytics over 5G Log Traces",
+      "publishedAt": "2026-12-14T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.17584"
+    },
+    {
+      "id": "d3920ada09f5ff505592",
+      "sourceId": "arxiv-ai",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "kind": "论文",
+      "title": "KnitDraft: A Benchmark of Expert Revisions for Learning Industrial Knitting-Machine Programming",
+      "publishedAt": "2026-12-14T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.17594"
+    },
+    {
+      "id": "354c8c2764f5f2c0850b",
+      "sourceId": "arxiv-cl",
+      "source": "arXiv cs.CL",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Physics First Exam: Can Frontier Agents Complete Foundational Physics Experiments?",
+      "publishedAt": "2026-12-14T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.17605"
+    },
+    {
+      "id": "0b72fcea88c5340ce507",
+      "sourceId": "arxiv-ai",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "kind": "论文",
+      "title": "ToolVisor: Interface Virtualization for Speculative Tool Execution by AI Agents",
+      "publishedAt": "2026-12-14T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.17637"
+    },
+    {
+      "id": "9d90e9e4d74cc468520a",
+      "sourceId": "arxiv-lg",
+      "source": "arXiv cs.LG",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Benchmarking Neural Architectures and Conditioning Strategies for Virtual Analog Modeling of Guitar Overdrive Pedals",
+      "publishedAt": "2026-12-14T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.17671"
+    },
+    {
+      "id": "3dded0b199534c15ea2f",
+      "sourceId": "arxiv-lg",
+      "source": "arXiv cs.LG",
+      "category": "论文",
+      "kind": "论文",
+      "title": "From Performance to Decision: Evaluation, Not Architecture, Drives Virtual-Screening Conclusions",
+      "publishedAt": "2026-12-14T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.17675"
+    },
+    {
+      "id": "bb9e4724007f222f542b",
+      "sourceId": "arxiv-lg",
+      "source": "arXiv cs.LG",
+      "category": "论文",
+      "kind": "论文",
+      "title": "P4Ms: Privacy Measurements for Multistage and Multimodal Models",
+      "publishedAt": "2026-12-14T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.17696"
+    },
+    {
+      "id": "c964991dc0c9d84bb272",
+      "sourceId": "arxiv-cl",
+      "source": "arXiv cs.CL",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Depth Without Composition: Why Pretrained Looped Language Models Fail Latent Two-Hop Reasoning",
+      "publishedAt": "2026-12-14T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.17704"
+    },
+    {
+      "id": "6c587d38fc8cad078a78",
+      "sourceId": "arxiv-lg",
+      "source": "arXiv cs.LG",
+      "category": "论文",
+      "kind": "论文",
+      "title": "The Arithmetic of LLM Post-Training: Merging and Distillation on a Moving Recipient",
+      "publishedAt": "2026-12-14T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.17722"
+    },
+    {
+      "id": "432de4df1f77ff34e05b",
+      "sourceId": "arxiv-ai",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "kind": "论文",
+      "title": "SwingState: Benchmarking How AI Forecasters Search, Revise and Commit to Decisions",
+      "publishedAt": "2026-12-14T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.17741"
+    },
+    {
+      "id": "1e0c718e8df8f9238f59",
+      "sourceId": "arxiv-ai",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "kind": "论文",
+      "title": "SpectraNet: An Experimental Multimodal Spectroscopy Benchmark for Material Identification",
+      "publishedAt": "2026-12-14T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.17756"
+    },
+    {
+      "id": "1f6e3d9c92a8807947b8",
+      "sourceId": "arxiv-cl",
+      "source": "arXiv cs.CL",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Cultural Alignment in Large Language Models: Temporal Shifts and Version Effects Across Languages and Subcultures",
+      "publishedAt": "2026-12-14T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.17771"
+    },
+    {
+      "id": "f9a82622ec9cfa8f77b7",
+      "sourceId": "arxiv-cv",
+      "source": "arXiv cs.CV",
+      "category": "论文",
+      "kind": "论文",
+      "title": "READ: Evidence-Grounded Memorization Mitigation in Vision-Language Models",
+      "publishedAt": "2026-12-14T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.17785"
+    },
+    {
+      "id": "02c4c9d2178b92e3f7ce",
+      "sourceId": "arxiv-lg",
+      "source": "arXiv cs.LG",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Answer likelihood and person-specific recall after a training context change",
+      "publishedAt": "2026-12-14T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.17816"
+    },
+    {
+      "id": "9ab82b5da1db22ab2d43",
+      "sourceId": "arxiv-lg",
+      "source": "arXiv cs.LG",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Learning Controllable Trade-offs in Language Models",
+      "publishedAt": "2026-12-14T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.17821"
+    },
+    {
+      "id": "29fe245dae70ac1f496d",
+      "sourceId": "arxiv-cv",
+      "source": "arXiv cs.CV",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Where Does 4-Bit Quantization Break the Safety of Vision-Language Models?",
+      "publishedAt": "2026-12-14T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.17862"
+    },
+    {
+      "id": "bb99bb2bc4fe815bf14b",
+      "sourceId": "arxiv-cv",
+      "source": "arXiv cs.CV",
+      "category": "论文",
+      "kind": "论文",
+      "title": "DashWorld: Benchmarking Visual World Modeling on Dashboards",
+      "publishedAt": "2026-12-14T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.17885"
+    },
+    {
+      "id": "ca1edefdfb4d71197258",
+      "sourceId": "arxiv-cv",
+      "source": "arXiv cs.CV",
+      "category": "论文",
+      "kind": "论文",
+      "title": "MCL-VLA: Multiple Choice Driving with Vision-Language-Action Models",
+      "publishedAt": "2026-12-14T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.17896"
+    },
+    {
+      "id": "d734619b2c74c0e77490",
+      "sourceId": "arxiv-cv",
+      "source": "arXiv cs.CV",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Learning Stable Visual Tokens for Predictive Robot Control",
+      "publishedAt": "2026-12-14T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.18040"
+    },
+    {
+      "id": "1c3271eaaecf6600c2bc",
+      "sourceId": "arxiv-cv",
+      "source": "arXiv cs.CV",
+      "category": "论文",
+      "kind": "论文",
+      "title": "MedITRP: Medical Image-Tabular Role-Conditioned Prompting with Biomedical Vision-Language Models",
+      "publishedAt": "2026-12-14T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.18156"
+    },
+    {
+      "id": "9bec7ac88bd41dbcf213",
+      "sourceId": "arxiv-cv",
+      "source": "arXiv cs.CV",
+      "category": "论文",
+      "kind": "论文",
+      "title": "EvaMM: Relational Evidence Access in Multimodal Memory for Long-Video Reasoning",
+      "publishedAt": "2026-12-14T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.18196"
+    },
+    {
+      "id": "d754390ce9ea46eb0732",
+      "sourceId": "arxiv-cv",
+      "source": "arXiv cs.CV",
+      "category": "论文",
+      "kind": "论文",
+      "title": "MiroHand: A Unified Multimodal Model for Egocentric Hand Reconstruction",
+      "publishedAt": "2026-12-14T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.18207"
+    },
+    {
+      "id": "a36ff533f24bb0501a3f",
+      "sourceId": "mcp-registry",
+      "source": "MCP Registry",
+      "category": "Agent Runtime",
+      "kind": "版本",
+      "title": "MCP Registry v1.8.30",
+      "publishedAt": "2026-12-13T22:53:32.000Z",
+      "url": "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.30"
+    },
+    {
+      "id": "3c0602e94cb8d03add11",
+      "sourceId": "mcp-registry",
+      "source": "MCP Registry",
+      "category": "Agent Runtime",
+      "kind": "版本",
+      "title": "MCP Registry v1.8.29",
+      "publishedAt": "2026-12-13T22:30:31.000Z",
+      "url": "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.29"
+    },
+    {
+      "id": "e9ae2e114f93c3663482",
+      "sourceId": "qwen-code",
+      "source": "Qwen Code",
+      "category": "开发工具",
+      "kind": "版本",
+      "title": "Qwen Code v0.30.0",
+      "publishedAt": "2026-12-13T18:52:48.000Z",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.0"
+    },
+    {
       "id": "b8a2251eb2c0033875d8",
       "sourceId": "promptfoo",
       "source": "Promptfoo",
@@ -70,6 +450,16 @@
       "title": "OpenHands v1.54.0",
       "publishedAt": "2026-12-12T19:42:56.000Z",
       "url": "https://github.com/OpenHands/OpenHands/releases/tag/v1.54.0"
+    },
+    {
+      "id": "050531955e6e3c091bb9",
+      "sourceId": "deepseek-models",
+      "source": "DeepSeek Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "DeepSeek-V4.1-Flash-1214",
+      "publishedAt": "2026-12-12T15:40:56.000Z",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
     },
     {
       "id": "e875e55251a75c1b83f8",
@@ -4770,106 +5160,6 @@
       "title": "Things That Go Beep in the Night: Agentic AI Joins the Search for Extraterrestrial Signals",
       "publishedAt": "2026-10-30T15:00:10.000Z",
       "url": "https://blogs.nvidia.com/blog/ai-joins-the-search-for-extraterrestrial-signals/"
-    },
-    {
-      "id": "1b296d8bb115085d301f",
-      "sourceId": "deepmind-news",
-      "source": "Google DeepMind",
-      "category": "研究与模型",
-      "kind": "文章",
-      "title": "Speeding up planning decisions with AI",
-      "publishedAt": "2026-10-30T14:18:30.000Z",
-      "url": "https://deepmind.google/blog/speeding-up-planning-decisions-with-ai/"
-    },
-    {
-      "id": "7f76fde50a9a411473a4",
-      "sourceId": "microsoft-research",
-      "source": "Microsoft Research",
-      "category": "研究与模型",
-      "kind": "文章",
-      "title": "From synthetic enterprise data evaluations to real Microsoft Copilot AI confidence",
-      "publishedAt": "2026-10-30T13:05:28.000Z",
-      "url": "https://www.microsoft.com/en-us/research/blog/from-synthetic-enterprise-data-evaluations-to-real-microsoft-copilot-ai-confidence/"
-    },
-    {
-      "id": "75a20b079e3b9559a8e8",
-      "sourceId": "transformers",
-      "source": "Transformers",
-      "category": "研究与模型",
-      "kind": "版本",
-      "title": "Transformers v5.22.1",
-      "publishedAt": "2026-10-30T09:36:03.000Z",
-      "url": "https://github.com/huggingface/transformers/releases/tag/v5.22.1"
-    },
-    {
-      "id": "84abd1857de5dfd951d9",
-      "sourceId": "openai-news",
-      "source": "OpenAI News",
-      "category": "行业动态",
-      "kind": "文章",
-      "title": "Making it easier for websites to express AI training preferences",
-      "publishedAt": "2026-10-30T09:30:00.000Z",
-      "url": "https://openai.com/index/helping-websites-express-ai-training-preferences"
-    },
-    {
-      "id": "a86d24c59c826150d16d",
-      "sourceId": "openai-news",
-      "source": "OpenAI News",
-      "category": "行业动态",
-      "kind": "文章",
-      "title": "Community safety report and new protections for teens",
-      "publishedAt": "2026-10-30T09:00:00.000Z",
-      "url": "https://openai.com/index/community-safety-report-and-new-protections-for-teens"
-    },
-    {
-      "id": "9349f418e7bc7ab45091",
-      "sourceId": "openai-news",
-      "source": "OpenAI News",
-      "category": "行业动态",
-      "kind": "文章",
-      "title": "An updated Model Spec for more capable and beneficial AI",
-      "publishedAt": "2026-10-29T17:00:00.000Z",
-      "url": "https://openai.com/index/updated-model-spec"
-    },
-    {
-      "id": "128755116b8b9c05fe32",
-      "sourceId": "transformers",
-      "source": "Transformers",
-      "category": "研究与模型",
-      "kind": "版本",
-      "title": "Transformers v5.22.0",
-      "publishedAt": "2026-10-29T14:15:39.000Z",
-      "url": "https://github.com/huggingface/transformers/releases/tag/v5.22.0"
-    },
-    {
-      "id": "e508e29ae812fe586e8d",
-      "sourceId": "hugging-face",
-      "source": "Hugging Face Blog",
-      "category": "研究与模型",
-      "kind": "文章",
-      "title": "Granite Switch 4.1.1 — Update models like you update software",
-      "publishedAt": "2026-10-29T13:37:07.000Z",
-      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-1"
-    },
-    {
-      "id": "0f01adb2acab0a67ba71",
-      "sourceId": "openai-news",
-      "source": "OpenAI News",
-      "category": "行业动态",
-      "kind": "文章",
-      "title": "How we detect frontier model misalignment",
-      "publishedAt": "2026-10-29T09:00:00.000Z",
-      "url": "https://openai.com/index/how-we-detect-frontier-model-misalignment"
-    },
-    {
-      "id": "bf42268542540e5c5755",
-      "sourceId": "transformers",
-      "source": "Transformers",
-      "category": "研究与模型",
-      "kind": "版本",
-      "title": "Transformers v5.21.1",
-      "publishedAt": "2026-10-29T08:35:02.000Z",
-      "url": "https://github.com/huggingface/transformers/releases/tag/v5.21.1"
     }
   ]
 }

@@ -2,6 +2,16 @@
   "schemaVersion": 1,
   "items": [
     {
+      "id": "050531955e6e3c091bb9",
+      "sourceId": "deepseek-models",
+      "source": "DeepSeek Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "DeepSeek-V4.1-Flash-1214",
+      "publishedAt": "2026-12-12T15:40:56.000Z",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+    },
+    {
       "id": "901cf1e5245589b40682",
       "sourceId": "hf-nvidia",
       "source": "NVIDIA Models",
