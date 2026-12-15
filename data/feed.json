@@ -2,6 +2,746 @@
   "schemaVersion": 1,
   "items": [
     {
+      "id": "910b842252b2a37dd290",
+      "sourceId": "agent-framework",
+      "source": "Microsoft Agent Framework",
+      "category": "智能体",
+      "kind": "版本",
+      "title": "Microsoft Agent Framework 1.28.0",
+      "publishedAt": "2026-12-15T19:38:35.000Z",
+      "url": "https://github.com/microsoft/agent-framework/releases/tag/python-1.28.0"
+    },
+    {
+      "id": "6c0f367fb688a5f64c4e",
+      "sourceId": "qwen-code",
+      "source": "Qwen Code",
+      "category": "开发工具",
+      "kind": "版本",
+      "title": "Qwen Code v0.30.3",
+      "publishedAt": "2026-12-15T19:20:46.000Z",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.3"
+    },
+    {
+      "id": "b27be18f7e32e9da9db7",
+      "sourceId": "vercel-ai-sdk",
+      "source": "Vercel AI SDK",
+      "category": "Agent Runtime",
+      "kind": "版本",
+      "title": "Vercel AI SDK 7.1.6",
+      "publishedAt": "2026-12-15T18:47:22.000Z",
+      "url": "https://github.com/vercel/ai/releases/tag/ai%407.1.6"
+    },
+    {
+      "id": "6b2e7b3a5c370fec9ac5",
+      "sourceId": "deepmind-news",
+      "source": "Google DeepMind",
+      "category": "研究与模型",
+      "kind": "文章",
+      "title": "Lyria 4: Evolving music generation into co-production",
+      "publishedAt": "2026-12-15T18:01:30.000Z",
+      "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/"
+    },
+    {
+      "id": "470c3da240f30e89a189",
+      "sourceId": "hugging-face",
+      "source": "Hugging Face Blog",
+      "category": "研究与模型",
+      "kind": "文章",
+      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+      "publishedAt": "2026-12-15T18:00:53.000Z",
+      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model"
+    },
+    {
+      "id": "472a13cd5b8ace52619d",
+      "sourceId": "google-ai",
+      "source": "Google AI",
+      "category": "行业动态",
+      "kind": "文章",
+      "title": "A more helpful creative agent in Google Flow",
+      "publishedAt": "2026-12-15T18:00:00.000Z",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/"
+    },
+    {
+      "id": "eae2e5f8a61966bbe6cb",
+      "sourceId": "deepmind-news",
+      "source": "Google DeepMind",
+      "category": "研究与模型",
+      "kind": "文章",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "publishedAt": "2026-12-15T17:53:30.000Z",
+      "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/"
+    },
+    {
+      "id": "d479c9a88cf521215d7c",
+      "sourceId": "google-ai",
+      "source": "Google AI",
+      "category": "行业动态",
+      "kind": "文章",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "publishedAt": "2026-12-15T17:30:00.000Z",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/"
+    },
+    {
+      "id": "b0322f4778df8572a953",
+      "sourceId": "hugging-face",
+      "source": "Hugging Face Blog",
+      "category": "研究与模型",
+      "kind": "文章",
+      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+      "publishedAt": "2026-12-15T15:47:52.000Z",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm"
+    },
+    {
+      "id": "02fd53cd50909177d984",
+      "sourceId": "github-changelog",
+      "source": "GitHub Changelog",
+      "category": "开发工具",
+      "kind": "文章",
+      "title": "Agent Merge in the cloud adds review fixes and easier rollout",
+      "publishedAt": "2026-12-15T15:42:40.000Z",
+      "url": "https://blog.github.com/changelog/2026-12-15-agent-merge-in-the-cloud-adds-review-fixes-and-easier-rollout-at-scale/"
+    },
+    {
+      "id": "2c869848a53dcf22a1ea",
+      "sourceId": "github-changelog",
+      "source": "GitHub Changelog",
+      "category": "开发工具",
+      "kind": "文章",
+      "title": "Copilot Automations: easier sharing and new tools",
+      "publishedAt": "2026-12-15T15:42:40.000Z",
+      "url": "https://blog.github.com/changelog/2026-12-15-copilot-automations-easier-sharing-and-new-tools/"
+    },
+    {
+      "id": "02f8a2c0a3452ab0df45",
+      "sourceId": "github-changelog",
+      "source": "GitHub Changelog",
+      "category": "开发工具",
+      "kind": "文章",
+      "title": "Copilot code review: Max, Adaptive, security scans generally available, new 30% off discount",
+      "publishedAt": "2026-12-15T15:42:40.000Z",
+      "url": "https://blog.github.com/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount/"
+    },
+    {
+      "id": "bf6b1659f65c7861c90c",
+      "sourceId": "github-changelog",
+      "source": "GitHub Changelog",
+      "category": "开发工具",
+      "kind": "文章",
+      "title": "GitHub Copilot now supports computer use in cloud sessions",
+      "publishedAt": "2026-12-15T15:42:40.000Z",
+      "url": "https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option/"
+    },
+    {
+      "id": "f91febb20de1b5bee32e",
+      "sourceId": "github-changelog",
+      "source": "GitHub Changelog",
+      "category": "开发工具",
+      "kind": "文章",
+      "title": "New ways to build and test with Copilot in the cloud",
+      "publishedAt": "2026-12-15T15:42:40.000Z",
+      "url": "https://blog.github.com/changelog/2026-12-15-new-ways-to-build-and-test-with-copilot-in-the-cloud/"
+    },
+    {
+      "id": "a83e276b86e03943633c",
+      "sourceId": "hugging-face",
+      "source": "Hugging Face Blog",
+      "category": "研究与模型",
+      "kind": "文章",
+      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+      "publishedAt": "2026-12-15T15:13:08.000Z",
+      "url": "https://huggingface.co/blog/ibm-research/rad-tfm"
+    },
+    {
+      "id": "3681d10be0013ba113fe",
+      "sourceId": "google-ai",
+      "source": "Google AI",
+      "category": "行业动态",
+      "kind": "文章",
+      "title": "How scientists really use AI, according to new data",
+      "publishedAt": "2026-12-15T15:00:00.000Z",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/"
+    },
+    {
+      "id": "f6dd1ea96f33750e0ae5",
+      "sourceId": "qwen-code",
+      "source": "Qwen Code",
+      "category": "开发工具",
+      "kind": "版本",
+      "title": "Qwen Code v0.30.2",
+      "publishedAt": "2026-12-15T14:28:08.000Z",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.2"
+    },
+    {
+      "id": "c5aed2515ead2fc7092c",
+      "sourceId": "google-ai",
+      "source": "Google AI",
+      "category": "行业动态",
+      "kind": "文章",
+      "title": "3 things we learned from 60 million AI interactions",
+      "publishedAt": "2026-12-15T14:00:00.000Z",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/"
+    },
+    {
+      "id": "214aa9a44f0eb2bdba1f",
+      "sourceId": "mcp-registry",
+      "source": "MCP Registry",
+      "category": "Agent Runtime",
+      "kind": "版本",
+      "title": "MCP Registry v1.8.33",
+      "publishedAt": "2026-12-15T13:57:49.000Z",
+      "url": "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.33"
+    },
+    {
+      "id": "ba2fcee690d2ab570bfe",
+      "sourceId": "langfuse",
+      "source": "Langfuse",
+      "category": "评测",
+      "kind": "版本",
+      "title": "Langfuse v4.99.0",
+      "publishedAt": "2026-12-15T13:47:07.000Z",
+      "url": "https://github.com/langfuse/langfuse/releases/tag/v4.99.0"
+    },
+    {
+      "id": "6d1aec1657cbbf514c7b",
+      "sourceId": "puppeteer",
+      "source": "Puppeteer",
+      "category": "Computer Use",
+      "kind": "版本",
+      "title": "Puppeteer 26.2.0",
+      "publishedAt": "2026-12-15T12:18:23.000Z",
+      "url": "https://github.com/puppeteer/puppeteer/releases/tag/puppeteer-v26.2.0"
+    },
+    {
+      "id": "64a4fb9af6138179acd9",
+      "sourceId": "mcp-registry",
+      "source": "MCP Registry",
+      "category": "Agent Runtime",
+      "kind": "版本",
+      "title": "MCP Registry v1.8.32",
+      "publishedAt": "2026-12-15T11:39:32.000Z",
+      "url": "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.32"
+    },
+    {
+      "id": "08c52df01bb49d9fb3f9",
+      "sourceId": "metr",
+      "source": "METR",
+      "category": "评测",
+      "kind": "文章",
+      "title": "Measuring AI Abilities to Conceal and Detect Off Task Actions",
+      "publishedAt": "2026-12-15T08:00:00.000Z",
+      "url": "https://metr.org/blog/2026-12-15-monitorability/"
+    },
+    {
+      "id": "4e8d7ac29fe69b03c9dc",
+      "sourceId": "openai-news",
+      "source": "OpenAI News",
+      "category": "行业动态",
+      "kind": "文章",
+      "title": "How Meesho lets AI clear low-risk pull requests",
+      "publishedAt": "2026-12-15T08:00:00.000Z",
+      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex"
+    },
+    {
+      "id": "297804c941d40c1c012f",
+      "sourceId": "openai-news",
+      "source": "OpenAI News",
+      "category": "行业动态",
+      "kind": "文章",
+      "title": "AI use is accelerating. So is the gap between companies.",
+      "publishedAt": "2026-12-15T06:00:00.000Z",
+      "url": "https://openai.com/index/enterprise-ai-in-2027"
+    },
+    {
+      "id": "23bb64f5ffafb86eca60",
+      "sourceId": "qwen-code",
+      "source": "Qwen Code",
+      "category": "开发工具",
+      "kind": "版本",
+      "title": "Qwen Code v0.30.1",
+      "publishedAt": "2026-12-15T05:10:06.000Z",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.1"
+    },
+    {
+      "id": "2e10c80dc8ce58a1e620",
+      "sourceId": "arxiv-cl",
+      "source": "arXiv cs.CL",
+      "category": "论文",
+      "kind": "论文",
+      "title": "The Correlation Mirage: Benchmark Dependence Collapses for Top-Performing LLMs",
+      "publishedAt": "2026-12-15T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.19047"
+    },
+    {
+      "id": "97604711e9c8c47638e9",
+      "sourceId": "arxiv-ai",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Is It Culture or Numbers? Disentangling Cultural Bias from Numerical Fragility in LLM Mathematical Reasoning",
+      "publishedAt": "2026-12-15T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.19048"
+    },
+    {
+      "id": "9c5aea9d2aebd2f4293b",
+      "sourceId": "arxiv-ai",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "kind": "论文",
+      "title": "CloudGym: Can AI Agents Manage Shared Cloud Infrastructure?",
+      "publishedAt": "2026-12-15T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.19067"
+    },
+    {
+      "id": "bd5d81157339bd628d38",
+      "sourceId": "arxiv-lg",
+      "source": "arXiv cs.LG",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Tokenomics 1: The Arithmetic of Large Language Model Inference -- Roofline Limits, KV-Cache Economics, and What API Prices Reveal about Model Size",
+      "publishedAt": "2026-12-15T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.19087"
+    },
+    {
+      "id": "341e2a5424c7cbfd14f9",
+      "sourceId": "arxiv-lg",
+      "source": "arXiv cs.LG",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Surya 2.0: Beyond 3 Million Tokens - A Multimodal Foundation Model for Full Resolution Heliophysics",
+      "publishedAt": "2026-12-15T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.19091"
+    },
+    {
+      "id": "2dd12e99b19c363c4635",
+      "sourceId": "arxiv-cl",
+      "source": "arXiv cs.CL",
+      "category": "论文",
+      "kind": "论文",
+      "title": "RuqLM: What Scales in a Small Arabic Language Model? Surface Form and Lexical Diversity Saturate, Entity Persistence Scales",
+      "publishedAt": "2026-12-15T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.19103"
+    },
+    {
+      "id": "49d336e55d2f5364d6b8",
+      "sourceId": "arxiv-cv",
+      "source": "arXiv cs.CV",
+      "category": "论文",
+      "kind": "论文",
+      "title": "SurgBoardBench: A Multimodal Benchmark of Surgical Knowledge Work Across the Course of the Surgical Patient",
+      "publishedAt": "2026-12-15T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.19135"
+    },
+    {
+      "id": "32f1950bddc1f39e0464",
+      "sourceId": "arxiv-cv",
+      "source": "arXiv cs.CV",
+      "category": "论文",
+      "kind": "论文",
+      "title": "CLASP: Codebook-Locality-Aware Salience Pruning of Visual Tokens for Medical Vision-Language Models",
+      "publishedAt": "2026-12-15T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.19141"
+    },
+    {
+      "id": "33db04155221d8c67930",
+      "sourceId": "arxiv-cv",
+      "source": "arXiv cs.CV",
+      "category": "论文",
+      "kind": "论文",
+      "title": "ScopeGuard: Defending Vision-Language Models against Video Jailbreaks via Temporal Scoping",
+      "publishedAt": "2026-12-15T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.19143"
+    },
+    {
+      "id": "d9d13ee772f2608584d3",
+      "sourceId": "arxiv-cv",
+      "source": "arXiv cs.CV",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Generalized Multimodal Industrial Anomaly Detection",
+      "publishedAt": "2026-12-15T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.19150"
+    },
+    {
+      "id": "5e5bf05109e86b659f36",
+      "sourceId": "arxiv-cv",
+      "source": "arXiv cs.CV",
+      "category": "论文",
+      "kind": "论文",
+      "title": "When Do Tools Help? Post-Training a 4B Vision-Language Agent for Brain MRI Lesion Localisation",
+      "publishedAt": "2026-12-15T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.19153"
+    },
+    {
+      "id": "440da8d3538402c79941",
+      "sourceId": "arxiv-cv",
+      "source": "arXiv cs.CV",
+      "category": "论文",
+      "kind": "论文",
+      "title": "JEPAGeneralist: Generalizing Action-Conditioned Latent World Models with Video Model Rewards",
+      "publishedAt": "2026-12-15T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.19163"
+    },
+    {
+      "id": "bb886a1cf94ecda48b23",
+      "sourceId": "arxiv-cv",
+      "source": "arXiv cs.CV",
+      "category": "论文",
+      "kind": "论文",
+      "title": "KRIOS: Knowledge Boundary-Grounded On-Policy Self-Distillation for Medical Vision-Language Models",
+      "publishedAt": "2026-12-15T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.19176"
+    },
+    {
+      "id": "6948fc58b9dda25a2892",
+      "sourceId": "arxiv-cl",
+      "source": "arXiv cs.CL",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Beyond Language Comprehension: Evaluating Linguistic and Literary Competence of Large Language Models in Punjabi Using UGC-NET Examinations",
+      "publishedAt": "2026-12-15T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.19185"
+    },
+    {
+      "id": "d122d396b857c86549fa",
+      "sourceId": "arxiv-cv",
+      "source": "arXiv cs.CV",
+      "category": "论文",
+      "kind": "论文",
+      "title": "REFORM: Read-Only Error-Weighted Fusion of Regional Maps for Medical Vision-Language Segmentation",
+      "publishedAt": "2026-12-15T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.19192"
+    },
+    {
+      "id": "4a7ce052dc1b0f5807f3",
+      "sourceId": "arxiv-ai",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Position: A Blueprint for the Reflect-Abstract-Integrate Architecture for Agent Self-Evolution from Production Failures",
+      "publishedAt": "2026-12-15T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.19200"
+    },
+    {
+      "id": "cbc9bde55d3dd0e9925b",
+      "sourceId": "arxiv-lg",
+      "source": "arXiv cs.LG",
+      "category": "论文",
+      "kind": "论文",
+      "title": "How much ground truth does a zero-cost proxy need? A benchmark and specialization study for speech architectures",
+      "publishedAt": "2026-12-15T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.19202"
+    },
+    {
+      "id": "2f381ea358463eb2cd70",
+      "sourceId": "arxiv-ai",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Development and Empirical Evaluation of an LLM-Based Review Support System for University Mathematics Entrance Examinations",
+      "publishedAt": "2026-12-15T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.19215"
+    },
+    {
+      "id": "bd5bbee8ec7f4698dbc6",
+      "sourceId": "arxiv-ai",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Sphota-240M Technical Report: Meaning-First Language Modelling at Sub-Billion Scale",
+      "publishedAt": "2026-12-15T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.19228"
+    },
+    {
+      "id": "b4d8dad697ca9cacb4ef",
+      "sourceId": "arxiv-ai",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Can Multimodal Large Language Models Empathize with You? A Physiology-Oriented, Privacy-Preserving Benchmark for Empathy Accuracy",
+      "publishedAt": "2026-12-15T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.19234"
+    },
+    {
+      "id": "c164b94a6de74f82bfa7",
+      "sourceId": "arxiv-ai",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Continual evolution of TCR-pMHC binding prediction with a multi-agent virtual dry-wet loop",
+      "publishedAt": "2026-12-15T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.19276"
+    },
+    {
+      "id": "b7e5a0f931ea5a14070f",
+      "sourceId": "arxiv-ai",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Restorative Swarming: Decomposing Behavioral Rehabilitation in LLM Agent Networks",
+      "publishedAt": "2026-12-15T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.19277"
+    },
+    {
+      "id": "0990fbab8909e47a4a9b",
+      "sourceId": "arxiv-cl",
+      "source": "arXiv cs.CL",
+      "category": "论文",
+      "kind": "论文",
+      "title": "SoK: Evaluation of Jailbreak Attacks on LLMs is Flawed (and How to Fix It)",
+      "publishedAt": "2026-12-15T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.19281"
+    },
+    {
+      "id": "efe792855b84de567f82",
+      "sourceId": "arxiv-cl",
+      "source": "arXiv cs.CL",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Decodable Semantics, Divergent Decisions: Plural Homogeneity in Language Models",
+      "publishedAt": "2026-12-15T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.19300"
+    },
+    {
+      "id": "5fa432571ec64b620f78",
+      "sourceId": "arxiv-cl",
+      "source": "arXiv cs.CL",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Parametric Humans: A Psychologically Grounded Model of Human Personalities for Large Language Models",
+      "publishedAt": "2026-12-15T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.19303"
+    },
+    {
+      "id": "0d2a92bd8b21d511bfa9",
+      "sourceId": "arxiv-lg",
+      "source": "arXiv cs.LG",
+      "category": "论文",
+      "kind": "论文",
+      "title": "The Promises and Perils of Numerical Readouts for Language Model Forecasters",
+      "publishedAt": "2026-12-15T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.19335"
+    },
+    {
+      "id": "0ff7439554c5ff4221e1",
+      "sourceId": "arxiv-cl",
+      "source": "arXiv cs.CL",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Large Language Model Disagreement Reflects Code Definition Complexity and Human Coding Difficulty",
+      "publishedAt": "2026-12-15T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.19378"
+    },
+    {
+      "id": "2bc2b0ee35beee20268e",
+      "sourceId": "arxiv-cl",
+      "source": "arXiv cs.CL",
+      "category": "论文",
+      "kind": "论文",
+      "title": "To Be or Not To Be: Mutually Exclusive Features in Language Models",
+      "publishedAt": "2026-12-15T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.19410"
+    },
+    {
+      "id": "78ebd3034dc328f1c0fe",
+      "sourceId": "arxiv-lg",
+      "source": "arXiv cs.LG",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Cheap Physics and Costly Labels in Neural Operators: How Much Physics Pretraining Is a Label Worth?",
+      "publishedAt": "2026-12-15T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.19569"
+    },
+    {
+      "id": "eb182f91c941217ece4b",
+      "sourceId": "arxiv-lg",
+      "source": "arXiv cs.LG",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Passive-Action Residual Flow Matching for Agent-Responsive Limit Order Book Simulation",
+      "publishedAt": "2026-12-15T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.19711"
+    },
+    {
+      "id": "9d84605285da4a1d32e5",
+      "sourceId": "arxiv-lg",
+      "source": "arXiv cs.LG",
+      "category": "论文",
+      "kind": "论文",
+      "title": "A Calibrated Canary: Per-Input Verification for Sub-8-Bit KV Compression in On-Device Agents",
+      "publishedAt": "2026-12-15T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.19731"
+    },
+    {
+      "id": "ad7e74cf140feeda416f",
+      "sourceId": "arxiv-lg",
+      "source": "arXiv cs.LG",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Distributional Sobolev Training for Singular Fields",
+      "publishedAt": "2026-12-15T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.19870"
+    },
+    {
+      "id": "e556efe7a5e36f5a0f48",
+      "sourceId": "litellm",
+      "source": "LiteLLM",
+      "category": "Agent Runtime",
+      "kind": "版本",
+      "title": "LiteLLM v1.113.5",
+      "publishedAt": "2026-12-15T04:05:24.000Z",
+      "url": "https://github.com/BerriAI/litellm/releases/tag/v1.113.5"
+    },
+    {
+      "id": "5c2609c4f8340c60db86",
+      "sourceId": "litellm",
+      "source": "LiteLLM",
+      "category": "Agent Runtime",
+      "kind": "版本",
+      "title": "LiteLLM v1.112.7",
+      "publishedAt": "2026-12-15T03:32:16.000Z",
+      "url": "https://github.com/BerriAI/litellm/releases/tag/v1.112.7"
+    },
+    {
+      "id": "1a4883f965b85a124bda",
+      "sourceId": "claude-agent-sdk",
+      "source": "Claude Agent SDK",
+      "category": "智能体",
+      "kind": "版本",
+      "title": "Claude Agent SDK v0.2.194",
+      "publishedAt": "2026-12-15T00:10:17.000Z",
+      "url": "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.194"
+    },
+    {
+      "id": "1e8315f87ebad291c626",
+      "sourceId": "hugging-face",
+      "source": "Hugging Face Blog",
+      "category": "研究与模型",
+      "kind": "文章",
+      "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+      "publishedAt": "2026-12-15T00:00:00.000Z",
+      "url": "https://huggingface.co/blog/diffusersjs"
+    },
+    {
+      "id": "b8d15c129b8995d54fb4",
+      "sourceId": "hugging-face",
+      "source": "Hugging Face Blog",
+      "category": "研究与模型",
+      "kind": "文章",
+      "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+      "publishedAt": "2026-12-15T00:00:00.000Z",
+      "url": "https://huggingface.co/blog/phonon-small"
+    },
+    {
+      "id": "8613b98d30c20058ed6a",
+      "sourceId": "anthropic-news",
+      "source": "Anthropic News",
+      "category": "行业动态",
+      "kind": "文章",
+      "title": "Disrupting a deceptive recruitment operation",
+      "publishedAt": "2026-12-15T00:00:00.000Z",
+      "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"
+    },
+    {
+      "id": "566b14ce65430cdfb1cb",
+      "sourceId": "hf-jinaai",
+      "source": "Jina AI Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "jina-decision-v1-nvfp4",
+      "publishedAt": "2026-12-14T22:40:20.000Z",
+      "url": "https://huggingface.co/jinaai/jina-decision-v1-nvfp4"
+    },
+    {
+      "id": "9640f7b539f2d9525b0a",
+      "sourceId": "livekit-agents",
+      "source": "LiveKit Agents",
+      "category": "Agent Runtime",
+      "kind": "版本",
+      "title": "LiveKit Agents 1.9.3",
+      "publishedAt": "2026-12-14T22:03:46.000Z",
+      "url": "https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.3"
+    },
+    {
+      "id": "f2646140faeb88f86b7e",
+      "sourceId": "hf-nvidia",
+      "source": "NVIDIA Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "Qwen4-35B-NVFP4",
+      "publishedAt": "2026-12-14T20:00:33.000Z",
+      "url": "https://huggingface.co/nvidia/Qwen4-35B-NVFP4"
+    },
+    {
+      "id": "8d0fc907d526eb35d71b",
+      "sourceId": "claude-code",
+      "source": "Claude Code",
+      "category": "开发工具",
+      "kind": "版本",
+      "title": "Claude Code v2.1.347",
+      "publishedAt": "2026-12-14T19:55:28.000Z",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347"
+    },
+    {
+      "id": "a70ebebad4f48ceb6c7e",
+      "sourceId": "microsoft-research",
+      "source": "Microsoft Research",
+      "category": "研究与模型",
+      "kind": "文章",
+      "title": "Small model edits can remove AI refusal behavior, but a training-based defense persists",
+      "publishedAt": "2026-12-14T17:01:03.000Z",
+      "url": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/"
+    },
+    {
+      "id": "753f06bdc4db4339fd31",
+      "sourceId": "nvidia-ai",
+      "source": "NVIDIA AI",
+      "category": "运行基础",
+      "kind": "文章",
+      "title": "What Should Companies Invest in When AI Models Keep Getting Better?",
+      "publishedAt": "2026-12-14T17:00:57.000Z",
+      "url": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/"
+    },
+    {
+      "id": "1e928b1076666ce3aa3e",
+      "sourceId": "hf-jinaai",
+      "source": "Jina AI Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "jina-decision-v1-mxfp8",
+      "publishedAt": "2026-12-14T16:20:17.000Z",
+      "url": "https://huggingface.co/jinaai/jina-decision-v1-mxfp8"
+    },
+    {
+      "id": "ea7bffc1a38e046f2bc7",
+      "sourceId": "agno",
+      "source": "Agno",
+      "category": "智能体",
+      "kind": "版本",
+      "title": "Agno v3.3.4",
+      "publishedAt": "2026-12-14T15:40:41.000Z",
+      "url": "https://github.com/agno-agi/agno/releases/tag/v3.3.4"
+    },
+    {
+      "id": "062ab09e0119b326dbd6",
+      "sourceId": "openai-news",
+      "source": "OpenAI News",
+      "category": "行业动态",
+      "kind": "文章",
+      "title": "Preserving human understanding in the age of superintelligence",
+      "publishedAt": "2026-12-14T12:00:00.000Z",
+      "url": "https://openai.com/index/preserving-human-understanding"
+    },
+    {
+      "id": "80384df3be303d4c013f",
+      "sourceId": "hf-tencent",
+      "source": "Tencent Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "LIVoice-Simul-4B",
+      "publishedAt": "2026-12-14T11:42:36.000Z",
+      "url": "https://huggingface.co/tencent/LIVoice-Simul-4B"
+    },
+    {
       "id": "35781009743f974d765e",
       "sourceId": "mcp-registry",
       "source": "MCP Registry",
@@ -352,6 +1092,36 @@
       "url": "https://arxiv.org/abs/2612.18207"
     },
     {
+      "id": "5410625b4f9dcddccce5",
+      "sourceId": "openai-news",
+      "source": "OpenAI News",
+      "category": "行业动态",
+      "kind": "文章",
+      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+      "publishedAt": "2026-12-14T00:00:00.000Z",
+      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex"
+    },
+    {
+      "id": "be7dd943d58146611d41",
+      "sourceId": "openai-news",
+      "source": "OpenAI News",
+      "category": "行业动态",
+      "kind": "文章",
+      "title": "How teams across MIXI build software with Codex",
+      "publishedAt": "2026-12-14T00:00:00.000Z",
+      "url": "https://openai.com/business/customer-stories/mixi-codex"
+    },
+    {
+      "id": "cf43bdf1328935a67eb6",
+      "sourceId": "openai-news",
+      "source": "OpenAI News",
+      "category": "行业动态",
+      "kind": "文章",
+      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "publishedAt": "2026-12-14T00:00:00.000Z",
+      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api"
+    },
+    {
       "id": "a36ff533f24bb0501a3f",
       "sourceId": "mcp-registry",
       "source": "MCP Registry",
@@ -430,6 +1200,16 @@
       "title": "OpenAI Codex 0.177.4",
       "publishedAt": "2026-12-12T21:59:07.000Z",
       "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.4"
+    },
+    {
+      "id": "b5822bf005f023651644",
+      "sourceId": "hf-nvidia",
+      "source": "NVIDIA Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "scenefields",
+      "publishedAt": "2026-12-12T20:37:17.000Z",
+      "url": "https://huggingface.co/nvidia/scenefields"
     },
     {
       "id": "b3a2a4699990e58c6491",
@@ -600,6 +1380,16 @@
       "title": "Claude Code v2.1.346",
       "publishedAt": "2026-12-11T19:54:56.000Z",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.346"
+    },
+    {
+      "id": "aa812d368e106ded60b9",
+      "sourceId": "hf-nvidia",
+      "source": "NVIDIA Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "Amazon-FMR-Ergo-NVFP4",
+      "publishedAt": "2026-12-11T19:48:16.000Z",
+      "url": "https://huggingface.co/nvidia/Amazon-FMR-Ergo-NVFP4"
     },
     {
       "id": "2adeb31678f003a01c81",
@@ -1950,6 +2740,16 @@
       "title": "OpenCode v2.4.6",
       "publishedAt": "2026-12-08T06:21:40.000Z",
       "url": "https://github.com/anomalyco/opencode/releases/tag/v2.4.6"
+    },
+    {
+      "id": "ff44c3653dcf8816bbc2",
+      "sourceId": "hf-jinaai",
+      "source": "Jina AI Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "jina-decision-v1",
+      "publishedAt": "2026-12-08T05:40:02.000Z",
+      "url": "https://huggingface.co/jinaai/jina-decision-v1"
     },
     {
       "id": "9d9823e93f22dcd61429",
@@ -4042,6 +4842,16 @@
       "url": "https://blogs.nvidia.com/blog/ai-infrastructure-supply-chain/"
     },
     {
+      "id": "87fef56618d56b8e2ee1",
+      "sourceId": "hf-servicenow-ai",
+      "source": "ServiceNow AI Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "Apriel-Agent-26B-A4B-Preview",
+      "publishedAt": "2026-11-16T18:59:32.000Z",
+      "url": "https://huggingface.co/ServiceNow-AI/Apriel-Agent-26B-A4B-Preview"
+    },
+    {
       "id": "97087fe3c15c5fa6c7d3",
       "sourceId": "microsoft-research",
       "source": "Microsoft Research",
@@ -5140,26 +5950,6 @@
       "title": "Qodo builds context into AI code review with Codex",
       "publishedAt": "2026-11-02T00:00:00.000Z",
       "url": "https://openai.com/index/qodo-codex-plugin"
-    },
-    {
-      "id": "7f81fc7805c404dcb346",
-      "sourceId": "hf-ibm-granite",
-      "source": "IBM Granite Models",
-      "category": "研究与模型",
-      "kind": "模型仓库",
-      "title": "granite-embedding-748m-vision-r2",
-      "publishedAt": "2026-10-30T21:37:33.000Z",
-      "url": "https://huggingface.co/ibm-granite/granite-embedding-748m-vision-r2"
-    },
-    {
-      "id": "d5d3db1f3a9a150388c4",
-      "sourceId": "nvidia-ai",
-      "source": "NVIDIA AI",
-      "category": "运行基础",
-      "kind": "文章",
-      "title": "Things That Go Beep in the Night: Agentic AI Joins the Search for Extraterrestrial Signals",
-      "publishedAt": "2026-10-30T15:00:10.000Z",
-      "url": "https://blogs.nvidia.com/blog/ai-joins-the-search-for-extraterrestrial-signals/"
     }
   ]
 }

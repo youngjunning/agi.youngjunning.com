@@ -2,6 +2,56 @@
   "schemaVersion": 1,
   "items": [
     {
+      "id": "566b14ce65430cdfb1cb",
+      "sourceId": "hf-jinaai",
+      "source": "Jina AI Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "jina-decision-v1-nvfp4",
+      "publishedAt": "2026-12-14T22:40:20.000Z",
+      "url": "https://huggingface.co/jinaai/jina-decision-v1-nvfp4"
+    },
+    {
+      "id": "f2646140faeb88f86b7e",
+      "sourceId": "hf-nvidia",
+      "source": "NVIDIA Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "Qwen4-35B-NVFP4",
+      "publishedAt": "2026-12-14T20:00:33.000Z",
+      "url": "https://huggingface.co/nvidia/Qwen4-35B-NVFP4"
+    },
+    {
+      "id": "1e928b1076666ce3aa3e",
+      "sourceId": "hf-jinaai",
+      "source": "Jina AI Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "jina-decision-v1-mxfp8",
+      "publishedAt": "2026-12-14T16:20:17.000Z",
+      "url": "https://huggingface.co/jinaai/jina-decision-v1-mxfp8"
+    },
+    {
+      "id": "80384df3be303d4c013f",
+      "sourceId": "hf-tencent",
+      "source": "Tencent Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "LIVoice-Simul-4B",
+      "publishedAt": "2026-12-14T11:42:36.000Z",
+      "url": "https://huggingface.co/tencent/LIVoice-Simul-4B"
+    },
+    {
+      "id": "b5822bf005f023651644",
+      "sourceId": "hf-nvidia",
+      "source": "NVIDIA Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "scenefields",
+      "publishedAt": "2026-12-12T20:37:17.000Z",
+      "url": "https://huggingface.co/nvidia/scenefields"
+    },
+    {
       "id": "050531955e6e3c091bb9",
       "sourceId": "deepseek-models",
       "source": "DeepSeek Models",
@@ -20,6 +70,16 @@
       "title": "EgoHand-v2-EA",
       "publishedAt": "2026-12-11T20:41:39.000Z",
       "url": "https://huggingface.co/nvidia/EgoHand-v2-EA"
+    },
+    {
+      "id": "aa812d368e106ded60b9",
+      "sourceId": "hf-nvidia",
+      "source": "NVIDIA Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "Amazon-FMR-Ergo-NVFP4",
+      "publishedAt": "2026-12-11T19:48:16.000Z",
+      "url": "https://huggingface.co/nvidia/Amazon-FMR-Ergo-NVFP4"
     },
     {
       "id": "2adeb31678f003a01c81",
@@ -130,6 +190,16 @@
       "title": "WePocketModel1.0-2B-MLX-4bit",
       "publishedAt": "2026-12-09T09:34:34.000Z",
       "url": "https://huggingface.co/tencent/WePocketModel1.0-2B-MLX-4bit"
+    },
+    {
+      "id": "ff44c3653dcf8816bbc2",
+      "sourceId": "hf-jinaai",
+      "source": "Jina AI Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "jina-decision-v1",
+      "publishedAt": "2026-12-08T05:40:02.000Z",
+      "url": "https://huggingface.co/jinaai/jina-decision-v1"
     },
     {
       "id": "4a6a1d649104971aa281",
@@ -980,6 +1050,16 @@
       "title": "hf-spaces-moderation-client",
       "publishedAt": "2026-11-16T20:20:56.000Z",
       "url": "https://huggingface.co/black-forest-labs/hf-spaces-moderation-client"
+    },
+    {
+      "id": "87fef56618d56b8e2ee1",
+      "sourceId": "hf-servicenow-ai",
+      "source": "ServiceNow AI Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "Apriel-Agent-26B-A4B-Preview",
+      "publishedAt": "2026-11-16T18:59:32.000Z",
+      "url": "https://huggingface.co/ServiceNow-AI/Apriel-Agent-26B-A4B-Preview"
     },
     {
       "id": "eda0e8b5d893fe37e7b7",
@@ -2440,16 +2520,6 @@
       "title": "Qwen3-ASR-0.6B-hf",
       "publishedAt": "2026-06-26T08:39:00.000Z",
       "url": "https://huggingface.co/Qwen/Qwen3-ASR-0.6B-hf"
-    },
-    {
-      "id": "ca9fd26ec79c6a6ae1cb",
-      "sourceId": "hf-coherelabs",
-      "source": "Cohere Models",
-      "category": "研究与模型",
-      "kind": "模型仓库",
-      "title": "cohere-transcribe-arabic-07-2026",
-      "publishedAt": "2026-06-18T19:44:59.000Z",
-      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-arabic-07-2026"
     }
   ]
 }
