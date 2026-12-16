@@ -12,6 +12,16 @@
       "url": "https://huggingface.co/jinaai/jina-decision-v1-nvfp4"
     },
     {
+      "id": "1170d285448e59c33001",
+      "sourceId": "hf-nvidia",
+      "source": "NVIDIA Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "Qwen4-35B-A3B-NVFP4",
+      "publishedAt": "2026-12-14T20:00:33.000Z",
+      "url": "https://huggingface.co/nvidia/Qwen4-35B-A3B-NVFP4"
+    },
+    {
       "id": "f2646140faeb88f86b7e",
       "sourceId": "hf-nvidia",
       "source": "NVIDIA Models",

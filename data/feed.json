@@ -2,6 +2,426 @@
   "schemaVersion": 1,
   "items": [
     {
+      "id": "433c98ec3607eab3d4b3",
+      "sourceId": "arxiv-ai",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "kind": "论文",
+      "title": "An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification",
+      "publishedAt": "2026-12-16T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.22966"
+    },
+    {
+      "id": "ea499a78328c29fe91be",
+      "sourceId": "arxiv-ai",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "kind": "论文",
+      "title": "SkillRefiner: Offline Skill Refinement from Historical Agent Traces",
+      "publishedAt": "2026-12-16T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.22969"
+    },
+    {
+      "id": "b1f3190a9b1addb084ff",
+      "sourceId": "arxiv-ai",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Beyond Getting It Done: Decoupling What Agents Achieve from How They See and Act",
+      "publishedAt": "2026-12-16T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.22981"
+    },
+    {
+      "id": "ac620dead4a83c8abdb6",
+      "sourceId": "arxiv-ai",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "kind": "论文",
+      "title": "OPTAgent: From Standalone Solvers to Deployment-Aware Solver Ecosystems",
+      "publishedAt": "2026-12-16T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.23020"
+    },
+    {
+      "id": "d09464e3990e15552fff",
+      "sourceId": "arxiv-lg",
+      "source": "arXiv cs.LG",
+      "category": "论文",
+      "kind": "论文",
+      "title": "MPMMine Leaderboard: a platform for systematic evaluation of Mathematical Programming model mining algorithms",
+      "publishedAt": "2026-12-16T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.23039"
+    },
+    {
+      "id": "fe9024c378b1a8b0d2ed",
+      "sourceId": "arxiv-ai",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Fast Decisions Like Jev: Dissecting System One Modeling for Multimodal Medical Reasoning",
+      "publishedAt": "2026-12-16T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.23041"
+    },
+    {
+      "id": "e707af0b8b822cde4d09",
+      "sourceId": "arxiv-ai",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Reasoning Without Generation: Constraint Solving with a Frozen Decision Model and a Symbolic Controller",
+      "publishedAt": "2026-12-16T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.23085"
+    },
+    {
+      "id": "d90cefcc01396c35d141",
+      "sourceId": "arxiv-lg",
+      "source": "arXiv cs.LG",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Large Language Models as Graph Computational Solvers via Topology-aware Residual Attention",
+      "publishedAt": "2026-12-16T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.23088"
+    },
+    {
+      "id": "4746092e5caca2065f3a",
+      "sourceId": "arxiv-cl",
+      "source": "arXiv cs.CL",
+      "category": "论文",
+      "kind": "论文",
+      "title": "PACE: Progress-Aware Curriculum from Execution Feedback for Agentic Reinforcement Learning",
+      "publishedAt": "2026-12-16T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.23090"
+    },
+    {
+      "id": "3096fa473b79c344146f",
+      "sourceId": "arxiv-cv",
+      "source": "arXiv cs.CV",
+      "category": "论文",
+      "kind": "论文",
+      "title": "What Should a Planner Tell an Action Model? An Empirical Study of Context Conditioning in Vision-Language-Action Models",
+      "publishedAt": "2026-12-16T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.23105"
+    },
+    {
+      "id": "cf1375006c299a329782",
+      "sourceId": "arxiv-lg",
+      "source": "arXiv cs.LG",
+      "category": "论文",
+      "kind": "论文",
+      "title": "B-PAC: Training Ten Million Logic Gates Without Real Numbers",
+      "publishedAt": "2026-12-16T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.23184"
+    },
+    {
+      "id": "0d0a6bb7df77e9cfcdb4",
+      "sourceId": "arxiv-lg",
+      "source": "arXiv cs.LG",
+      "category": "论文",
+      "kind": "论文",
+      "title": "CoCo-Alpha: Continual Co-Evolving Long-Horizon Agentic On-Policy Self-Distillation for Alpha Mining",
+      "publishedAt": "2026-12-16T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.23219"
+    },
+    {
+      "id": "dd90e6ea6c77c2306d53",
+      "sourceId": "arxiv-cl",
+      "source": "arXiv cs.CL",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Validate, Diagnose, Distill: Meaning-First Evaluation of LLM Text Simplification for Accessible Psychosocial Counselling",
+      "publishedAt": "2026-12-16T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.23275"
+    },
+    {
+      "id": "02a03ea5b7fbeb6e10ea",
+      "sourceId": "arxiv-cl",
+      "source": "arXiv cs.CL",
+      "category": "论文",
+      "kind": "论文",
+      "title": "A Benchmark for Long-Horizon Reasoning with Dispute Resolution",
+      "publishedAt": "2026-12-16T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.23283"
+    },
+    {
+      "id": "c4b953c74558e4d60b59",
+      "sourceId": "arxiv-lg",
+      "source": "arXiv cs.LG",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Meta-Learning Adaptations for Pretrained Language Models",
+      "publishedAt": "2026-12-16T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.23287"
+    },
+    {
+      "id": "025116f090a9d6a69db0",
+      "sourceId": "arxiv-cv",
+      "source": "arXiv cs.CV",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Multimodal Foundation Models for Natural Hazard Monitoring and Forecasting: Methods, Benchmarks, and Perspectives",
+      "publishedAt": "2026-12-16T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.23292"
+    },
+    {
+      "id": "4d8168db416798e2bcd4",
+      "sourceId": "arxiv-lg",
+      "source": "arXiv cs.LG",
+      "category": "论文",
+      "kind": "论文",
+      "title": "SCoRe: Defending LLM Pre-Training Against Data Poisoning With Source-Conditioned Recovery",
+      "publishedAt": "2026-12-16T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.23293"
+    },
+    {
+      "id": "e726bdf2aefc53af9da1",
+      "sourceId": "arxiv-ai",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Guarding Agentic Conversations: Safety based Guard Models and Multi-Label Benchmark for Realtime Agent-to-Agent Traffic",
+      "publishedAt": "2026-12-16T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.23324"
+    },
+    {
+      "id": "5db353f3031a61b976ed",
+      "sourceId": "arxiv-lg",
+      "source": "arXiv cs.LG",
+      "category": "论文",
+      "kind": "论文",
+      "title": "How Far Must Gradients Travel in Fast-Weight Language Models?",
+      "publishedAt": "2026-12-16T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.23341"
+    },
+    {
+      "id": "bf09677ffb49164b9812",
+      "sourceId": "arxiv-ai",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Non-Deterministic Planning with Axioms",
+      "publishedAt": "2026-12-16T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.23362"
+    },
+    {
+      "id": "bb5b124eb6beea79c11d",
+      "sourceId": "arxiv-cv",
+      "source": "arXiv cs.CV",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Argonaut: Evidence-Aware Multimodal Scenario Mining for Autonomous Driving",
+      "publishedAt": "2026-12-16T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.23374"
+    },
+    {
+      "id": "30254dc8cbe134e20c09",
+      "sourceId": "arxiv-lg",
+      "source": "arXiv cs.LG",
+      "category": "论文",
+      "kind": "论文",
+      "title": "PhysAgentGym: Physical-Law Verifiers for Training Small Code-Reasoning Agents",
+      "publishedAt": "2026-12-16T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.23406"
+    },
+    {
+      "id": "d47c114c95bb0ff6b0c2",
+      "sourceId": "arxiv-cl",
+      "source": "arXiv cs.CL",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Efficiency or Collapse? Reward Shaping for Token-Efficient Mathematical Reasoning in GRPO Under Sparse Verifiable Rewards",
+      "publishedAt": "2026-12-16T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.23441"
+    },
+    {
+      "id": "3b7eb018cd8366cdd7ab",
+      "sourceId": "arxiv-cl",
+      "source": "arXiv cs.CL",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Training LLM Agents to Recover from Tool-Response Interruptions",
+      "publishedAt": "2026-12-16T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.23508"
+    },
+    {
+      "id": "49639e93ec8c4df2a51b",
+      "sourceId": "arxiv-cl",
+      "source": "arXiv cs.CL",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Which Correct Answers Survive Quantisation? Paired Evidence from Ukrainian and English Questions in Small GGUF Language Models",
+      "publishedAt": "2026-12-16T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.23549"
+    },
+    {
+      "id": "131b57f4416c491177fa",
+      "sourceId": "arxiv-cl",
+      "source": "arXiv cs.CL",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Detecting errors in intent-and-slot extraction by small local language models with single-pass token scores",
+      "publishedAt": "2026-12-16T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.23581"
+    },
+    {
+      "id": "060ff077685fc9b4902f",
+      "sourceId": "arxiv-cv",
+      "source": "arXiv cs.CV",
+      "category": "论文",
+      "kind": "论文",
+      "title": "WAVe: Weight-Aware Visual Adaptation for Vision-Language Models",
+      "publishedAt": "2026-12-16T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.23630"
+    },
+    {
+      "id": "9cc2409cd3e96ecc2773",
+      "sourceId": "arxiv-cl",
+      "source": "arXiv cs.CL",
+      "category": "论文",
+      "kind": "论文",
+      "title": "RelGraph-Judge: Verifying Inter-Claim Relations for Long-Form Factuality Evaluation",
+      "publishedAt": "2026-12-16T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.23642"
+    },
+    {
+      "id": "7ecfdb328b8fbd0931d0",
+      "sourceId": "arxiv-cv",
+      "source": "arXiv cs.CV",
+      "category": "论文",
+      "kind": "论文",
+      "title": "CATAMI-aligned benchmark and vision-language foundation models for benthic image analysis",
+      "publishedAt": "2026-12-16T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.23650"
+    },
+    {
+      "id": "2bba838c4efd6885885a",
+      "sourceId": "arxiv-cv",
+      "source": "arXiv cs.CV",
+      "category": "论文",
+      "kind": "论文",
+      "title": "MOSAICache: Heterogeneous Memory for Long-Video Generation",
+      "publishedAt": "2026-12-16T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.23678"
+    },
+    {
+      "id": "cd36740ccf4ac8c1d25a",
+      "sourceId": "arxiv-cv",
+      "source": "arXiv cs.CV",
+      "category": "论文",
+      "kind": "论文",
+      "title": "CompJudge: Fine-Grained Comparative Evaluation using Multimodal LLM for Subject-Driven Generation",
+      "publishedAt": "2026-12-16T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.23734"
+    },
+    {
+      "id": "d74e292d88bc82bd136a",
+      "sourceId": "arxiv-cv",
+      "source": "arXiv cs.CV",
+      "category": "论文",
+      "kind": "论文",
+      "title": "RuleZero: Rule-First Self-Play for Visual Reasoning",
+      "publishedAt": "2026-12-16T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.23921"
+    },
+    {
+      "id": "b1c6af951798b76e061b",
+      "sourceId": "stagehand",
+      "source": "Stagehand",
+      "category": "Browser Agent",
+      "kind": "版本",
+      "title": "Stagehand 4.5.0",
+      "publishedAt": "2026-12-16T03:02:23.000Z",
+      "url": "https://github.com/browserbase/stagehand/releases/tag/%40browserbasehq/stagehand%404.5.0"
+    },
+    {
+      "id": "648ff36693e647f53163",
+      "sourceId": "vercel-ai-sdk",
+      "source": "Vercel AI SDK",
+      "category": "Agent Runtime",
+      "kind": "版本",
+      "title": "Vercel AI SDK 7.1.7",
+      "publishedAt": "2026-12-15T23:27:31.000Z",
+      "url": "https://github.com/vercel/ai/releases/tag/ai%407.1.7"
+    },
+    {
+      "id": "48fd64ad70c519526f16",
+      "sourceId": "vercel-ai-sdk",
+      "source": "Vercel AI SDK",
+      "category": "Agent Runtime",
+      "kind": "版本",
+      "title": "Vercel AI SDK 5.0.300",
+      "publishedAt": "2026-12-15T23:26:40.000Z",
+      "url": "https://github.com/vercel/ai/releases/tag/ai%405.0.300"
+    },
+    {
+      "id": "0b10cbeb52cc7016933e",
+      "sourceId": "vercel-ai-sdk",
+      "source": "Vercel AI SDK",
+      "category": "Agent Runtime",
+      "kind": "版本",
+      "title": "Vercel AI SDK 6.0.348",
+      "publishedAt": "2026-12-15T23:26:18.000Z",
+      "url": "https://github.com/vercel/ai/releases/tag/ai%406.0.348"
+    },
+    {
+      "id": "5b7bf61dc2b7f0333d92",
+      "sourceId": "openai-codex",
+      "source": "OpenAI Codex",
+      "category": "开发工具",
+      "kind": "版本",
+      "title": "OpenAI Codex 0.178.0",
+      "publishedAt": "2026-12-15T22:13:51.000Z",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0"
+    },
+    {
+      "id": "d71259c76250b9ee142f",
+      "sourceId": "github-changelog",
+      "source": "GitHub Changelog",
+      "category": "开发工具",
+      "kind": "文章",
+      "title": "GitHub Copilot models deprecated on December 14, 2026",
+      "publishedAt": "2026-12-15T21:59:30.000Z",
+      "url": "https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026/"
+    },
+    {
+      "id": "628fd5e50f67be4d60f1",
+      "sourceId": "github-changelog",
+      "source": "GitHub Changelog",
+      "category": "开发工具",
+      "kind": "文章",
+      "title": "Kimi K3.1 Pro is now available in GitHub Copilot",
+      "publishedAt": "2026-12-15T21:31:11.000Z",
+      "url": "https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/"
+    },
+    {
+      "id": "95f30a1809aafe153a81",
+      "sourceId": "gemini-cli",
+      "source": "Gemini CLI",
+      "category": "开发工具",
+      "kind": "版本",
+      "title": "Gemini CLI v0.74.0",
+      "publishedAt": "2026-12-15T21:16:30.000Z",
+      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.0"
+    },
+    {
+      "id": "2cd851f0da211874cdb2",
+      "sourceId": "google-research",
+      "source": "Google Research",
+      "category": "研究与模型",
+      "kind": "文章",
+      "title": "Google Research 2026: Asking bold questions, accelerating breakthroughs",
+      "publishedAt": "2026-12-15T20:59:02.000Z",
+      "url": "https://research.google/blog/asking-bold-questions-accelerating-breakthroughs/"
+    },
+    {
+      "id": "41881323f9c1307816ee",
+      "sourceId": "claude-code",
+      "source": "Claude Code",
+      "category": "开发工具",
+      "kind": "版本",
+      "title": "Claude Code v2.1.348",
+      "publishedAt": "2026-12-15T20:07:02.000Z",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.348"
+    },
+    {
       "id": "910b842252b2a37dd290",
       "sourceId": "agent-framework",
       "source": "Microsoft Agent Framework",
@@ -220,6 +640,16 @@
       "title": "MCP Registry v1.8.32",
       "publishedAt": "2026-12-15T11:39:32.000Z",
       "url": "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.32"
+    },
+    {
+      "id": "5efddc4eda891ef0d9d4",
+      "sourceId": "deepmind-news",
+      "source": "Google DeepMind",
+      "category": "研究与模型",
+      "kind": "文章",
+      "title": "Gemini Decision 2: A frontier decision model",
+      "publishedAt": "2026-12-15T09:55:26.000Z",
+      "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/"
     },
     {
       "id": "08c52df01bb49d9fb3f9",
@@ -642,6 +1072,16 @@
       "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"
     },
     {
+      "id": "18c4d44b746c5f8c7875",
+      "sourceId": "anthropic-news",
+      "source": "Anthropic News",
+      "category": "行业动态",
+      "kind": "文章",
+      "title": "Policy principles for embedding independent evaluators in frontier AI companies",
+      "publishedAt": "2026-12-15T00:00:00.000Z",
+      "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators"
+    },
+    {
       "id": "566b14ce65430cdfb1cb",
       "sourceId": "hf-jinaai",
       "source": "Jina AI Models",
@@ -660,6 +1100,16 @@
       "title": "LiveKit Agents 1.9.3",
       "publishedAt": "2026-12-14T22:03:46.000Z",
       "url": "https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.3"
+    },
+    {
+      "id": "1170d285448e59c33001",
+      "sourceId": "hf-nvidia",
+      "source": "NVIDIA Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "Qwen4-35B-A3B-NVFP4",
+      "publishedAt": "2026-12-14T20:00:33.000Z",
+      "url": "https://huggingface.co/nvidia/Qwen4-35B-A3B-NVFP4"
     },
     {
       "id": "f2646140faeb88f86b7e",
