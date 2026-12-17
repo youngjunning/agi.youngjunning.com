@@ -2,6 +2,646 @@
   "schemaVersion": 1,
   "items": [
     {
+      "id": "82b871606899941746ee",
+      "sourceId": "vercel-ai-sdk",
+      "source": "Vercel AI SDK",
+      "category": "Agent Runtime",
+      "kind": "版本",
+      "title": "Vercel AI SDK 6.0.349",
+      "publishedAt": "2026-12-17T05:04:22.000Z",
+      "url": "https://github.com/vercel/ai/releases/tag/ai%406.0.349"
+    },
+    {
+      "id": "3da19c99a488835cff20",
+      "sourceId": "arxiv-ai",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "kind": "论文",
+      "title": "RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning",
+      "publishedAt": "2026-12-17T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.25152"
+    },
+    {
+      "id": "31f5ad18d5b53c1bef4d",
+      "sourceId": "arxiv-ai",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Calibrating Agentic LLMs for Clinical Prediction",
+      "publishedAt": "2026-12-17T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.25160"
+    },
+    {
+      "id": "c5cfef85c2de6778d5d3",
+      "sourceId": "arxiv-ai",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "kind": "论文",
+      "title": "A Self-Improving Rubric-Generation Agent for Machine Learning Paper Reproduction",
+      "publishedAt": "2026-12-17T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.25198"
+    },
+    {
+      "id": "3e189194fb4594f5151a",
+      "sourceId": "arxiv-ai",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "kind": "论文",
+      "title": "AIDE: End-to-end agentic AI for inverse structural design of stretchable electronics",
+      "publishedAt": "2026-12-17T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.25217"
+    },
+    {
+      "id": "247c41a7c0ab729190a3",
+      "sourceId": "arxiv-ai",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Template-Guided General-Purpose Agent for Closed-Loop TCAD Device Optimization",
+      "publishedAt": "2026-12-17T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.25247"
+    },
+    {
+      "id": "86f653408ad593a1e17f",
+      "sourceId": "arxiv-cv",
+      "source": "arXiv cs.CV",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Beyond-the-Window: Learning State Memory for Long-Horizo Streaming and Interactive Video Generation",
+      "publishedAt": "2026-12-17T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.25314"
+    },
+    {
+      "id": "bf83c384384f829e8465",
+      "sourceId": "arxiv-ai",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Frames: The Prompt Cache as a Third Category of Agent Context, Beside Memory and Skills",
+      "publishedAt": "2026-12-17T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.25352"
+    },
+    {
+      "id": "563a7c888860f4e9d7be",
+      "sourceId": "arxiv-lg",
+      "source": "arXiv cs.LG",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Neural Posterior Inference by Bayesian-Informed Losses",
+      "publishedAt": "2026-12-17T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.25367"
+    },
+    {
+      "id": "e3bea9e2d192e3eb63b5",
+      "sourceId": "arxiv-ai",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Grounding Beats Evolution: An Ablation Study of Literature-Grounded LLM Agents for Alpha Factor Research",
+      "publishedAt": "2026-12-17T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.25399"
+    },
+    {
+      "id": "144e71b5ee9df2274999",
+      "sourceId": "arxiv-ai",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "kind": "论文",
+      "title": "CLAREX: Collaborative Legal Agent Retrieval via term Expansion and query reformulation over graph-based eXperiential memory",
+      "publishedAt": "2026-12-17T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.25402"
+    },
+    {
+      "id": "760ad4c4271e9a8e953c",
+      "sourceId": "arxiv-lg",
+      "source": "arXiv cs.LG",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Hindsight Process Reward Modeling for Reinforcement Learning of Multi-turn LLM Agents",
+      "publishedAt": "2026-12-17T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.25436"
+    },
+    {
+      "id": "e7b31bb8366a67d9e844",
+      "sourceId": "arxiv-lg",
+      "source": "arXiv cs.LG",
+      "category": "论文",
+      "kind": "论文",
+      "title": "ISACMoE: Modality-Specific Expert Adaptation with CSI-Anchored Selective Fusion for Multimodal Wireless Inference",
+      "publishedAt": "2026-12-17T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.25446"
+    },
+    {
+      "id": "f6b4a73fe9ba1e9b9f98",
+      "sourceId": "arxiv-lg",
+      "source": "arXiv cs.LG",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Multi-Shift Consensus Distillation for Single-Model Inference",
+      "publishedAt": "2026-12-17T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.25458"
+    },
+    {
+      "id": "9bb3d989baa6f0f2e0f3",
+      "sourceId": "arxiv-cv",
+      "source": "arXiv cs.CV",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Improving Counterfactual Action Faithfulness for Surgical World Models",
+      "publishedAt": "2026-12-17T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.25474"
+    },
+    {
+      "id": "4696e0bab83b9593bb34",
+      "sourceId": "arxiv-cl",
+      "source": "arXiv cs.CL",
+      "category": "论文",
+      "kind": "论文",
+      "title": "BaLeQA: A Benchmark for Bangla Legal Question Answering",
+      "publishedAt": "2026-12-17T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.25477"
+    },
+    {
+      "id": "6c8579128256a6859187",
+      "sourceId": "arxiv-lg",
+      "source": "arXiv cs.LG",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Towards Representative TinyML Benchmarks Through a Systematic Mapping of the Literature",
+      "publishedAt": "2026-12-17T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.25585"
+    },
+    {
+      "id": "3e109a9c4a5906d28167",
+      "sourceId": "arxiv-cv",
+      "source": "arXiv cs.CV",
+      "category": "论文",
+      "kind": "论文",
+      "title": "LesionRG: Quantitative-Aware, Lesion-Grounded 3D Vision-Language Modeling for PSMA PET/CT Report Generation",
+      "publishedAt": "2026-12-17T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.25596"
+    },
+    {
+      "id": "e3fb13156f94a4118183",
+      "sourceId": "arxiv-lg",
+      "source": "arXiv cs.LG",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Do Loops Count as Reasoning Steps? On the Nature of Recurrence in Pretrained Looped Language Models",
+      "publishedAt": "2026-12-17T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.25599"
+    },
+    {
+      "id": "b41df51fae8487b28e8d",
+      "sourceId": "arxiv-cl",
+      "source": "arXiv cs.CL",
+      "category": "论文",
+      "kind": "论文",
+      "title": "My Mom Is Not Your Mom: Measuring False Merges of Context-Dependent Reference in Agent Memory",
+      "publishedAt": "2026-12-17T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.25673"
+    },
+    {
+      "id": "0be7c2946547d00baf7f",
+      "sourceId": "arxiv-lg",
+      "source": "arXiv cs.LG",
+      "category": "论文",
+      "kind": "论文",
+      "title": "ECG-CAST: Pretraining an ECG Foundation Model on Machine-Generated Interpretations",
+      "publishedAt": "2026-12-17T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.25692"
+    },
+    {
+      "id": "a998449d78656ff5db8a",
+      "sourceId": "arxiv-cl",
+      "source": "arXiv cs.CL",
+      "category": "论文",
+      "kind": "论文",
+      "title": "PinPatch: Self-Evolving Agent Procedures that Learn from Failure without Self-Diagnosis",
+      "publishedAt": "2026-12-17T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.25716"
+    },
+    {
+      "id": "f83051310cecd522b681",
+      "sourceId": "arxiv-cl",
+      "source": "arXiv cs.CL",
+      "category": "论文",
+      "kind": "论文",
+      "title": "From general benchmarks to domain-specific retrieval: evaluating Bilge-embedding-1B and competing models on Turkish financial legislation",
+      "publishedAt": "2026-12-17T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.25729"
+    },
+    {
+      "id": "6d134e87b6f350a3e1e8",
+      "sourceId": "arxiv-lg",
+      "source": "arXiv cs.LG",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Numeral Base Determines the Fourier Features of Language Models",
+      "publishedAt": "2026-12-17T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.25743"
+    },
+    {
+      "id": "96cdd53818a817db8b31",
+      "sourceId": "arxiv-cv",
+      "source": "arXiv cs.CV",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Prune to Fuse: Multi-sensor Fusion as a Token Pruning Problem for Vision-Language Models",
+      "publishedAt": "2026-12-17T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.25768"
+    },
+    {
+      "id": "8205b590c6743a06ff86",
+      "sourceId": "arxiv-cl",
+      "source": "arXiv cs.CL",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Internalizing the Unspoken: Test-Time Self-Distillation for Implicit Response Control in Speech Language Models",
+      "publishedAt": "2026-12-17T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.25816"
+    },
+    {
+      "id": "784dc16ac8de03247e6c",
+      "sourceId": "arxiv-cv",
+      "source": "arXiv cs.CV",
+      "category": "论文",
+      "kind": "论文",
+      "title": "WorldMax: Agentic Long Video Generation from a Code World",
+      "publishedAt": "2026-12-17T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.25832"
+    },
+    {
+      "id": "81a7f3c55a1ff05c4a15",
+      "sourceId": "arxiv-cv",
+      "source": "arXiv cs.CV",
+      "category": "论文",
+      "kind": "论文",
+      "title": "ReCast: Customizing and Recasting Subjects on the Fly in Streaming Video Generation",
+      "publishedAt": "2026-12-17T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.25882"
+    },
+    {
+      "id": "cb4edca44d835179eb7c",
+      "sourceId": "arxiv-cv",
+      "source": "arXiv cs.CV",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Grounding One Object at a Time: History Heads Read Generated Boxes to Avoid Repeating Objects in Vision-Language Models",
+      "publishedAt": "2026-12-17T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.25911"
+    },
+    {
+      "id": "febb3a946964fb5bbde5",
+      "sourceId": "arxiv-cl",
+      "source": "arXiv cs.CL",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Generative vs. Embedding-Based Emotion Recognition in Dialogue: The Role of Symbolic Multimodal Cues",
+      "publishedAt": "2026-12-17T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.25920"
+    },
+    {
+      "id": "a12607b8a0c657a0626d",
+      "sourceId": "arxiv-cv",
+      "source": "arXiv cs.CV",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Do Vision-Language Models Already Know When They Need More Pixels?",
+      "publishedAt": "2026-12-17T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.25938"
+    },
+    {
+      "id": "87a4cb09c8fef1bb3efd",
+      "sourceId": "arxiv-cl",
+      "source": "arXiv cs.CL",
+      "category": "论文",
+      "kind": "论文",
+      "title": "What the block-level entropy production of language models leaves out: the reversal-symmetric part of arrangement profiles",
+      "publishedAt": "2026-12-17T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.26012"
+    },
+    {
+      "id": "dd2ceb650b6d4f2eafa8",
+      "sourceId": "arxiv-cl",
+      "source": "arXiv cs.CL",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Does a Language Model Say \"I Don't Know\" Because It Lacks the Fact, or Because the Entity Is Obscure?",
+      "publishedAt": "2026-12-17T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.26014"
+    },
+    {
+      "id": "81321d7d8f0d76187698",
+      "sourceId": "vercel-ai-sdk",
+      "source": "Vercel AI SDK",
+      "category": "Agent Runtime",
+      "kind": "版本",
+      "title": "Vercel AI SDK 7.1.10",
+      "publishedAt": "2026-12-17T04:59:40.000Z",
+      "url": "https://github.com/vercel/ai/releases/tag/ai%407.1.10"
+    },
+    {
+      "id": "bb253e482ee102ec67ad",
+      "sourceId": "litellm",
+      "source": "LiteLLM",
+      "category": "Agent Runtime",
+      "kind": "版本",
+      "title": "LiteLLM v1.113.6",
+      "publishedAt": "2026-12-17T04:34:22.000Z",
+      "url": "https://github.com/BerriAI/litellm/releases/tag/v1.113.6"
+    },
+    {
+      "id": "6e4eca8db13d5c476764",
+      "sourceId": "mlflow",
+      "source": "MLflow",
+      "category": "评测",
+      "kind": "版本",
+      "title": "MLflow v3.13.1",
+      "publishedAt": "2026-12-17T02:28:22.000Z",
+      "url": "https://github.com/mlflow/mlflow/releases/tag/v3.13.1"
+    },
+    {
+      "id": "1291c61252dca9736789",
+      "sourceId": "litellm",
+      "source": "LiteLLM",
+      "category": "Agent Runtime",
+      "kind": "版本",
+      "title": "LiteLLM v1.112.8",
+      "publishedAt": "2026-12-17T02:25:56.000Z",
+      "url": "https://github.com/BerriAI/litellm/releases/tag/v1.112.8"
+    },
+    {
+      "id": "163513722d5dd6ce15cd",
+      "sourceId": "qwen-code",
+      "source": "Qwen Code",
+      "category": "开发工具",
+      "kind": "版本",
+      "title": "Qwen Code v0.30.5",
+      "publishedAt": "2026-12-17T01:19:53.000Z",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.5"
+    },
+    {
+      "id": "0593a1cc366451255eb3",
+      "sourceId": "github-changelog",
+      "source": "GitHub Changelog",
+      "category": "开发工具",
+      "kind": "文章",
+      "title": "GitHub Copilot is now generally available in Xcode",
+      "publishedAt": "2026-12-17T01:09:56.000Z",
+      "url": "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/"
+    },
+    {
+      "id": "d78cbd0e7ca3591ecd92",
+      "sourceId": "google-adk",
+      "source": "Google ADK",
+      "category": "智能体",
+      "kind": "版本",
+      "title": "Google ADK v2.17.0",
+      "publishedAt": "2026-12-17T00:11:34.000Z",
+      "url": "https://github.com/google/adk-python/releases/tag/v2.17.0"
+    },
+    {
+      "id": "7b932990deac0b65c0b2",
+      "sourceId": "claude-agent-sdk",
+      "source": "Claude Agent SDK",
+      "category": "智能体",
+      "kind": "版本",
+      "title": "Claude Agent SDK v0.2.198",
+      "publishedAt": "2026-12-16T23:59:23.000Z",
+      "url": "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.198"
+    },
+    {
+      "id": "5ead5662b18e297ff0ad",
+      "sourceId": "claude-code",
+      "source": "Claude Code",
+      "category": "开发工具",
+      "kind": "版本",
+      "title": "Claude Code v2.1.351",
+      "publishedAt": "2026-12-16T23:15:14.000Z",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.351"
+    },
+    {
+      "id": "266182f0f7259897ff90",
+      "sourceId": "google-research",
+      "source": "Google Research",
+      "category": "研究与模型",
+      "kind": "文章",
+      "title": "Building planetary resilience against disease outbreaks",
+      "publishedAt": "2026-12-16T21:50:44.000Z",
+      "url": "https://research.google/blog/building-planetary-resilience-against-disease-outbreaks/"
+    },
+    {
+      "id": "68b4a516fea64a70efd0",
+      "sourceId": "pydantic-ai",
+      "source": "Pydantic AI",
+      "category": "智能体",
+      "kind": "版本",
+      "title": "Pydantic AI v2.82.0",
+      "publishedAt": "2026-12-16T21:33:34.000Z",
+      "url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.82.0"
+    },
+    {
+      "id": "8916b6dd10251e05201f",
+      "sourceId": "litellm",
+      "source": "LiteLLM",
+      "category": "Agent Runtime",
+      "kind": "版本",
+      "title": "LiteLLM v1.108.32",
+      "publishedAt": "2026-12-16T21:24:51.000Z",
+      "url": "https://github.com/BerriAI/litellm/releases/tag/v1.108.32"
+    },
+    {
+      "id": "21a3def0728185b65aa8",
+      "sourceId": "livekit-agents",
+      "source": "LiveKit Agents",
+      "category": "Agent Runtime",
+      "kind": "版本",
+      "title": "LiveKit Agents 1.9.4",
+      "publishedAt": "2026-12-16T21:17:07.000Z",
+      "url": "https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.4"
+    },
+    {
+      "id": "eaaafdef214a70c873b2",
+      "sourceId": "cline",
+      "source": "Cline",
+      "category": "智能体",
+      "kind": "版本",
+      "title": "Cline v4.1.30",
+      "publishedAt": "2026-12-16T20:55:44.000Z",
+      "url": "https://github.com/cline/cline/releases/tag/v4.1.30"
+    },
+    {
+      "id": "982765c56ae0b7eaccfb",
+      "sourceId": "claude-agent-sdk",
+      "source": "Claude Agent SDK",
+      "category": "智能体",
+      "kind": "版本",
+      "title": "Claude Agent SDK v0.2.197",
+      "publishedAt": "2026-12-16T20:30:40.000Z",
+      "url": "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.197"
+    },
+    {
+      "id": "f2fa605e58ec3ccf4577",
+      "sourceId": "deepmind-news",
+      "source": "Google DeepMind",
+      "category": "研究与模型",
+      "kind": "文章",
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "publishedAt": "2026-12-16T20:03:38.000Z",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/"
+    },
+    {
+      "id": "6992a219ca332afb7fba",
+      "sourceId": "claude-code",
+      "source": "Claude Code",
+      "category": "开发工具",
+      "kind": "版本",
+      "title": "Claude Code v2.1.350",
+      "publishedAt": "2026-12-16T19:45:09.000Z",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.350"
+    },
+    {
+      "id": "19508bb1e087e48272bd",
+      "sourceId": "github-changelog",
+      "source": "GitHub Changelog",
+      "category": "开发工具",
+      "kind": "文章",
+      "title": "Assign code scanning alerts to agentic autofix via REST API",
+      "publishedAt": "2026-12-16T19:42:21.000Z",
+      "url": "https://blog.github.com/changelog/2026-12-16-assign-code-scanning-alerts-to-agentic-autofix-with-github-rest-api/"
+    },
+    {
+      "id": "d15a585fd348ae7c7711",
+      "sourceId": "hf-allenai",
+      "source": "Allen Institute Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "SamudrACE2-CM4",
+      "publishedAt": "2026-12-16T19:37:04.000Z",
+      "url": "https://huggingface.co/allenai/SamudrACE2-CM4"
+    },
+    {
+      "id": "397a9a375911da6821b2",
+      "sourceId": "litellm",
+      "source": "LiteLLM",
+      "category": "Agent Runtime",
+      "kind": "版本",
+      "title": "LiteLLM v1.114.0",
+      "publishedAt": "2026-12-16T19:32:16.000Z",
+      "url": "https://github.com/BerriAI/litellm/releases/tag/v1.114.0"
+    },
+    {
+      "id": "059407bbb04d0d9c5980",
+      "sourceId": "claude-agent-sdk",
+      "source": "Claude Agent SDK",
+      "category": "智能体",
+      "kind": "版本",
+      "title": "Claude Agent SDK v0.2.196",
+      "publishedAt": "2026-12-16T19:07:51.000Z",
+      "url": "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.196"
+    },
+    {
+      "id": "a1e774bd9fee4b3c3351",
+      "sourceId": "claude-code",
+      "source": "Claude Code",
+      "category": "开发工具",
+      "kind": "版本",
+      "title": "Claude Code v2.1.349",
+      "publishedAt": "2026-12-16T18:15:07.000Z",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.349"
+    },
+    {
+      "id": "016842e75eab45212147",
+      "sourceId": "langgraph",
+      "source": "LangGraph",
+      "category": "智能体",
+      "kind": "版本",
+      "title": "LangGraph 1.3.4",
+      "publishedAt": "2026-12-16T17:53:02.000Z",
+      "url": "https://github.com/langchain-ai/langgraph/releases/tag/1.3.4"
+    },
+    {
+      "id": "678a1dbb537494b10e95",
+      "sourceId": "cline",
+      "source": "Cline",
+      "category": "智能体",
+      "kind": "版本",
+      "title": "Cline v4.1.29",
+      "publishedAt": "2026-12-16T17:34:38.000Z",
+      "url": "https://github.com/cline/cline/releases/tag/v4.1.29"
+    },
+    {
+      "id": "7e782466285d6271740b",
+      "sourceId": "github-changelog",
+      "source": "GitHub Changelog",
+      "category": "开发工具",
+      "kind": "文章",
+      "title": "MCP Apps in the GitHub Copilot app",
+      "publishedAt": "2026-12-16T16:50:08.000Z",
+      "url": "https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview/"
+    },
+    {
+      "id": "b480da23c183cd5610c4",
+      "sourceId": "mcp-registry",
+      "source": "MCP Registry",
+      "category": "Agent Runtime",
+      "kind": "版本",
+      "title": "MCP Registry v1.8.34",
+      "publishedAt": "2026-12-16T16:14:09.000Z",
+      "url": "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.34"
+    },
+    {
+      "id": "ec20092f3711ddfada3f",
+      "sourceId": "deepmind-news",
+      "source": "Google DeepMind",
+      "category": "研究与模型",
+      "kind": "文章",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "publishedAt": "2026-12-16T16:00:35.000Z",
+      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/"
+    },
+    {
+      "id": "ebba7d7b1d91adf38a1c",
+      "sourceId": "google-ai",
+      "source": "Google AI",
+      "category": "行业动态",
+      "kind": "文章",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "publishedAt": "2026-12-16T16:00:00.000Z",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+    },
+    {
+      "id": "c2776cb4ee317c1e07a1",
+      "sourceId": "inspect-ai",
+      "source": "Inspect AI",
+      "category": "评测",
+      "kind": "版本",
+      "title": "Inspect AI 0.3.298",
+      "publishedAt": "2026-12-16T13:53:21.000Z",
+      "url": "https://github.com/UKGovernmentBEIS/inspect_ai/releases/tag/0.3.298"
+    },
+    {
+      "id": "b274f631b75044d1dbb7",
+      "sourceId": "hugging-face",
+      "source": "Hugging Face Blog",
+      "category": "研究与模型",
+      "kind": "文章",
+      "title": "Hugging Face Memo Series",
+      "publishedAt": "2026-12-16T12:20:44.000Z",
+      "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security"
+    },
+    {
+      "id": "dd31dade8a2b66d0160b",
+      "sourceId": "github-changelog",
+      "source": "GitHub Changelog",
+      "category": "开发工具",
+      "kind": "文章",
+      "title": "Weekly scheduled AI scans for repositories",
+      "publishedAt": "2026-12-16T11:50:25.000Z",
+      "url": "https://blog.github.com/changelog/2026-12-16-code-scanning-automatic-triggers-for-full-repo-ai-scans-public-preview/"
+    },
+    {
       "id": "433c98ec3607eab3d4b3",
       "sourceId": "arxiv-ai",
       "source": "arXiv cs.AI",
@@ -332,6 +972,26 @@
       "url": "https://github.com/browserbase/stagehand/releases/tag/%40browserbasehq/stagehand%404.5.0"
     },
     {
+      "id": "21f8014500f758da6189",
+      "sourceId": "hugging-face",
+      "source": "Hugging Face Blog",
+      "category": "研究与模型",
+      "kind": "文章",
+      "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "url": "https://huggingface.co/blog/tokenizers-v1-release"
+    },
+    {
+      "id": "cf141fdc12f8c7b19cbc",
+      "sourceId": "anthropic-news",
+      "source": "Anthropic News",
+      "category": "行业动态",
+      "kind": "文章",
+      "title": "Advancing the Model Hardware Standard with Arm",
+      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "url": "https://www.anthropic.com/news/model-hardware-standard-arm"
+    },
+    {
       "id": "648ff36693e647f53163",
       "sourceId": "vercel-ai-sdk",
       "source": "Vercel AI SDK",
@@ -408,7 +1068,7 @@
       "category": "研究与模型",
       "kind": "文章",
       "title": "Google Research 2026: Asking bold questions, accelerating breakthroughs",
-      "publishedAt": "2026-12-15T20:59:02.000Z",
+      "publishedAt": "2026-12-15T20:59:00.000Z",
       "url": "https://research.google/blog/asking-bold-questions-accelerating-breakthroughs/"
     },
     {
@@ -1102,6 +1762,16 @@
       "url": "https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.3"
     },
     {
+      "id": "d43fb9f901ee73c09ce8",
+      "sourceId": "ollama",
+      "source": "Ollama",
+      "category": "运行基础",
+      "kind": "版本",
+      "title": "Ollama v0.40.23",
+      "publishedAt": "2026-12-14T20:48:44.000Z",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.23"
+    },
+    {
       "id": "1170d285448e59c33001",
       "sourceId": "hf-nvidia",
       "source": "NVIDIA Models",
@@ -1780,6 +2450,36 @@
       "title": "Improvements to GitHub Copilot usage reporting",
       "publishedAt": "2026-12-12T00:11:13.000Z",
       "url": "https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga/"
+    },
+    {
+      "id": "e6bb36398e9eb89207b7",
+      "sourceId": "hf-allenai",
+      "source": "Allen Institute Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "molmoweb2_2B_stage2",
+      "publishedAt": "2026-12-12T00:07:25.000Z",
+      "url": "https://huggingface.co/allenai/molmoweb2_2B_stage2"
+    },
+    {
+      "id": "49e8c4a57c035a09b0ee",
+      "sourceId": "hf-allenai",
+      "source": "Allen Institute Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "molmoweb2_2B_stage1",
+      "publishedAt": "2026-12-12T00:06:34.000Z",
+      "url": "https://huggingface.co/allenai/molmoweb2_2B_stage1"
+    },
+    {
+      "id": "f720bb9f47af43248780",
+      "sourceId": "hf-allenai",
+      "source": "Allen Institute Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "molmoweb2_2B",
+      "publishedAt": "2026-12-12T00:01:43.000Z",
+      "url": "https://huggingface.co/allenai/molmoweb2_2B"
     },
     {
       "id": "b60e189355bbb40e5de7",
@@ -6380,26 +7080,6 @@
       "title": "LifeVal",
       "publishedAt": "2026-11-02T09:00:00.000Z",
       "url": "https://openai.com/index/lifeval"
-    },
-    {
-      "id": "f4a904d03d800a16a777",
-      "sourceId": "hf-moonshotai",
-      "source": "Moonshot AI Models",
-      "category": "研究与模型",
-      "kind": "模型仓库",
-      "title": "Kimi-K3.1-Pro",
-      "publishedAt": "2026-11-02T04:13:51.000Z",
-      "url": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro"
-    },
-    {
-      "id": "4094d4340f9e66f9e2fc",
-      "sourceId": "openai-news",
-      "source": "OpenAI News",
-      "category": "行业动态",
-      "kind": "文章",
-      "title": "Qodo builds context into AI code review with Codex",
-      "publishedAt": "2026-11-02T00:00:00.000Z",
-      "url": "https://openai.com/index/qodo-codex-plugin"
     }
   ]
 }

@@ -2,6 +2,16 @@
   "schemaVersion": 1,
   "items": [
     {
+      "id": "d15a585fd348ae7c7711",
+      "sourceId": "hf-allenai",
+      "source": "Allen Institute Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "SamudrACE2-CM4",
+      "publishedAt": "2026-12-16T19:37:04.000Z",
+      "url": "https://huggingface.co/allenai/SamudrACE2-CM4"
+    },
+    {
       "id": "566b14ce65430cdfb1cb",
       "sourceId": "hf-jinaai",
       "source": "Jina AI Models",
@@ -70,6 +80,36 @@
       "title": "DeepSeek-V4.1-Flash-1214",
       "publishedAt": "2026-12-12T15:40:56.000Z",
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+    },
+    {
+      "id": "e6bb36398e9eb89207b7",
+      "sourceId": "hf-allenai",
+      "source": "Allen Institute Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "molmoweb2_2B_stage2",
+      "publishedAt": "2026-12-12T00:07:25.000Z",
+      "url": "https://huggingface.co/allenai/molmoweb2_2B_stage2"
+    },
+    {
+      "id": "49e8c4a57c035a09b0ee",
+      "sourceId": "hf-allenai",
+      "source": "Allen Institute Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "molmoweb2_2B_stage1",
+      "publishedAt": "2026-12-12T00:06:34.000Z",
+      "url": "https://huggingface.co/allenai/molmoweb2_2B_stage1"
+    },
+    {
+      "id": "f720bb9f47af43248780",
+      "sourceId": "hf-allenai",
+      "source": "Allen Institute Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "molmoweb2_2B",
+      "publishedAt": "2026-12-12T00:01:43.000Z",
+      "url": "https://huggingface.co/allenai/molmoweb2_2B"
     },
     {
       "id": "901cf1e5245589b40682",
@@ -200,6 +240,16 @@
       "title": "WePocketModel1.0-2B-MLX-4bit",
       "publishedAt": "2026-12-09T09:34:34.000Z",
       "url": "https://huggingface.co/tencent/WePocketModel1.0-2B-MLX-4bit"
+    },
+    {
+      "id": "434002a6a3a22116bf12",
+      "sourceId": "hf-nvidia",
+      "source": "NVIDIA Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "DenseReward",
+      "publishedAt": "2026-12-08T21:25:41.000Z",
+      "url": "https://huggingface.co/nvidia/DenseReward"
     },
     {
       "id": "ff44c3653dcf8816bbc2",
