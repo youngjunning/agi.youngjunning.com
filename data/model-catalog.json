@@ -2,6 +2,16 @@
   "schemaVersion": 1,
   "items": [
     {
+      "id": "c2949a9611d4481009a6",
+      "sourceId": "hf-baai",
+      "source": "BAAI Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "Tac-vla",
+      "publishedAt": "2026-12-17T07:46:00.000Z",
+      "url": "https://huggingface.co/BAAI/Tac-vla"
+    },
+    {
       "id": "d15a585fd348ae7c7711",
       "sourceId": "hf-allenai",
       "source": "Allen Institute Models",
@@ -10,6 +20,66 @@
       "title": "SamudrACE2-CM4",
       "publishedAt": "2026-12-16T19:37:04.000Z",
       "url": "https://huggingface.co/allenai/SamudrACE2-CM4"
+    },
+    {
+      "id": "ecfe77bc504013b98a20",
+      "sourceId": "mistral-models",
+      "source": "Mistral Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "NemoChonk-Nano-95B-A7B-Preview",
+      "publishedAt": "2026-12-16T13:29:19.000Z",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
+    },
+    {
+      "id": "85d0a198e9daa68c6c4f",
+      "sourceId": "mistral-models",
+      "source": "Mistral Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "NemoChonk-Flash-422B-A24B-Preview",
+      "publishedAt": "2026-12-16T13:27:53.000Z",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview"
+    },
+    {
+      "id": "bbaaf71e7df13e7c365a",
+      "sourceId": "hf-google",
+      "source": "Google Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "gmr-v4",
+      "publishedAt": "2026-12-16T11:04:45.000Z",
+      "url": "https://huggingface.co/google/gmr-v4"
+    },
+    {
+      "id": "f098c77e554666596998",
+      "sourceId": "hf-google",
+      "source": "Google Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "glr-v4",
+      "publishedAt": "2026-12-16T11:03:05.000Z",
+      "url": "https://huggingface.co/google/glr-v4"
+    },
+    {
+      "id": "4eb52722b71ef470c123",
+      "sourceId": "hf-google",
+      "source": "Google Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "gnm-expression-mapper-v4",
+      "publishedAt": "2026-12-16T11:01:30.000Z",
+      "url": "https://huggingface.co/google/gnm-expression-mapper-v4"
+    },
+    {
+      "id": "d48483a7d8d627577244",
+      "sourceId": "hf-google",
+      "source": "Google Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "gnm-v4",
+      "publishedAt": "2026-12-15T15:45:16.000Z",
+      "url": "https://huggingface.co/google/gnm-v4"
     },
     {
       "id": "566b14ce65430cdfb1cb",
@@ -40,6 +110,16 @@
       "title": "Qwen4-35B-NVFP4",
       "publishedAt": "2026-12-14T20:00:33.000Z",
       "url": "https://huggingface.co/nvidia/Qwen4-35B-NVFP4"
+    },
+    {
+      "id": "a71d32f50306ca87464e",
+      "sourceId": "hf-ibm-granite",
+      "source": "IBM Granite Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "granite-switch-4.2-preview",
+      "publishedAt": "2026-12-14T17:45:28.000Z",
+      "url": "https://huggingface.co/ibm-granite/granite-switch-4.2-preview"
     },
     {
       "id": "1e928b1076666ce3aa3e",
@@ -1000,6 +1080,16 @@
       "title": "Ising-Decoder-ColorCode-Experimental-Ultra",
       "publishedAt": "2026-11-21T01:16:56.000Z",
       "url": "https://huggingface.co/nvidia/Ising-Decoder-ColorCode-Experimental-Ultra"
+    },
+    {
+      "id": "325628269776853cac34",
+      "sourceId": "hf-google",
+      "source": "Google Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "embeddinggemma-biomed",
+      "publishedAt": "2026-11-20T23:42:26.000Z",
+      "url": "https://huggingface.co/google/embeddinggemma-biomed"
     },
     {
       "id": "86a072042b9d2db3b2d7",

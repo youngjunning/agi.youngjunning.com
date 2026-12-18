@@ -2,6 +2,796 @@
   "schemaVersion": 1,
   "items": [
     {
+      "id": "48e92efb30c011f28809",
+      "sourceId": "litellm",
+      "source": "LiteLLM",
+      "category": "Agent Runtime",
+      "kind": "版本",
+      "title": "LiteLLM v1.114.1",
+      "publishedAt": "2026-12-18T05:02:38.000Z",
+      "url": "https://github.com/BerriAI/litellm/releases/tag/v1.114.1"
+    },
+    {
+      "id": "bfb1dfb3f52ab1a91d7f",
+      "sourceId": "hugging-face",
+      "source": "Hugging Face Blog",
+      "category": "研究与模型",
+      "kind": "文章",
+      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "publishedAt": "2026-12-18T05:00:13.000Z",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts"
+    },
+    {
+      "id": "ba9e79ae4f3929915aa9",
+      "sourceId": "arxiv-cv",
+      "source": "arXiv cs.CV",
+      "category": "论文",
+      "kind": "论文",
+      "title": "MoWorld-1.5: A Reconstruction-Native World Model for Navigable 3D Worlds",
+      "publishedAt": "2026-12-18T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.27264"
+    },
+    {
+      "id": "b3b62f9c9cadfd4341cd",
+      "sourceId": "arxiv-ai",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "kind": "论文",
+      "title": "From Assistants to Coworkers: AI Agents in the Enterprise",
+      "publishedAt": "2026-12-18T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.27320"
+    },
+    {
+      "id": "62c940c57a914a1b414d",
+      "sourceId": "arxiv-ai",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Agent Arena: Large-Scale Randomized Controlled Trials for AI Evaluation",
+      "publishedAt": "2026-12-18T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.27331"
+    },
+    {
+      "id": "2687d5460011b4944b6c",
+      "sourceId": "arxiv-lg",
+      "source": "arXiv cs.LG",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Model Compression and Inference Acceleration for Large Language Models: A Survey",
+      "publishedAt": "2026-12-18T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.27335"
+    },
+    {
+      "id": "11a3f2d0a4d9842d304d",
+      "sourceId": "arxiv-ai",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Experience Is Not Evidence: Toward Evidence-Governed Memory for Clinical Diagnostic Agents",
+      "publishedAt": "2026-12-18T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.27408"
+    },
+    {
+      "id": "9416dedce833280e42a5",
+      "sourceId": "arxiv-cl",
+      "source": "arXiv cs.CL",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Tool Use and Reasoning are Key to Weight Space Programming with Open-Weight LLMs",
+      "publishedAt": "2026-12-18T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.27474"
+    },
+    {
+      "id": "12c04b7fc3d0f3f3fd23",
+      "sourceId": "arxiv-lg",
+      "source": "arXiv cs.LG",
+      "category": "论文",
+      "kind": "论文",
+      "title": "X-MECH: Compact Multimodal Wearable Representations for Participant-Independent Activity Recognition and Explainability Assessment",
+      "publishedAt": "2026-12-18T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.27497"
+    },
+    {
+      "id": "e6d04203afefb88e51ed",
+      "sourceId": "arxiv-lg",
+      "source": "arXiv cs.LG",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Training-Free Label Ranking with Tabular Foundation Models",
+      "publishedAt": "2026-12-18T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.27505"
+    },
+    {
+      "id": "6ab892808a648f469072",
+      "sourceId": "arxiv-cv",
+      "source": "arXiv cs.CV",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Beyond Object-Centric Explanations: A Mechanistic View of Spatial Reasoning in Vision-Language Models",
+      "publishedAt": "2026-12-18T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.27517"
+    },
+    {
+      "id": "0c8f25e2cff036464eb5",
+      "sourceId": "arxiv-ai",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "kind": "论文",
+      "title": "The Cost of Freezing the Logging Policy in Finite-Alphabet Policy Evaluation",
+      "publishedAt": "2026-12-18T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.27533"
+    },
+    {
+      "id": "1b4a1720aa1d0600c8e7",
+      "sourceId": "arxiv-lg",
+      "source": "arXiv cs.LG",
+      "category": "论文",
+      "kind": "论文",
+      "title": "IsoExec: Eliminating Training-Inference Mismatch in LLM Reinforcement Learning Systems",
+      "publishedAt": "2026-12-18T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.27534"
+    },
+    {
+      "id": "a4ef640178b0a44184e0",
+      "sourceId": "arxiv-cl",
+      "source": "arXiv cs.CL",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Mobilizing Patient Outcome Analysis by Small Language Models",
+      "publishedAt": "2026-12-18T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.27546"
+    },
+    {
+      "id": "8148a4a6b78a2e465064",
+      "sourceId": "arxiv-ai",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "kind": "论文",
+      "title": "acumen: optimizing package-specific agentic skills",
+      "publishedAt": "2026-12-18T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.27552"
+    },
+    {
+      "id": "55f3bad46c7bc53b2215",
+      "sourceId": "arxiv-ai",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Refit: LLM-Driven Adaptation of MAPF Algorithms to New Agent Models",
+      "publishedAt": "2026-12-18T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.27557"
+    },
+    {
+      "id": "6371aa88fcfe0795b33b",
+      "sourceId": "arxiv-ai",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Uncovering the Agentic Cost of Low-Rank Compression",
+      "publishedAt": "2026-12-18T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.27611"
+    },
+    {
+      "id": "a7bc74305b4d2865b316",
+      "sourceId": "arxiv-ai",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "kind": "论文",
+      "title": "MDOBench: A Coding Benchmark for Multidisciplinary Design Optimization",
+      "publishedAt": "2026-12-18T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.27619"
+    },
+    {
+      "id": "9bd8673bbb1c23948764",
+      "sourceId": "arxiv-lg",
+      "source": "arXiv cs.LG",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Phase-MoE: A Co-Design to Bound the Expert Explosion in Block Diffusion Language Models",
+      "publishedAt": "2026-12-18T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.27657"
+    },
+    {
+      "id": "2f0d76fab3d61a75b9f0",
+      "sourceId": "arxiv-cv",
+      "source": "arXiv cs.CV",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Zero-Shot Document Image Quality Assessment from a Vision-Language Model's Internal States",
+      "publishedAt": "2026-12-18T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.27669"
+    },
+    {
+      "id": "c59faf07967ca55a9122",
+      "sourceId": "arxiv-lg",
+      "source": "arXiv cs.LG",
+      "category": "论文",
+      "kind": "论文",
+      "title": "TurboReflect: Infrastructure Optimization for Efficient Agentic Reflection",
+      "publishedAt": "2026-12-18T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.27680"
+    },
+    {
+      "id": "3504afb902824b54b74a",
+      "sourceId": "arxiv-lg",
+      "source": "arXiv cs.LG",
+      "category": "论文",
+      "kind": "论文",
+      "title": "A Modular Multi agent AI Explanation Framework and Causal Association Study for Risk Analysis of Alzheimer's Disease",
+      "publishedAt": "2026-12-18T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.27684"
+    },
+    {
+      "id": "f9a1a78ca99d60febdf8",
+      "sourceId": "arxiv-lg",
+      "source": "arXiv cs.LG",
+      "category": "论文",
+      "kind": "论文",
+      "title": "StruJEPA for Elastic AI-RAN Inference: Structure-Masked Predictive Learning and Budget-Aware Deployment",
+      "publishedAt": "2026-12-18T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.27688"
+    },
+    {
+      "id": "2e2d388825afd3f53411",
+      "sourceId": "arxiv-cl",
+      "source": "arXiv cs.CL",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Do LLM Judges Agree With Experts? An LLM-as-a-Judge Audit of Medical AI Agent Benchmarks",
+      "publishedAt": "2026-12-18T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.27710"
+    },
+    {
+      "id": "7ca13d79a33aaf7fde74",
+      "sourceId": "arxiv-cv",
+      "source": "arXiv cs.CV",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Don't Judge an Answer by Its Phrasing: Atomic Supervision Makes a 0.8B Multimodal Judge General-Purpose",
+      "publishedAt": "2026-12-18T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.27728"
+    },
+    {
+      "id": "2b37fe219c4d26ddfecc",
+      "sourceId": "arxiv-cl",
+      "source": "arXiv cs.CL",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Large language models augment human estimates of emotion judgments of body movement but fail to replicate interpretive diversity",
+      "publishedAt": "2026-12-18T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.27802"
+    },
+    {
+      "id": "e7fa3c553274f0fcbb1f",
+      "sourceId": "arxiv-cl",
+      "source": "arXiv cs.CL",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Difficulty-Aware Inference-Time Steering for Large Language Models",
+      "publishedAt": "2026-12-18T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.27847"
+    },
+    {
+      "id": "9ab148ae59c2988b131a",
+      "sourceId": "arxiv-cv",
+      "source": "arXiv cs.CV",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Pose-JEPA: Learning Pose-Grounded Representation for Latent World Models",
+      "publishedAt": "2026-12-18T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.27869"
+    },
+    {
+      "id": "8d195865cefe41d35b9a",
+      "sourceId": "arxiv-cv",
+      "source": "arXiv cs.CV",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Inside the Maze: Explicit Planning Costs for Navigation Latent World Models",
+      "publishedAt": "2026-12-18T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.27870"
+    },
+    {
+      "id": "e86c160b2aeea445bcac",
+      "sourceId": "arxiv-cl",
+      "source": "arXiv cs.CL",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Representation Regularization and Human Alignment in Embedding-Based Text Evaluation",
+      "publishedAt": "2026-12-18T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.27932"
+    },
+    {
+      "id": "65d8523eee104358f2fb",
+      "sourceId": "arxiv-cl",
+      "source": "arXiv cs.CL",
+      "category": "论文",
+      "kind": "论文",
+      "title": "What Does Layer Pruning Remove? Answer Format and Knowledge in Depth-Pruned Language Models",
+      "publishedAt": "2026-12-18T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.27951"
+    },
+    {
+      "id": "0f02afb893c1a2e63991",
+      "sourceId": "arxiv-cv",
+      "source": "arXiv cs.CV",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Omnidirectional Terrain Classification for Single-Camera Mobile Robots Using Panoramas From a LiDAR-Conditioned Diffusion Model",
+      "publishedAt": "2026-12-18T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.27969"
+    },
+    {
+      "id": "e2cf2382313594ea3e56",
+      "sourceId": "arxiv-cv",
+      "source": "arXiv cs.CV",
+      "category": "论文",
+      "kind": "论文",
+      "title": "TimeCheck: What Really Improves Video Temporal Grounding in Multimodal LLMs?",
+      "publishedAt": "2026-12-18T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.27970"
+    },
+    {
+      "id": "6c4b7b961ba35bb6c673",
+      "sourceId": "arxiv-cl",
+      "source": "arXiv cs.CL",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Decoupling Medical LLM Reasoning with AgentTool Reinforcement Learning",
+      "publishedAt": "2026-12-18T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.27998"
+    },
+    {
+      "id": "3c5e79a16aa79afd97d5",
+      "sourceId": "litellm",
+      "source": "LiteLLM",
+      "category": "Agent Runtime",
+      "kind": "版本",
+      "title": "LiteLLM v1.113.7",
+      "publishedAt": "2026-12-18T04:55:30.000Z",
+      "url": "https://github.com/BerriAI/litellm/releases/tag/v1.113.7"
+    },
+    {
+      "id": "788f6100559cfe506e46",
+      "sourceId": "openai-agents-js",
+      "source": "OpenAI Agents JS",
+      "category": "智能体",
+      "kind": "版本",
+      "title": "OpenAI Agents JS 0.24.0",
+      "publishedAt": "2026-12-18T04:13:19.000Z",
+      "url": "https://github.com/openai/openai-agents-js/releases/tag/%40openai/agents%400.24.0"
+    },
+    {
+      "id": "8bd4a0306b4ef273f225",
+      "sourceId": "litellm",
+      "source": "LiteLLM",
+      "category": "Agent Runtime",
+      "kind": "版本",
+      "title": "LiteLLM v1.112.9",
+      "publishedAt": "2026-12-18T03:45:19.000Z",
+      "url": "https://github.com/BerriAI/litellm/releases/tag/v1.112.9"
+    },
+    {
+      "id": "6c2b38710f10b2481957",
+      "sourceId": "openhands",
+      "source": "OpenHands",
+      "category": "智能体",
+      "kind": "版本",
+      "title": "OpenHands v1.55.0",
+      "publishedAt": "2026-12-18T02:51:49.000Z",
+      "url": "https://github.com/OpenHands/OpenHands/releases/tag/v1.55.0"
+    },
+    {
+      "id": "bd47ab12df9410402ddb",
+      "sourceId": "litellm",
+      "source": "LiteLLM",
+      "category": "Agent Runtime",
+      "kind": "版本",
+      "title": "LiteLLM v1.108.33",
+      "publishedAt": "2026-12-18T02:45:43.000Z",
+      "url": "https://github.com/BerriAI/litellm/releases/tag/v1.108.33"
+    },
+    {
+      "id": "04f365e3534c7676b173",
+      "sourceId": "google-adk",
+      "source": "Google ADK",
+      "category": "智能体",
+      "kind": "版本",
+      "title": "Google ADK v1.40.0",
+      "publishedAt": "2026-12-18T01:52:40.000Z",
+      "url": "https://github.com/google/adk-python/releases/tag/v1.40.0"
+    },
+    {
+      "id": "f7984861a185681ca2f3",
+      "sourceId": "github-changelog",
+      "source": "GitHub Changelog",
+      "category": "开发工具",
+      "kind": "文章",
+      "title": "Corrected VS Code agent counts in Copilot usage metrics",
+      "publishedAt": "2026-12-18T00:58:37.000Z",
+      "url": "https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics/"
+    },
+    {
+      "id": "757af6d81012d1a5f3bc",
+      "sourceId": "github-changelog",
+      "source": "GitHub Changelog",
+      "category": "开发工具",
+      "kind": "文章",
+      "title": "GitHub Copilot app versions now available in the usage metrics API",
+      "publishedAt": "2026-12-18T00:46:43.000Z",
+      "url": "https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga/"
+    },
+    {
+      "id": "68e0b372d64b2372368b",
+      "sourceId": "playwright",
+      "source": "Playwright",
+      "category": "Computer Use",
+      "kind": "版本",
+      "title": "Playwright v1.66.1",
+      "publishedAt": "2026-12-18T00:10:29.000Z",
+      "url": "https://github.com/microsoft/playwright/releases/tag/v1.66.1"
+    },
+    {
+      "id": "243a47d677a9c70324d3",
+      "sourceId": "mcp-registry",
+      "source": "MCP Registry",
+      "category": "Agent Runtime",
+      "kind": "版本",
+      "title": "MCP Registry v1.8.36",
+      "publishedAt": "2026-12-17T23:32:27.000Z",
+      "url": "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.36"
+    },
+    {
+      "id": "73b9757c020bb8de9226",
+      "sourceId": "playwright-mcp",
+      "source": "Playwright MCP",
+      "category": "Computer Use",
+      "kind": "版本",
+      "title": "Playwright MCP v0.0.88",
+      "publishedAt": "2026-12-17T23:28:40.000Z",
+      "url": "https://github.com/microsoft/playwright-mcp/releases/tag/v0.0.88"
+    },
+    {
+      "id": "e329d83fa782d5c29906",
+      "sourceId": "google-adk",
+      "source": "Google ADK",
+      "category": "智能体",
+      "kind": "版本",
+      "title": "Google ADK v2.17.1",
+      "publishedAt": "2026-12-17T23:22:02.000Z",
+      "url": "https://github.com/google/adk-python/releases/tag/v2.17.1"
+    },
+    {
+      "id": "6030e80eb0d04a717bc0",
+      "sourceId": "mastra",
+      "source": "Mastra",
+      "category": "Agent Runtime",
+      "kind": "版本",
+      "title": "Mastra 1.90.0",
+      "publishedAt": "2026-12-17T23:00:04.000Z",
+      "url": "https://github.com/mastra-ai/mastra/releases/tag/%40mastra/core%401.90.0"
+    },
+    {
+      "id": "f5256055691563a9b26a",
+      "sourceId": "vercel-ai-sdk",
+      "source": "Vercel AI SDK",
+      "category": "Agent Runtime",
+      "kind": "版本",
+      "title": "Vercel AI SDK 7.1.14",
+      "publishedAt": "2026-12-17T22:59:03.000Z",
+      "url": "https://github.com/vercel/ai/releases/tag/ai%407.1.14"
+    },
+    {
+      "id": "fdbc306787800d204839",
+      "sourceId": "openai-codex",
+      "source": "OpenAI Codex",
+      "category": "开发工具",
+      "kind": "版本",
+      "title": "OpenAI Codex 0.179.0",
+      "publishedAt": "2026-12-17T22:51:58.000Z",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0"
+    },
+    {
+      "id": "7cb27b04c35bff2b2d3e",
+      "sourceId": "langfuse",
+      "source": "Langfuse",
+      "category": "评测",
+      "kind": "版本",
+      "title": "Langfuse v4.101.0",
+      "publishedAt": "2026-12-17T22:32:18.000Z",
+      "url": "https://github.com/langfuse/langfuse/releases/tag/v4.101.0"
+    },
+    {
+      "id": "5537dc015911f3698f4f",
+      "sourceId": "github-changelog",
+      "source": "GitHub Changelog",
+      "category": "开发工具",
+      "kind": "文章",
+      "title": "List GitHub Code Quality findings with the GitHub MCP server",
+      "publishedAt": "2026-12-17T21:38:38.000Z",
+      "url": "https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server/"
+    },
+    {
+      "id": "c0a440e2e5c545e6ad5f",
+      "sourceId": "mcp-registry",
+      "source": "MCP Registry",
+      "category": "Agent Runtime",
+      "kind": "版本",
+      "title": "MCP Registry v1.8.35",
+      "publishedAt": "2026-12-17T21:01:10.000Z",
+      "url": "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.35"
+    },
+    {
+      "id": "194431d4be334df07663",
+      "sourceId": "gemini-cli",
+      "source": "Gemini CLI",
+      "category": "开发工具",
+      "kind": "版本",
+      "title": "Gemini CLI v0.74.1",
+      "publishedAt": "2026-12-17T20:49:21.000Z",
+      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.1"
+    },
+    {
+      "id": "ff7a1c75cdc29f124790",
+      "sourceId": "opencode",
+      "source": "OpenCode",
+      "category": "开发工具",
+      "kind": "版本",
+      "title": "OpenCode v2.6.3",
+      "publishedAt": "2026-12-17T20:43:56.000Z",
+      "url": "https://github.com/anomalyco/opencode/releases/tag/v2.6.3"
+    },
+    {
+      "id": "8e4129db46cc25754257",
+      "sourceId": "livekit-agents",
+      "source": "LiveKit Agents",
+      "category": "Agent Runtime",
+      "kind": "版本",
+      "title": "LiveKit Agents 1.9.5",
+      "publishedAt": "2026-12-17T20:00:54.000Z",
+      "url": "https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.5"
+    },
+    {
+      "id": "f9241f1575b4185d3d79",
+      "sourceId": "claude-agent-sdk",
+      "source": "Claude Agent SDK",
+      "category": "智能体",
+      "kind": "版本",
+      "title": "Claude Agent SDK v0.2.199",
+      "publishedAt": "2026-12-17T19:27:35.000Z",
+      "url": "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.199"
+    },
+    {
+      "id": "26040c66e29ca444920f",
+      "sourceId": "hugging-face",
+      "source": "Hugging Face Blog",
+      "category": "研究与模型",
+      "kind": "文章",
+      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "publishedAt": "2026-12-17T19:24:18.000Z",
+      "url": "https://huggingface.co/blog/allenai/molmo3-vllm"
+    },
+    {
+      "id": "d74c0cfa1117f41e896c",
+      "sourceId": "mcp-typescript",
+      "source": "MCP TypeScript SDK",
+      "category": "Agent Runtime",
+      "kind": "版本",
+      "title": "MCP TypeScript SDK v2.6.0",
+      "publishedAt": "2026-12-17T19:00:23.000Z",
+      "url": "https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/v2.6.0"
+    },
+    {
+      "id": "66ad85c8618b0425e403",
+      "sourceId": "vercel-ai-sdk",
+      "source": "Vercel AI SDK",
+      "category": "Agent Runtime",
+      "kind": "版本",
+      "title": "Vercel AI SDK 7.1.13",
+      "publishedAt": "2026-12-17T18:55:51.000Z",
+      "url": "https://github.com/vercel/ai/releases/tag/ai%407.1.13"
+    },
+    {
+      "id": "8e7b1ebc00f5ca211f74",
+      "sourceId": "claude-code",
+      "source": "Claude Code",
+      "category": "开发工具",
+      "kind": "版本",
+      "title": "Claude Code v2.1.352",
+      "publishedAt": "2026-12-17T18:35:15.000Z",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.352"
+    },
+    {
+      "id": "ef0dba3a34ecb2cac4c7",
+      "sourceId": "mcp-typescript",
+      "source": "MCP TypeScript SDK",
+      "category": "Agent Runtime",
+      "kind": "版本",
+      "title": "MCP TypeScript SDK 1.32.3",
+      "publishedAt": "2026-12-17T18:34:23.000Z",
+      "url": "https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/1.32.3"
+    },
+    {
+      "id": "ade48ebb69fa834db598",
+      "sourceId": "vercel-ai-sdk",
+      "source": "Vercel AI SDK",
+      "category": "Agent Runtime",
+      "kind": "版本",
+      "title": "Vercel AI SDK 7.1.12",
+      "publishedAt": "2026-12-17T18:23:55.000Z",
+      "url": "https://github.com/vercel/ai/releases/tag/ai%407.1.12"
+    },
+    {
+      "id": "fe57f870fc73d2aacfba",
+      "sourceId": "vercel-ai-sdk",
+      "source": "Vercel AI SDK",
+      "category": "Agent Runtime",
+      "kind": "版本",
+      "title": "Vercel AI SDK 5.0.301",
+      "publishedAt": "2026-12-17T18:23:18.000Z",
+      "url": "https://github.com/vercel/ai/releases/tag/ai%405.0.301"
+    },
+    {
+      "id": "ebae9ebef77520443725",
+      "sourceId": "vercel-ai-sdk",
+      "source": "Vercel AI SDK",
+      "category": "Agent Runtime",
+      "kind": "版本",
+      "title": "Vercel AI SDK 6.0.350",
+      "publishedAt": "2026-12-17T18:22:09.000Z",
+      "url": "https://github.com/vercel/ai/releases/tag/ai%406.0.350"
+    },
+    {
+      "id": "88fd591cb5081912e876",
+      "sourceId": "goose",
+      "source": "Goose",
+      "category": "智能体",
+      "kind": "版本",
+      "title": "Goose v1.64.0",
+      "publishedAt": "2026-12-17T17:58:54.000Z",
+      "url": "https://github.com/aaif-goose/goose/releases/tag/v1.64.0"
+    },
+    {
+      "id": "ee706ac258555a120e84",
+      "sourceId": "hugging-face",
+      "source": "Hugging Face Blog",
+      "category": "研究与模型",
+      "kind": "文章",
+      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "publishedAt": "2026-12-17T17:52:43.000Z",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2"
+    },
+    {
+      "id": "686148d1a2bb2ea2f35e",
+      "sourceId": "mlflow",
+      "source": "MLflow",
+      "category": "评测",
+      "kind": "版本",
+      "title": "MLflow v3.18.2",
+      "publishedAt": "2026-12-17T17:52:35.000Z",
+      "url": "https://github.com/mlflow/mlflow/releases/tag/v3.18.2"
+    },
+    {
+      "id": "f4c4a9a78fcbc3948a13",
+      "sourceId": "github-changelog",
+      "source": "GitHub Changelog",
+      "category": "开发工具",
+      "kind": "文章",
+      "title": "Customize GitHub Copilot in the cloud with dotfiles",
+      "publishedAt": "2026-12-17T17:45:23.000Z",
+      "url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles/"
+    },
+    {
+      "id": "5717e91b5041131c1d5b",
+      "sourceId": "qwen-code",
+      "source": "Qwen Code",
+      "category": "开发工具",
+      "kind": "版本",
+      "title": "Qwen Code v0.30.6",
+      "publishedAt": "2026-12-17T17:30:16.000Z",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.6"
+    },
+    {
+      "id": "979158d07b12840d7572",
+      "sourceId": "pytorch",
+      "source": "PyTorch",
+      "category": "运行基础",
+      "kind": "版本",
+      "title": "PyTorch v2.16.0",
+      "publishedAt": "2026-12-17T17:10:21.000Z",
+      "url": "https://github.com/pytorch/pytorch/releases/tag/v2.16.0"
+    },
+    {
+      "id": "c55ac896ce09b9587d80",
+      "sourceId": "google-ai",
+      "source": "Google AI",
+      "category": "行业动态",
+      "kind": "文章",
+      "title": "Introducing EmbeddingGemma for Biomedicine",
+      "publishedAt": "2026-12-17T17:00:00.000Z",
+      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/"
+    },
+    {
+      "id": "e5453592470cc1dfb238",
+      "sourceId": "google-ai",
+      "source": "Google AI",
+      "category": "行业动态",
+      "kind": "文章",
+      "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+      "publishedAt": "2026-12-17T17:00:00.000Z",
+      "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/"
+    },
+    {
+      "id": "b716d0ac05395ef1b237",
+      "sourceId": "chrome-devtools-mcp",
+      "source": "Chrome DevTools MCP",
+      "category": "Browser Agent",
+      "kind": "版本",
+      "title": "Chrome DevTools MCP 1.17.0",
+      "publishedAt": "2026-12-17T15:50:49.000Z",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp/releases/tag/chrome-devtools-mcp-v1.17.0"
+    },
+    {
+      "id": "5780ebee5f59eacf55d8",
+      "sourceId": "google-ai",
+      "source": "Google AI",
+      "category": "行业动态",
+      "kind": "文章",
+      "title": "What artists taught us about creative tools in 2026",
+      "publishedAt": "2026-12-17T14:00:00.000Z",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/"
+    },
+    {
+      "id": "e693553e4e783f26a5a5",
+      "sourceId": "opencode",
+      "source": "OpenCode",
+      "category": "开发工具",
+      "kind": "版本",
+      "title": "OpenCode v2.6.1",
+      "publishedAt": "2026-12-17T12:59:06.000Z",
+      "url": "https://github.com/anomalyco/opencode/releases/tag/v2.6.1"
+    },
+    {
+      "id": "4a5e661f2f148ac9bc6a",
+      "sourceId": "langfuse",
+      "source": "Langfuse",
+      "category": "评测",
+      "kind": "版本",
+      "title": "Langfuse v4.100.0",
+      "publishedAt": "2026-12-17T12:56:57.000Z",
+      "url": "https://github.com/langfuse/langfuse/releases/tag/v4.100.0"
+    },
+    {
+      "id": "f8c93609e2082ba519ec",
+      "sourceId": "puppeteer",
+      "source": "Puppeteer",
+      "category": "Computer Use",
+      "kind": "版本",
+      "title": "Puppeteer 26.3.0",
+      "publishedAt": "2026-12-17T10:26:36.000Z",
+      "url": "https://github.com/puppeteer/puppeteer/releases/tag/puppeteer-v26.3.0"
+    },
+    {
+      "id": "b861aab3bf10a6de7549",
+      "sourceId": "opencode",
+      "source": "OpenCode",
+      "category": "开发工具",
+      "kind": "版本",
+      "title": "OpenCode v2.6.0",
+      "publishedAt": "2026-12-17T08:44:52.000Z",
+      "url": "https://github.com/anomalyco/opencode/releases/tag/v2.6.0"
+    },
+    {
+      "id": "c2949a9611d4481009a6",
+      "sourceId": "hf-baai",
+      "source": "BAAI Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "Tac-vla",
+      "publishedAt": "2026-12-17T07:46:00.000Z",
+      "url": "https://huggingface.co/BAAI/Tac-vla"
+    },
+    {
       "id": "82b871606899941746ee",
       "sourceId": "vercel-ai-sdk",
       "source": "Vercel AI SDK",
@@ -402,6 +1192,36 @@
       "url": "https://github.com/google/adk-python/releases/tag/v2.17.0"
     },
     {
+      "id": "995fb32450b59999efcb",
+      "sourceId": "hugging-face",
+      "source": "Hugging Face Blog",
+      "category": "研究与模型",
+      "kind": "文章",
+      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+      "publishedAt": "2026-12-17T00:00:00.000Z",
+      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem"
+    },
+    {
+      "id": "41ca1e71c1d1023b9e2c",
+      "sourceId": "hugging-face",
+      "source": "Hugging Face Blog",
+      "category": "研究与模型",
+      "kind": "文章",
+      "title": "SmolSwarm: learning to collaborate through self-distillation",
+      "publishedAt": "2026-12-17T00:00:00.000Z",
+      "url": "https://huggingface.co/blog/smolswarm"
+    },
+    {
+      "id": "a9e79e8ade0e86345d99",
+      "sourceId": "openai-news",
+      "source": "OpenAI News",
+      "category": "行业动态",
+      "kind": "文章",
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "publishedAt": "2026-12-17T00:00:00.000Z",
+      "url": "https://openai.com/business/customer-stories/perfectted"
+    },
+    {
       "id": "7b932990deac0b65c0b2",
       "sourceId": "claude-agent-sdk",
       "source": "Claude Agent SDK",
@@ -622,6 +1442,26 @@
       "url": "https://github.com/UKGovernmentBEIS/inspect_ai/releases/tag/0.3.298"
     },
     {
+      "id": "ecfe77bc504013b98a20",
+      "sourceId": "mistral-models",
+      "source": "Mistral Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "NemoChonk-Nano-95B-A7B-Preview",
+      "publishedAt": "2026-12-16T13:29:19.000Z",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
+    },
+    {
+      "id": "85d0a198e9daa68c6c4f",
+      "sourceId": "mistral-models",
+      "source": "Mistral Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "NemoChonk-Flash-422B-A24B-Preview",
+      "publishedAt": "2026-12-16T13:27:53.000Z",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview"
+    },
+    {
       "id": "b274f631b75044d1dbb7",
       "sourceId": "hugging-face",
       "source": "Hugging Face Blog",
@@ -640,6 +1480,36 @@
       "title": "Weekly scheduled AI scans for repositories",
       "publishedAt": "2026-12-16T11:50:25.000Z",
       "url": "https://blog.github.com/changelog/2026-12-16-code-scanning-automatic-triggers-for-full-repo-ai-scans-public-preview/"
+    },
+    {
+      "id": "bbaaf71e7df13e7c365a",
+      "sourceId": "hf-google",
+      "source": "Google Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "gmr-v4",
+      "publishedAt": "2026-12-16T11:04:45.000Z",
+      "url": "https://huggingface.co/google/gmr-v4"
+    },
+    {
+      "id": "f098c77e554666596998",
+      "sourceId": "hf-google",
+      "source": "Google Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "glr-v4",
+      "publishedAt": "2026-12-16T11:03:05.000Z",
+      "url": "https://huggingface.co/google/glr-v4"
+    },
+    {
+      "id": "4eb52722b71ef470c123",
+      "sourceId": "hf-google",
+      "source": "Google Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "gnm-expression-mapper-v4",
+      "publishedAt": "2026-12-16T11:01:30.000Z",
+      "url": "https://huggingface.co/google/gnm-expression-mapper-v4"
     },
     {
       "id": "433c98ec3607eab3d4b3",
@@ -1170,6 +2040,16 @@
       "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
       "publishedAt": "2026-12-15T15:47:52.000Z",
       "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm"
+    },
+    {
+      "id": "d48483a7d8d627577244",
+      "sourceId": "hf-google",
+      "source": "Google Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "gnm-v4",
+      "publishedAt": "2026-12-15T15:45:16.000Z",
+      "url": "https://huggingface.co/google/gnm-v4"
     },
     {
       "id": "02fd53cd50909177d984",
@@ -1800,6 +2680,16 @@
       "title": "Claude Code v2.1.347",
       "publishedAt": "2026-12-14T19:55:28.000Z",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347"
+    },
+    {
+      "id": "a71d32f50306ca87464e",
+      "sourceId": "hf-ibm-granite",
+      "source": "IBM Granite Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "granite-switch-4.2-preview",
+      "publishedAt": "2026-12-14T17:45:28.000Z",
+      "url": "https://huggingface.co/ibm-granite/granite-switch-4.2-preview"
     },
     {
       "id": "a70ebebad4f48ceb6c7e",
@@ -7020,66 +7910,6 @@
       "title": "MiniMax-H3-Image",
       "publishedAt": "2026-11-03T06:34:36.000Z",
       "url": "https://huggingface.co/MiniMaxAI/MiniMax-H3-Image"
-    },
-    {
-      "id": "63945bc794809749828f",
-      "sourceId": "hugging-face",
-      "source": "Hugging Face Blog",
-      "category": "研究与模型",
-      "kind": "文章",
-      "title": "CWE-bench v2: More coverage, quality, and transparency",
-      "publishedAt": "2026-11-03T00:00:00.000Z",
-      "url": "https://huggingface.co/blog/cwe-bench"
-    },
-    {
-      "id": "a6f54d325d31634f8916",
-      "sourceId": "hugging-face",
-      "source": "Hugging Face Blog",
-      "category": "研究与模型",
-      "kind": "文章",
-      "title": "Transformers Model Integration Contracts",
-      "publishedAt": "2026-11-03T00:00:00.000Z",
-      "url": "https://huggingface.co/blog/transformers-mic"
-    },
-    {
-      "id": "383355db37c4680a3a43",
-      "sourceId": "sglang",
-      "source": "SGLang",
-      "category": "运行基础",
-      "kind": "版本",
-      "title": "SGLang v0.5.23",
-      "publishedAt": "2026-11-02T22:14:10.000Z",
-      "url": "https://github.com/sgl-project/sglang/releases/tag/v0.5.23"
-    },
-    {
-      "id": "53d05e962bad3f7720de",
-      "sourceId": "triton-server",
-      "source": "Triton Inference Server",
-      "category": "运行基础",
-      "kind": "版本",
-      "title": "Triton Inference Server v2.74.0",
-      "publishedAt": "2026-11-02T17:26:31.000Z",
-      "url": "https://github.com/triton-inference-server/server/releases/tag/v2.74.0"
-    },
-    {
-      "id": "b21e69ff21626d9263ea",
-      "sourceId": "hf-sentence-transformers",
-      "source": "Sentence Transformers Models",
-      "category": "研究与模型",
-      "kind": "模型仓库",
-      "title": "merged-mpnet-base",
-      "publishedAt": "2026-11-02T15:52:44.000Z",
-      "url": "https://huggingface.co/sentence-transformers/merged-mpnet-base"
-    },
-    {
-      "id": "5a014341bc3fc0f1d8b6",
-      "sourceId": "openai-news",
-      "source": "OpenAI News",
-      "category": "行业动态",
-      "kind": "文章",
-      "title": "LifeVal",
-      "publishedAt": "2026-11-02T09:00:00.000Z",
-      "url": "https://openai.com/index/lifeval"
     }
   ]
 }
