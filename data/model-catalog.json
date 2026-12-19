@@ -2,6 +2,196 @@
   "schemaVersion": 1,
   "items": [
     {
+      "id": "b267d9ca68181f42521b",
+      "sourceId": "hf-jinaai",
+      "source": "Jina AI Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "jina-embeddings-v5.1-omni-nano-retrieval-mlx",
+      "publishedAt": "2026-12-18T18:16:56.000Z",
+      "url": "https://huggingface.co/jinaai/jina-embeddings-v5.1-omni-nano-retrieval-mlx"
+    },
+    {
+      "id": "edc57b5e13dfea69ac55",
+      "sourceId": "hf-jinaai",
+      "source": "Jina AI Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "jina-embeddings-v5.1-omni-small-text-matching-GGUF",
+      "publishedAt": "2026-12-18T18:16:56.000Z",
+      "url": "https://huggingface.co/jinaai/jina-embeddings-v5.1-omni-small-text-matching-GGUF"
+    },
+    {
+      "id": "66026b01aaccc61c5845",
+      "sourceId": "hf-jinaai",
+      "source": "Jina AI Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "jina-embeddings-v5.1-omni-small-clustering-GGUF",
+      "publishedAt": "2026-12-18T18:16:51.000Z",
+      "url": "https://huggingface.co/jinaai/jina-embeddings-v5.1-omni-small-clustering-GGUF"
+    },
+    {
+      "id": "5acd5a40ebda9ce12901",
+      "sourceId": "hf-jinaai",
+      "source": "Jina AI Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "jina-embeddings-v5.1-omni-small-classification-GGUF",
+      "publishedAt": "2026-12-18T18:16:49.000Z",
+      "url": "https://huggingface.co/jinaai/jina-embeddings-v5.1-omni-small-classification-GGUF"
+    },
+    {
+      "id": "e5d155036445f1675932",
+      "sourceId": "hf-jinaai",
+      "source": "Jina AI Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "jina-embeddings-v5.1-omni-small-retrieval-GGUF",
+      "publishedAt": "2026-12-18T18:16:47.000Z",
+      "url": "https://huggingface.co/jinaai/jina-embeddings-v5.1-omni-small-retrieval-GGUF"
+    },
+    {
+      "id": "8b3231c38da002ee53d2",
+      "sourceId": "hf-jinaai",
+      "source": "Jina AI Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "jina-embeddings-v5.1-omni-nano-text-matching-GGUF",
+      "publishedAt": "2026-12-18T18:16:45.000Z",
+      "url": "https://huggingface.co/jinaai/jina-embeddings-v5.1-omni-nano-text-matching-GGUF"
+    },
+    {
+      "id": "9d74958d1f7ad55c3a75",
+      "sourceId": "hf-jinaai",
+      "source": "Jina AI Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "jina-embeddings-v5.1-omni-nano-clustering-GGUF",
+      "publishedAt": "2026-12-18T18:16:43.000Z",
+      "url": "https://huggingface.co/jinaai/jina-embeddings-v5.1-omni-nano-clustering-GGUF"
+    },
+    {
+      "id": "dc3c2141664c82b1c751",
+      "sourceId": "hf-jinaai",
+      "source": "Jina AI Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "jina-embeddings-v5.1-omni-nano-classification-GGUF",
+      "publishedAt": "2026-12-18T18:16:41.000Z",
+      "url": "https://huggingface.co/jinaai/jina-embeddings-v5.1-omni-nano-classification-GGUF"
+    },
+    {
+      "id": "40ba3d432394b43e94ca",
+      "sourceId": "hf-jinaai",
+      "source": "Jina AI Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "jina-embeddings-v5.1-omni-nano-retrieval-GGUF",
+      "publishedAt": "2026-12-18T18:16:39.000Z",
+      "url": "https://huggingface.co/jinaai/jina-embeddings-v5.1-omni-nano-retrieval-GGUF"
+    },
+    {
+      "id": "d4c7e218c191d9d260cf",
+      "sourceId": "hf-jinaai",
+      "source": "Jina AI Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "jina-embeddings-v5.1-omni-small-text-matching-mlx",
+      "publishedAt": "2026-12-18T18:16:37.000Z",
+      "url": "https://huggingface.co/jinaai/jina-embeddings-v5.1-omni-small-text-matching-mlx"
+    },
+    {
+      "id": "2c75875af2c0f6e6636d",
+      "sourceId": "hf-jinaai",
+      "source": "Jina AI Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "jina-embeddings-v5.1-omni-small-clustering-mlx",
+      "publishedAt": "2026-12-18T18:16:35.000Z",
+      "url": "https://huggingface.co/jinaai/jina-embeddings-v5.1-omni-small-clustering-mlx"
+    },
+    {
+      "id": "3af0faeee4bb51143fb2",
+      "sourceId": "hf-jinaai",
+      "source": "Jina AI Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "jina-embeddings-v5.1-omni-small-classification-mlx",
+      "publishedAt": "2026-12-18T18:16:33.000Z",
+      "url": "https://huggingface.co/jinaai/jina-embeddings-v5.1-omni-small-classification-mlx"
+    },
+    {
+      "id": "b857ba4de4b4f0d0b45e",
+      "sourceId": "hf-jinaai",
+      "source": "Jina AI Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "jina-embeddings-v5.1-omni-small-retrieval-mlx",
+      "publishedAt": "2026-12-18T18:16:31.000Z",
+      "url": "https://huggingface.co/jinaai/jina-embeddings-v5.1-omni-small-retrieval-mlx"
+    },
+    {
+      "id": "451a868d14b962feab74",
+      "sourceId": "hf-jinaai",
+      "source": "Jina AI Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "jina-embeddings-v5.1-omni-nano-text-matching-mlx",
+      "publishedAt": "2026-12-18T18:16:29.000Z",
+      "url": "https://huggingface.co/jinaai/jina-embeddings-v5.1-omni-nano-text-matching-mlx"
+    },
+    {
+      "id": "94032586196adca08ed1",
+      "sourceId": "hf-jinaai",
+      "source": "Jina AI Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "jina-embeddings-v5.1-omni-nano-clustering-mlx",
+      "publishedAt": "2026-12-18T18:16:27.000Z",
+      "url": "https://huggingface.co/jinaai/jina-embeddings-v5.1-omni-nano-clustering-mlx"
+    },
+    {
+      "id": "96aabc3592da39e5ba74",
+      "sourceId": "hf-baai",
+      "source": "BAAI Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "Innata-0-Hand",
+      "publishedAt": "2026-12-18T10:33:38.000Z",
+      "url": "https://huggingface.co/BAAI/Innata-0-Hand"
+    },
+    {
+      "id": "28ae8fee79717ec93010",
+      "sourceId": "hf-nvidia",
+      "source": "NVIDIA Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "Nemotron-Labs-Cascade-3-30B-A3B",
+      "publishedAt": "2026-12-18T05:31:50.000Z",
+      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B"
+    },
+    {
+      "id": "d8ce84b33dc4989b208a",
+      "sourceId": "hf-primeintellect",
+      "source": "Prime Intellect Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "INTELLECT-4",
+      "publishedAt": "2026-12-18T04:49:23.000Z",
+      "url": "https://huggingface.co/PrimeIntellect/INTELLECT-4"
+    },
+    {
+      "id": "e78a97558934b2b29e3c",
+      "sourceId": "hf-tencent",
+      "source": "Tencent Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "Qwen4-35B-A3B-DSpine2-b8",
+      "publishedAt": "2026-12-17T11:44:28.000Z",
+      "url": "https://huggingface.co/tencent/Qwen4-35B-A3B-DSpine2-b8"
+    },
+    {
       "id": "c2949a9611d4481009a6",
       "sourceId": "hf-baai",
       "source": "BAAI Models",
@@ -80,6 +270,16 @@
       "title": "gnm-v4",
       "publishedAt": "2026-12-15T15:45:16.000Z",
       "url": "https://huggingface.co/google/gnm-v4"
+    },
+    {
+      "id": "4668cd6d97880930e69e",
+      "sourceId": "hf-allenai",
+      "source": "Allen Institute Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "Olmo-Research-Preview-72B-A4B-Base",
+      "publishedAt": "2026-12-15T00:58:46.000Z",
+      "url": "https://huggingface.co/allenai/Olmo-Research-Preview-72B-A4B-Base"
     },
     {
       "id": "566b14ce65430cdfb1cb",

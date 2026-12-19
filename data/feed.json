@@ -2,6 +2,416 @@
   "schemaVersion": 1,
   "items": [
     {
+      "id": "b8da3b4897c7beb6fbb2",
+      "sourceId": "litellm",
+      "source": "LiteLLM",
+      "category": "Agent Runtime",
+      "kind": "版本",
+      "title": "LiteLLM v1.114.2",
+      "publishedAt": "2026-12-19T02:37:14.000Z",
+      "url": "https://github.com/BerriAI/litellm/releases/tag/v1.114.2"
+    },
+    {
+      "id": "4cc8e537cd7e60e04242",
+      "sourceId": "crewai",
+      "source": "CrewAI",
+      "category": "智能体",
+      "kind": "版本",
+      "title": "CrewAI 1.15.54",
+      "publishedAt": "2026-12-19T01:12:48.000Z",
+      "url": "https://github.com/crewAIInc/crewAI/releases/tag/1.15.54"
+    },
+    {
+      "id": "a3cde086b2e038c7d1d5",
+      "sourceId": "phoenix",
+      "source": "Arize Phoenix",
+      "category": "评测",
+      "kind": "版本",
+      "title": "Arize Phoenix 23.2.0",
+      "publishedAt": "2026-12-19T00:26:40.000Z",
+      "url": "https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-v23.2.0"
+    },
+    {
+      "id": "554d5a565e77e031140e",
+      "sourceId": "mcp-registry",
+      "source": "MCP Registry",
+      "category": "Agent Runtime",
+      "kind": "版本",
+      "title": "MCP Registry v1.8.38",
+      "publishedAt": "2026-12-18T23:43:05.000Z",
+      "url": "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.38"
+    },
+    {
+      "id": "5389b2209593009d4108",
+      "sourceId": "mcp-python",
+      "source": "MCP Python SDK",
+      "category": "Agent Runtime",
+      "kind": "版本",
+      "title": "MCP Python SDK v2.4.0",
+      "publishedAt": "2026-12-18T23:33:21.000Z",
+      "url": "https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.4.0"
+    },
+    {
+      "id": "64e711f047d971ae997d",
+      "sourceId": "google-research",
+      "source": "Google Research",
+      "category": "研究与模型",
+      "kind": "文章",
+      "title": "Why Europe’s search data sharing mandate puts users’ privacy at risk",
+      "publishedAt": "2026-12-18T22:05:00.000Z",
+      "url": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/"
+    },
+    {
+      "id": "d112063b7e65fa774caa",
+      "sourceId": "agno",
+      "source": "Agno",
+      "category": "智能体",
+      "kind": "版本",
+      "title": "Agno v3.3.5",
+      "publishedAt": "2026-12-18T22:00:41.000Z",
+      "url": "https://github.com/agno-agi/agno/releases/tag/v3.3.5"
+    },
+    {
+      "id": "df7d0f10d062254597d8",
+      "sourceId": "claude-agent-sdk",
+      "source": "Claude Agent SDK",
+      "category": "智能体",
+      "kind": "版本",
+      "title": "Claude Agent SDK v0.2.200",
+      "publishedAt": "2026-12-18T21:18:44.000Z",
+      "url": "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.200"
+    },
+    {
+      "id": "f410ec00e608e6142997",
+      "sourceId": "vercel-ai-sdk",
+      "source": "Vercel AI SDK",
+      "category": "Agent Runtime",
+      "kind": "版本",
+      "title": "Vercel AI SDK 6.0.351",
+      "publishedAt": "2026-12-18T20:57:47.000Z",
+      "url": "https://github.com/vercel/ai/releases/tag/ai%406.0.351"
+    },
+    {
+      "id": "4c4897cedac81cde56a7",
+      "sourceId": "claude-code",
+      "source": "Claude Code",
+      "category": "开发工具",
+      "kind": "版本",
+      "title": "Claude Code v2.1.353",
+      "publishedAt": "2026-12-18T20:34:55.000Z",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353"
+    },
+    {
+      "id": "4d185f8e4a2bd70a53f4",
+      "sourceId": "openhands",
+      "source": "OpenHands",
+      "category": "智能体",
+      "kind": "版本",
+      "title": "OpenHands v1.57.0",
+      "publishedAt": "2026-12-18T20:34:48.000Z",
+      "url": "https://github.com/OpenHands/OpenHands/releases/tag/v1.57.0"
+    },
+    {
+      "id": "6ddb1c085d5345d1675c",
+      "sourceId": "openhands",
+      "source": "OpenHands",
+      "category": "智能体",
+      "kind": "版本",
+      "title": "OpenHands v1.56.0",
+      "publishedAt": "2026-12-18T19:49:40.000Z",
+      "url": "https://github.com/OpenHands/OpenHands/releases/tag/v1.56.0"
+    },
+    {
+      "id": "465f6d81c59b864d5613",
+      "sourceId": "livekit-agents",
+      "source": "LiveKit Agents",
+      "category": "Agent Runtime",
+      "kind": "版本",
+      "title": "LiveKit Agents 1.9.6",
+      "publishedAt": "2026-12-18T19:41:13.000Z",
+      "url": "https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.6"
+    },
+    {
+      "id": "c42093e44f560e9b4cb9",
+      "sourceId": "google-research",
+      "source": "Google Research",
+      "category": "研究与模型",
+      "kind": "文章",
+      "title": "Mathematical proof discovery with Gemini",
+      "publishedAt": "2026-12-18T19:40:00.000Z",
+      "url": "https://research.google/blog/mathematical-proof-discovery-with-gemini/"
+    },
+    {
+      "id": "81d5c3cae86dbff8be54",
+      "sourceId": "github-changelog",
+      "source": "GitHub Changelog",
+      "category": "开发工具",
+      "kind": "文章",
+      "title": "GitHub Copilot models deprecated on December 18, 2026",
+      "publishedAt": "2026-12-18T19:18:01.000Z",
+      "url": "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/"
+    },
+    {
+      "id": "75074d94d5926bb82951",
+      "sourceId": "github-changelog",
+      "source": "GitHub Changelog",
+      "category": "开发工具",
+      "kind": "文章",
+      "title": "Gemini Helium in GitHub Copilot",
+      "publishedAt": "2026-12-18T18:58:43.000Z",
+      "url": "https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot/"
+    },
+    {
+      "id": "490fcb9b99ee81ef745a",
+      "sourceId": "phoenix",
+      "source": "Arize Phoenix",
+      "category": "评测",
+      "kind": "版本",
+      "title": "Arize Phoenix 23.1.0",
+      "publishedAt": "2026-12-18T18:32:29.000Z",
+      "url": "https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-v23.1.0"
+    },
+    {
+      "id": "b267d9ca68181f42521b",
+      "sourceId": "hf-jinaai",
+      "source": "Jina AI Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "jina-embeddings-v5.1-omni-nano-retrieval-mlx",
+      "publishedAt": "2026-12-18T18:16:56.000Z",
+      "url": "https://huggingface.co/jinaai/jina-embeddings-v5.1-omni-nano-retrieval-mlx"
+    },
+    {
+      "id": "edc57b5e13dfea69ac55",
+      "sourceId": "hf-jinaai",
+      "source": "Jina AI Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "jina-embeddings-v5.1-omni-small-text-matching-GGUF",
+      "publishedAt": "2026-12-18T18:16:56.000Z",
+      "url": "https://huggingface.co/jinaai/jina-embeddings-v5.1-omni-small-text-matching-GGUF"
+    },
+    {
+      "id": "66026b01aaccc61c5845",
+      "sourceId": "hf-jinaai",
+      "source": "Jina AI Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "jina-embeddings-v5.1-omni-small-clustering-GGUF",
+      "publishedAt": "2026-12-18T18:16:51.000Z",
+      "url": "https://huggingface.co/jinaai/jina-embeddings-v5.1-omni-small-clustering-GGUF"
+    },
+    {
+      "id": "5acd5a40ebda9ce12901",
+      "sourceId": "hf-jinaai",
+      "source": "Jina AI Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "jina-embeddings-v5.1-omni-small-classification-GGUF",
+      "publishedAt": "2026-12-18T18:16:49.000Z",
+      "url": "https://huggingface.co/jinaai/jina-embeddings-v5.1-omni-small-classification-GGUF"
+    },
+    {
+      "id": "e5d155036445f1675932",
+      "sourceId": "hf-jinaai",
+      "source": "Jina AI Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "jina-embeddings-v5.1-omni-small-retrieval-GGUF",
+      "publishedAt": "2026-12-18T18:16:47.000Z",
+      "url": "https://huggingface.co/jinaai/jina-embeddings-v5.1-omni-small-retrieval-GGUF"
+    },
+    {
+      "id": "e9ab9595921c2159781d",
+      "sourceId": "crewai",
+      "source": "CrewAI",
+      "category": "智能体",
+      "kind": "版本",
+      "title": "CrewAI 1.15.53",
+      "publishedAt": "2026-12-18T18:13:58.000Z",
+      "url": "https://github.com/crewAIInc/crewAI/releases/tag/1.15.53"
+    },
+    {
+      "id": "2301c18e29b8bba69419",
+      "sourceId": "vercel-ai-sdk",
+      "source": "Vercel AI SDK",
+      "category": "Agent Runtime",
+      "kind": "版本",
+      "title": "Vercel AI SDK 7.1.15",
+      "publishedAt": "2026-12-18T17:38:05.000Z",
+      "url": "https://github.com/vercel/ai/releases/tag/ai%407.1.15"
+    },
+    {
+      "id": "fb12ccf47eab03c6ed1a",
+      "sourceId": "openai-agents",
+      "source": "OpenAI Agents SDK",
+      "category": "智能体",
+      "kind": "版本",
+      "title": "OpenAI Agents SDK v0.28.0",
+      "publishedAt": "2026-12-18T17:02:54.000Z",
+      "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.28.0"
+    },
+    {
+      "id": "8581291c60b6bb203221",
+      "sourceId": "google-research",
+      "source": "Google Research",
+      "category": "研究与模型",
+      "kind": "文章",
+      "title": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer",
+      "publishedAt": "2026-12-18T16:53:57.000Z",
+      "url": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/"
+    },
+    {
+      "id": "337746ef97c24561fa56",
+      "sourceId": "langgraph",
+      "source": "LangGraph",
+      "category": "智能体",
+      "kind": "版本",
+      "title": "LangGraph 1.3.5",
+      "publishedAt": "2026-12-18T16:12:26.000Z",
+      "url": "https://github.com/langchain-ai/langgraph/releases/tag/1.3.5"
+    },
+    {
+      "id": "5deaeedc4f145dbf66cd",
+      "sourceId": "google-ai",
+      "source": "Google AI",
+      "category": "行业动态",
+      "kind": "文章",
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "publishedAt": "2026-12-18T16:00:00.000Z",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/"
+    },
+    {
+      "id": "bf86bb83716b39acef3f",
+      "sourceId": "agent-framework",
+      "source": "Microsoft Agent Framework",
+      "category": "智能体",
+      "kind": "版本",
+      "title": "Microsoft Agent Framework 1.29.0",
+      "publishedAt": "2026-12-18T15:29:55.000Z",
+      "url": "https://github.com/microsoft/agent-framework/releases/tag/python-1.29.0"
+    },
+    {
+      "id": "35182766d781e081e821",
+      "sourceId": "github-changelog",
+      "source": "GitHub Changelog",
+      "category": "开发工具",
+      "kind": "文章",
+      "title": "AI Scan adds alerts for weak and classical cryptography",
+      "publishedAt": "2026-12-18T13:37:18.000Z",
+      "url": "https://blog.github.com/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ/"
+    },
+    {
+      "id": "7ff01e4a273d7e4bbcd4",
+      "sourceId": "github-changelog",
+      "source": "GitHub Changelog",
+      "category": "开发工具",
+      "kind": "文章",
+      "title": "Separate policy for Copilot in GitHub Mobile",
+      "publishedAt": "2026-12-18T13:32:36.000Z",
+      "url": "https://blog.github.com/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga/"
+    },
+    {
+      "id": "20a7f293ecd182b604a3",
+      "sourceId": "mcp-registry",
+      "source": "MCP Registry",
+      "category": "Agent Runtime",
+      "kind": "版本",
+      "title": "MCP Registry v1.8.37",
+      "publishedAt": "2026-12-18T13:10:46.000Z",
+      "url": "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.37"
+    },
+    {
+      "id": "3da2593ccd96c0d01a1b",
+      "sourceId": "opencode",
+      "source": "OpenCode",
+      "category": "开发工具",
+      "kind": "版本",
+      "title": "OpenCode v2.6.4",
+      "publishedAt": "2026-12-18T11:30:33.000Z",
+      "url": "https://github.com/anomalyco/opencode/releases/tag/v2.6.4"
+    },
+    {
+      "id": "88f5bfc0a828ea1a25fb",
+      "sourceId": "openai-news",
+      "source": "OpenAI News",
+      "category": "行业动态",
+      "kind": "文章",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "publishedAt": "2026-12-18T11:30:00.000Z",
+      "url": "https://openai.com/index/human-oversight-of-ai-research"
+    },
+    {
+      "id": "17bb99a2626850c9cc5b",
+      "sourceId": "browserless",
+      "source": "Browserless",
+      "category": "Browser Agent",
+      "kind": "版本",
+      "title": "Browserless v2.66.1",
+      "publishedAt": "2026-12-18T11:21:00.000Z",
+      "url": "https://github.com/browserless/browserless/releases/tag/v2.66.1"
+    },
+    {
+      "id": "f37126781a7b2cf9a52f",
+      "sourceId": "mastra",
+      "source": "Mastra",
+      "category": "Agent Runtime",
+      "kind": "版本",
+      "title": "Mastra 1.91.0",
+      "publishedAt": "2026-12-18T11:00:05.000Z",
+      "url": "https://github.com/mastra-ai/mastra/releases/tag/%40mastra/core%401.91.0"
+    },
+    {
+      "id": "96aabc3592da39e5ba74",
+      "sourceId": "hf-baai",
+      "source": "BAAI Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "Innata-0-Hand",
+      "publishedAt": "2026-12-18T10:33:38.000Z",
+      "url": "https://huggingface.co/BAAI/Innata-0-Hand"
+    },
+    {
+      "id": "88243b2551bd3a7bd598",
+      "sourceId": "openai-news",
+      "source": "OpenAI News",
+      "category": "行业动态",
+      "kind": "文章",
+      "title": "How we built Intelligent UI in ChatGPT",
+      "publishedAt": "2026-12-18T08:00:00.000Z",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui"
+    },
+    {
+      "id": "59a3bc9939b05d6be576",
+      "sourceId": "openai-news",
+      "source": "OpenAI News",
+      "category": "行业动态",
+      "kind": "文章",
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "publishedAt": "2026-12-18T08:00:00.000Z",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2"
+    },
+    {
+      "id": "820179cedc73c6960c32",
+      "sourceId": "mcp-servers",
+      "source": "MCP Servers",
+      "category": "Agent Runtime",
+      "kind": "版本",
+      "title": "MCP Servers v2.9.0",
+      "publishedAt": "2026-12-18T07:16:33.000Z",
+      "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.9.0"
+    },
+    {
+      "id": "28ae8fee79717ec93010",
+      "sourceId": "hf-nvidia",
+      "source": "NVIDIA Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "Nemotron-Labs-Cascade-3-30B-A3B",
+      "publishedAt": "2026-12-18T05:31:50.000Z",
+      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B"
+    },
+    {
       "id": "48e92efb30c011f28809",
       "sourceId": "litellm",
       "source": "LiteLLM",
@@ -352,6 +762,16 @@
       "url": "https://github.com/BerriAI/litellm/releases/tag/v1.113.7"
     },
     {
+      "id": "d8ce84b33dc4989b208a",
+      "sourceId": "hf-primeintellect",
+      "source": "Prime Intellect Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "INTELLECT-4",
+      "publishedAt": "2026-12-18T04:49:23.000Z",
+      "url": "https://huggingface.co/PrimeIntellect/INTELLECT-4"
+    },
+    {
       "id": "788f6100559cfe506e46",
       "sourceId": "openai-agents-js",
       "source": "OpenAI Agents JS",
@@ -432,6 +852,46 @@
       "url": "https://github.com/microsoft/playwright/releases/tag/v1.66.1"
     },
     {
+      "id": "69748ed582278ac19b50",
+      "sourceId": "hugging-face",
+      "source": "Hugging Face Blog",
+      "category": "研究与模型",
+      "kind": "文章",
+      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "url": "https://huggingface.co/blog/qwen4-harness-adapters"
+    },
+    {
+      "id": "5bd559d3620895a8d14f",
+      "sourceId": "openai-news",
+      "source": "OpenAI News",
+      "category": "行业动态",
+      "kind": "文章",
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors"
+    },
+    {
+      "id": "30bc467cf00aa22895aa",
+      "sourceId": "openai-news",
+      "source": "OpenAI News",
+      "category": "行业动态",
+      "kind": "文章",
+      "title": "From better models to faster inference with Etched",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "url": "https://openai.com/index/faster-inference-with-etched"
+    },
+    {
+      "id": "d6aa18c5f02ff355fee8",
+      "sourceId": "anthropic-news",
+      "source": "Anthropic News",
+      "category": "行业动态",
+      "kind": "文章",
+      "title": "Expanding our safeguards on AI research",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+    },
+    {
       "id": "243a47d677a9c70324d3",
       "sourceId": "mcp-registry",
       "source": "MCP Registry",
@@ -500,6 +960,16 @@
       "title": "Langfuse v4.101.0",
       "publishedAt": "2026-12-17T22:32:18.000Z",
       "url": "https://github.com/langfuse/langfuse/releases/tag/v4.101.0"
+    },
+    {
+      "id": "efb8eae1a318c68d6f5d",
+      "sourceId": "ollama",
+      "source": "Ollama",
+      "category": "运行基础",
+      "kind": "版本",
+      "title": "Ollama v0.40.24",
+      "publishedAt": "2026-12-17T22:05:01.000Z",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.24"
     },
     {
       "id": "5537dc015911f3698f4f",
@@ -762,6 +1232,16 @@
       "url": "https://github.com/langfuse/langfuse/releases/tag/v4.100.0"
     },
     {
+      "id": "e78a97558934b2b29e3c",
+      "sourceId": "hf-tencent",
+      "source": "Tencent Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "Qwen4-35B-A3B-DSpine2-b8",
+      "publishedAt": "2026-12-17T11:44:28.000Z",
+      "url": "https://huggingface.co/tencent/Qwen4-35B-A3B-DSpine2-b8"
+    },
+    {
       "id": "f8c93609e2082ba519ec",
       "sourceId": "puppeteer",
       "source": "Puppeteer",
@@ -780,6 +1260,16 @@
       "title": "OpenCode v2.6.0",
       "publishedAt": "2026-12-17T08:44:52.000Z",
       "url": "https://github.com/anomalyco/opencode/releases/tag/v2.6.0"
+    },
+    {
+      "id": "49224749992a603071ba",
+      "sourceId": "metr",
+      "source": "METR",
+      "category": "评测",
+      "kind": "文章",
+      "title": "Open-Source Agent Evaluation Platform",
+      "publishedAt": "2026-12-17T08:00:00.000Z",
+      "url": "https://metr.org/blog/2026-12-17-hawk/"
     },
     {
       "id": "c2949a9611d4481009a6",
@@ -2570,6 +3060,16 @@
       "title": "LiteLLM v1.112.7",
       "publishedAt": "2026-12-15T03:32:16.000Z",
       "url": "https://github.com/BerriAI/litellm/releases/tag/v1.112.7"
+    },
+    {
+      "id": "4668cd6d97880930e69e",
+      "sourceId": "hf-allenai",
+      "source": "Allen Institute Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "Olmo-Research-Preview-72B-A4B-Base",
+      "publishedAt": "2026-12-15T00:58:46.000Z",
+      "url": "https://huggingface.co/allenai/Olmo-Research-Preview-72B-A4B-Base"
     },
     {
       "id": "1a4883f965b85a124bda",
@@ -4730,6 +5230,16 @@
       "title": "OpenHands v1.51.0",
       "publishedAt": "2026-12-08T14:47:47.000Z",
       "url": "https://github.com/OpenHands/OpenHands/releases/tag/v1.51.0"
+    },
+    {
+      "id": "dc8607cd040230b3eae8",
+      "sourceId": "deepmind-news",
+      "source": "Google DeepMind",
+      "category": "研究与模型",
+      "kind": "文章",
+      "title": "Introducing Gemini Helium",
+      "publishedAt": "2026-12-08T14:20:38.000Z",
+      "url": "https://deepmind.google/blog/introducing-gemini-helium/"
     },
     {
       "id": "bc6025967d0f52e622b2",
@@ -7820,96 +8330,6 @@
       "title": "See the agents, set the terms: New visibility and control for personal agents",
       "publishedAt": "2026-11-04T14:00:00.000Z",
       "url": "https://blog.cloudflare.com/personal-agents-visibility-control/"
-    },
-    {
-      "id": "3fefd054e6f8e473b06a",
-      "sourceId": "claude-agent-sdk",
-      "source": "Claude Agent SDK",
-      "category": "智能体",
-      "kind": "版本",
-      "title": "Claude Agent SDK v0.2.178",
-      "publishedAt": "2026-11-04T00:54:29.000Z",
-      "url": "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.178"
-    },
-    {
-      "id": "981785a01550309d0739",
-      "sourceId": "openai-news",
-      "source": "OpenAI News",
-      "category": "行业动态",
-      "kind": "文章",
-      "title": "DevRev delivers autonomous self-service with GPT-6.1 Sol",
-      "publishedAt": "2026-11-04T00:00:00.000Z",
-      "url": "https://openai.com/index/devrev-enterprise-self-service"
-    },
-    {
-      "id": "da38bc697163569b3434",
-      "sourceId": "deepmind-news",
-      "source": "Google DeepMind",
-      "category": "研究与模型",
-      "kind": "文章",
-      "title": "Agentic cheminformatics with Google Antigravity",
-      "publishedAt": "2026-11-03T17:01:49.000Z",
-      "url": "https://deepmind.google/blog/agentic-cheminformatics-with-google-antigravity/"
-    },
-    {
-      "id": "4d3938441f216409a8f1",
-      "sourceId": "hugging-face",
-      "source": "Hugging Face Blog",
-      "category": "研究与模型",
-      "kind": "文章",
-      "title": "Palette: teaching a small model to build decks in your design language",
-      "publishedAt": "2026-11-03T16:35:36.000Z",
-      "url": "https://huggingface.co/blog/ibm-research/palette-deck-building"
-    },
-    {
-      "id": "55e43bcf2392574765df",
-      "sourceId": "nvidia-ai",
-      "source": "NVIDIA AI",
-      "category": "运行基础",
-      "kind": "文章",
-      "title": "AI Is Changing How Semiconductor Fabs Work — and Engineers Are Moving Faster Because of It",
-      "publishedAt": "2026-11-03T16:00:45.000Z",
-      "url": "https://blogs.nvidia.com/blog/ai-semiconductor-fabs/"
-    },
-    {
-      "id": "0767235d9224c0e27426",
-      "sourceId": "mooncake",
-      "source": "Mooncake",
-      "category": "运行基础",
-      "kind": "版本",
-      "title": "Mooncake v0.3.14",
-      "publishedAt": "2026-11-03T11:15:55.000Z",
-      "url": "https://github.com/kvcache-ai/Mooncake/releases/tag/v0.3.14"
-    },
-    {
-      "id": "fc87a45dcfbf03d41725",
-      "sourceId": "openai-news",
-      "source": "OpenAI News",
-      "category": "行业动态",
-      "kind": "文章",
-      "title": "Heimstaden is changing residential real estate management with AI",
-      "publishedAt": "2026-11-03T08:00:00.000Z",
-      "url": "https://openai.com/index/heimstaden"
-    },
-    {
-      "id": "853e96282fcb2cad76d4",
-      "sourceId": "nvidia-ai",
-      "source": "NVIDIA AI",
-      "category": "运行基础",
-      "kind": "文章",
-      "title": "Cities Worldwide Build and Scale AI Services With NVIDIA Physical and Agentic AI",
-      "publishedAt": "2026-11-03T07:00:12.000Z",
-      "url": "https://blogs.nvidia.com/blog/cities-physical-agentic-ai-applications/"
-    },
-    {
-      "id": "f841d7a6d6b4d1e37e28",
-      "sourceId": "hf-minimaxai",
-      "source": "MiniMax Models",
-      "category": "研究与模型",
-      "kind": "模型仓库",
-      "title": "MiniMax-H3-Image",
-      "publishedAt": "2026-11-03T06:34:36.000Z",
-      "url": "https://huggingface.co/MiniMaxAI/MiniMax-H3-Image"
     }
   ]
 }
