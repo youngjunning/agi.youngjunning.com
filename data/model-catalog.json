@@ -2,6 +2,16 @@
   "schemaVersion": 1,
   "items": [
     {
+      "id": "5d5e5022ab71b701f915",
+      "sourceId": "hf-primeintellect",
+      "source": "Prime Intellect Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "INTELLECT-4-BF16",
+      "publishedAt": "2026-12-19T01:22:38.000Z",
+      "url": "https://huggingface.co/PrimeIntellect/INTELLECT-4-BF16"
+    },
+    {
       "id": "b267d9ca68181f42521b",
       "sourceId": "hf-jinaai",
       "source": "Jina AI Models",
