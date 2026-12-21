@@ -2,6 +2,376 @@
   "schemaVersion": 1,
   "items": [
     {
+      "id": "17d8ecf0411ab95e9d69",
+      "sourceId": "mlflow",
+      "source": "MLflow",
+      "category": "评测",
+      "kind": "版本",
+      "title": "MLflow v3.19.0",
+      "publishedAt": "2026-12-21T05:24:01.000Z",
+      "url": "https://github.com/mlflow/mlflow/releases/tag/v3.19.0"
+    },
+    {
+      "id": "9be2f67f71da1e7853c3",
+      "sourceId": "arxiv-lg",
+      "source": "arXiv cs.LG",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Glassbox for a Black Box: Probing Small LLMs' Internal Signals for Better Verification and Reasoning",
+      "publishedAt": "2026-12-21T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.29452"
+    },
+    {
+      "id": "e8080ec4c74e5406f288",
+      "sourceId": "arxiv-lg",
+      "source": "arXiv cs.LG",
+      "category": "论文",
+      "kind": "论文",
+      "title": "When Earlier Updates Change Later Ones: Interactions Among Stored Targets in Test-Time Training",
+      "publishedAt": "2026-12-21T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.29462"
+    },
+    {
+      "id": "809bf0b5e998d6538fb4",
+      "sourceId": "arxiv-lg",
+      "source": "arXiv cs.LG",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Web2LongTraj: Scaling Long-Horizon Agent Trajectories from Natural Web Corpora for Mid-Training",
+      "publishedAt": "2026-12-21T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.29491"
+    },
+    {
+      "id": "fae973005237a667fa88",
+      "sourceId": "arxiv-lg",
+      "source": "arXiv cs.LG",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Post-training World Models for Control",
+      "publishedAt": "2026-12-21T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.29520"
+    },
+    {
+      "id": "28fa33cc19db1c440841",
+      "sourceId": "arxiv-cl",
+      "source": "arXiv cs.CL",
+      "category": "论文",
+      "kind": "论文",
+      "title": "TriAD: A Tri-Mode Autoregressive-Diffusion Language Model",
+      "publishedAt": "2026-12-21T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.29567"
+    },
+    {
+      "id": "2311bc54b30161ed76ac",
+      "sourceId": "arxiv-cv",
+      "source": "arXiv cs.CV",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Understanding Before Forecasting: Multi-City Urban Dynamics Prediction with Vision-Language Model",
+      "publishedAt": "2026-12-21T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.29577"
+    },
+    {
+      "id": "3fca5272dc696273c2d7",
+      "sourceId": "arxiv-lg",
+      "source": "arXiv cs.LG",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Cannot Forget, Cannot Stop: Rounding to Nearest Stalls the Recurrent State of Hybrid Reasoning Models",
+      "publishedAt": "2026-12-21T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.29580"
+    },
+    {
+      "id": "4db12deb192df48ff583",
+      "sourceId": "arxiv-ai",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Consilient persona induction from observed behaviour for user simulation by language models",
+      "publishedAt": "2026-12-21T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.29581"
+    },
+    {
+      "id": "123309ed1f85c1a53d75",
+      "sourceId": "arxiv-cl",
+      "source": "arXiv cs.CL",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Rethinking Item Response Theory for LLM Evaluation with Item-Marginalized Maximum Likelihood",
+      "publishedAt": "2026-12-21T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.29610"
+    },
+    {
+      "id": "b485a42513ccf15eb19e",
+      "sourceId": "arxiv-lg",
+      "source": "arXiv cs.LG",
+      "category": "论文",
+      "kind": "论文",
+      "title": "GMAtari: An Atari Benchmark With Standardized Interface and Evaluation",
+      "publishedAt": "2026-12-21T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.29626"
+    },
+    {
+      "id": "e6b31fe8b000c0a827db",
+      "sourceId": "arxiv-ai",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "kind": "论文",
+      "title": "NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use",
+      "publishedAt": "2026-12-21T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.29645"
+    },
+    {
+      "id": "ce5d0edeb0c0f19887a7",
+      "sourceId": "arxiv-ai",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "kind": "论文",
+      "title": "From Passive Observation to Natural Conversation with a Multimodal fMRI Foundation Model",
+      "publishedAt": "2026-12-21T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.29697"
+    },
+    {
+      "id": "41a5f2abc8f2e10e6e7b",
+      "sourceId": "arxiv-cv",
+      "source": "arXiv cs.CV",
+      "category": "论文",
+      "kind": "论文",
+      "title": "JEPath: a world model for first-person navigation",
+      "publishedAt": "2026-12-21T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.29746"
+    },
+    {
+      "id": "26867dc18cceb9dcaeb5",
+      "sourceId": "arxiv-ai",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Delta Steering: Can RLVR Math Reasoning Transfer Across Models?",
+      "publishedAt": "2026-12-21T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.29747"
+    },
+    {
+      "id": "f6e20fab98a5a2a4f108",
+      "sourceId": "arxiv-lg",
+      "source": "arXiv cs.LG",
+      "category": "论文",
+      "kind": "论文",
+      "title": "MINT: Online Monitoring of Model Internals During Distributed LLM Training",
+      "publishedAt": "2026-12-21T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.29748"
+    },
+    {
+      "id": "c8a3eb2abf9c9718a1d6",
+      "sourceId": "arxiv-cv",
+      "source": "arXiv cs.CV",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Turn or Move? Vision-Language Models Cannot Tell When the Camera Does Both",
+      "publishedAt": "2026-12-21T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.29751"
+    },
+    {
+      "id": "8af9cbe1af575d7b5e9f",
+      "sourceId": "arxiv-ai",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Probability-Guided Reasoning: A New Elastic Test-Time Reasoning Paradigm",
+      "publishedAt": "2026-12-21T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.29759"
+    },
+    {
+      "id": "d6e6ffcc8c4986572069",
+      "sourceId": "arxiv-ai",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Should the Gate Read the Agent's Explanation? A Pre-Registered Test of Correlated Failure in LLM Action Gates",
+      "publishedAt": "2026-12-21T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.29776"
+    },
+    {
+      "id": "a2941c8b49e033d6f1cf",
+      "sourceId": "arxiv-ai",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Amnesic Orchestration: Multi-Model Agentic Mathematical Discovery on Small Token Budgets",
+      "publishedAt": "2026-12-21T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.29781"
+    },
+    {
+      "id": "f1d0dd48a643806e58eb",
+      "sourceId": "arxiv-ai",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Cut Generation with Large Language Models and Formal Verification",
+      "publishedAt": "2026-12-21T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.29783"
+    },
+    {
+      "id": "fcc47169259cc25d37ed",
+      "sourceId": "arxiv-lg",
+      "source": "arXiv cs.LG",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Teaching a Language Model to Dose Chemotherapy with Reinforcement Learning",
+      "publishedAt": "2026-12-21T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.29817"
+    },
+    {
+      "id": "76cfd5470588ec28f481",
+      "sourceId": "arxiv-cv",
+      "source": "arXiv cs.CV",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Coherent but Wrong: Internal Incoherence and Transcript Reliance in Vision-Language Models",
+      "publishedAt": "2026-12-21T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.29826"
+    },
+    {
+      "id": "fe374b38fa429f7eafd6",
+      "sourceId": "arxiv-cl",
+      "source": "arXiv cs.CL",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Thinking Fast When You Have No Time: Training Reasoning LLMs Under Time Constraints",
+      "publishedAt": "2026-12-21T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.29871"
+    },
+    {
+      "id": "4ff51c351599a9fc26b4",
+      "sourceId": "arxiv-cv",
+      "source": "arXiv cs.CV",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Fair-LoRA: A Unified LoRA Framework for Fairness-Aware Medical Vision-Language Model Fine-Tuning",
+      "publishedAt": "2026-12-21T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.29898"
+    },
+    {
+      "id": "f862f9c71c0ab07a825d",
+      "sourceId": "arxiv-cv",
+      "source": "arXiv cs.CV",
+      "category": "论文",
+      "kind": "论文",
+      "title": "CoWM-Forecast: A Collaborative Occupancy World Model for Dynamic 4D Scene Forecasting",
+      "publishedAt": "2026-12-21T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.29959"
+    },
+    {
+      "id": "f37f160159399f2eec86",
+      "sourceId": "arxiv-cv",
+      "source": "arXiv cs.CV",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Can JPEG Suppress Prompt Backdoors in Medical Vision-Language Classifiers?",
+      "publishedAt": "2026-12-21T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.30024"
+    },
+    {
+      "id": "3b92b46630c54ab3c0b7",
+      "sourceId": "arxiv-cv",
+      "source": "arXiv cs.CV",
+      "category": "论文",
+      "kind": "论文",
+      "title": "I-CVA: Identity-Initialized Cross-View Adaptation for Compact Multimodal Models",
+      "publishedAt": "2026-12-21T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.30038"
+    },
+    {
+      "id": "31e714906413c76555c4",
+      "sourceId": "arxiv-cl",
+      "source": "arXiv cs.CL",
+      "category": "论文",
+      "kind": "论文",
+      "title": "How Well Can LLMs Translate Emergency Warnings? An Evaluation of Translation Quality Using Human Error Annotations",
+      "publishedAt": "2026-12-21T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.30044"
+    },
+    {
+      "id": "1884a9988694b155e37f",
+      "sourceId": "arxiv-cl",
+      "source": "arXiv cs.CL",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Delegated-Authority Underuse in Large Language Models",
+      "publishedAt": "2026-12-21T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.30125"
+    },
+    {
+      "id": "05b1bc949fae2dff4603",
+      "sourceId": "arxiv-cl",
+      "source": "arXiv cs.CL",
+      "category": "论文",
+      "kind": "论文",
+      "title": "DAMG: Difficulty-Aware Model Growth for Efficient Large Language Model Pre-Training",
+      "publishedAt": "2026-12-21T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.30244"
+    },
+    {
+      "id": "86c936aaef0851806cd8",
+      "sourceId": "arxiv-cl",
+      "source": "arXiv cs.CL",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Same Question, Different Fault: Testing Agent Failure Attribution on Matched Traces",
+      "publishedAt": "2026-12-21T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.30344"
+    },
+    {
+      "id": "b45877bef6b6b5427ca6",
+      "sourceId": "arxiv-cl",
+      "source": "arXiv cs.CL",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Ask Less, Ask Right: Evaluating Multi-Turn History Taking in Single- and Multi-Specialty Clinical LLM Agents",
+      "publishedAt": "2026-12-21T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.30413"
+    },
+    {
+      "id": "d63ec56d33756bde59cb",
+      "sourceId": "vercel-ai-sdk",
+      "source": "Vercel AI SDK",
+      "category": "Agent Runtime",
+      "kind": "版本",
+      "title": "Vercel AI SDK 7.1.16",
+      "publishedAt": "2026-12-20T23:38:20.000Z",
+      "url": "https://github.com/vercel/ai/releases/tag/ai%407.1.16"
+    },
+    {
+      "id": "195a3daf8aab41ce2642",
+      "sourceId": "vercel-ai-sdk",
+      "source": "Vercel AI SDK",
+      "category": "Agent Runtime",
+      "kind": "版本",
+      "title": "Vercel AI SDK 5.0.302",
+      "publishedAt": "2026-12-20T23:36:16.000Z",
+      "url": "https://github.com/vercel/ai/releases/tag/ai%405.0.302"
+    },
+    {
+      "id": "7633e2c2ab8e6671e86d",
+      "sourceId": "qwen-code",
+      "source": "Qwen Code",
+      "category": "开发工具",
+      "kind": "版本",
+      "title": "Qwen Code v0.30.9",
+      "publishedAt": "2026-12-20T18:54:24.000Z",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.9"
+    },
+    {
+      "id": "a04236b34899cc787002",
+      "sourceId": "opencode",
+      "source": "OpenCode",
+      "category": "开发工具",
+      "kind": "版本",
+      "title": "OpenCode v2.6.6",
+      "publishedAt": "2026-12-20T07:28:46.000Z",
+      "url": "https://github.com/anomalyco/opencode/releases/tag/v2.6.6"
+    },
+    {
       "id": "7a34d46309fc0d767503",
       "sourceId": "qwen-code",
       "source": "Qwen Code",
@@ -8190,166 +8560,6 @@
       "title": "Cola2",
       "publishedAt": "2026-11-06T06:59:36.000Z",
       "url": "https://huggingface.co/ByteDance-Seed/Cola2"
-    },
-    {
-      "id": "13e4c95dcbaa6d34090e",
-      "sourceId": "hugging-face",
-      "source": "Hugging Face Blog",
-      "category": "研究与模型",
-      "kind": "文章",
-      "title": "Egyptian and Nigerian English join the Open ASR Leaderboard",
-      "publishedAt": "2026-11-06T00:00:00.000Z",
-      "url": "https://huggingface.co/blog/open-asr-leaderboard-liva"
-    },
-    {
-      "id": "5f721228af3682c2417b",
-      "sourceId": "openai-news",
-      "source": "OpenAI News",
-      "category": "行业动态",
-      "kind": "文章",
-      "title": "Measuring how AI agents handle everyday wet-lab science",
-      "publishedAt": "2026-11-06T00:00:00.000Z",
-      "url": "https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science"
-    },
-    {
-      "id": "bbd492caba72ca544b8b",
-      "sourceId": "openai-news",
-      "source": "OpenAI News",
-      "category": "行业动态",
-      "kind": "文章",
-      "title": "Cult.fit builds operational muscle with Codex",
-      "publishedAt": "2026-11-05T20:00:00.000Z",
-      "url": "https://openai.com/index/cultfit-builds-with-codex"
-    },
-    {
-      "id": "5750753d8910b463dac7",
-      "sourceId": "playwright",
-      "source": "Playwright",
-      "category": "Computer Use",
-      "kind": "版本",
-      "title": "Playwright v1.65.0",
-      "publishedAt": "2026-11-05T18:25:45.000Z",
-      "url": "https://github.com/microsoft/playwright/releases/tag/v1.65.0"
-    },
-    {
-      "id": "f09d7876c1e95fcaa2b6",
-      "sourceId": "deepmind-news",
-      "source": "Google DeepMind",
-      "category": "研究与模型",
-      "kind": "文章",
-      "title": "Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips",
-      "publishedAt": "2026-11-05T17:05:16.000Z",
-      "url": "https://deepmind.google/blog/gemini-omni-12-flash-fast-and-cost-effective-with-longer-clips/"
-    },
-    {
-      "id": "7303cf34c367e5457bd8",
-      "sourceId": "cloudflare-ai",
-      "source": "Cloudflare AI",
-      "category": "运行基础",
-      "kind": "文章",
-      "title": "Agents aren’t humans (but they kinda are)",
-      "publishedAt": "2026-11-05T17:03:04.000Z",
-      "url": "https://blog.cloudflare.com/trusted-agent-delegation/"
-    },
-    {
-      "id": "616c68177b707eae60eb",
-      "sourceId": "openai-news",
-      "source": "OpenAI News",
-      "category": "行业动态",
-      "kind": "文章",
-      "title": "Australian universities are creating AI-native graduates",
-      "publishedAt": "2026-11-05T17:00:00.000Z",
-      "url": "https://openai.com/index/australian-universities-ai-native-graduates"
-    },
-    {
-      "id": "6e85f4370dc45c55fcb9",
-      "sourceId": "google-research",
-      "source": "Google Research",
-      "category": "研究与模型",
-      "kind": "文章",
-      "title": "Detecting signs of hypertension using wearable sensors",
-      "publishedAt": "2026-11-05T16:01:08.000Z",
-      "url": "https://research.google/blog/detecting-signs-of-hypertension-using-wearable-sensors/"
-    },
-    {
-      "id": "86e4d87385b407899816",
-      "sourceId": "nvidia-ai",
-      "source": "NVIDIA AI",
-      "category": "运行基础",
-      "kind": "文章",
-      "title": "More Performance From Every Byte: How Full-Stack Codesign Solves AI’s Memory Challenge",
-      "publishedAt": "2026-11-05T16:00:00.000Z",
-      "url": "https://blogs.nvidia.com/blog/memory-full-stack-codesign/"
-    },
-    {
-      "id": "b28ecfb79591f96a93e5",
-      "sourceId": "microsoft-research",
-      "source": "Microsoft Research",
-      "category": "研究与模型",
-      "kind": "文章",
-      "title": "Formally verifying agent-written full-stack web apps with PDD Kit",
-      "publishedAt": "2026-11-05T16:00:00.000Z",
-      "url": "https://www.microsoft.com/en-us/research/blog/formally-verifying-agent-written-full-stack-web-apps-with-pdd-kit/"
-    },
-    {
-      "id": "2653e2b60c5075ff696a",
-      "sourceId": "hf-bytedance-seed",
-      "source": "ByteDance Seed Models",
-      "category": "研究与模型",
-      "kind": "模型仓库",
-      "title": "Qwen3-30B-A3B-MoE-SAE",
-      "publishedAt": "2026-11-05T13:38:56.000Z",
-      "url": "https://huggingface.co/ByteDance-Seed/Qwen3-30B-A3B-MoE-SAE"
-    },
-    {
-      "id": "2b4b3f9093a3046c024e",
-      "sourceId": "semantic-kernel",
-      "source": "Semantic Kernel",
-      "category": "智能体",
-      "kind": "版本",
-      "title": "Semantic Kernel 1.47.0",
-      "publishedAt": "2026-11-05T10:19:23.000Z",
-      "url": "https://github.com/microsoft/semantic-kernel/releases/tag/python-1.47.0"
-    },
-    {
-      "id": "14e90e72d3401ddf817f",
-      "sourceId": "openai-news",
-      "source": "OpenAI News",
-      "category": "行业动态",
-      "kind": "文章",
-      "title": "GPT‑6 Cyber: Advancing the frontier of aligned cybersecurity agents",
-      "publishedAt": "2026-11-05T09:00:00.000Z",
-      "url": "https://openai.com/index/introducing-gpt-6-cyber"
-    },
-    {
-      "id": "4d8d334a13b7d79187db",
-      "sourceId": "metr",
-      "source": "METR",
-      "category": "评测",
-      "kind": "文章",
-      "title": "Independent Assessment of AI R&D Acceleration at Anthropic in October 2026",
-      "publishedAt": "2026-11-05T08:00:00.000Z",
-      "url": "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/"
-    },
-    {
-      "id": "fadf280ba51b041478e1",
-      "sourceId": "metr",
-      "source": "METR",
-      "category": "评测",
-      "kind": "文章",
-      "title": "Review of the \"Risks from automated R&D\" section in Anthropic's Risk Report (August 2026)",
-      "publishedAt": "2026-11-05T08:00:00.000Z",
-      "url": "https://metr.org/blog/2026-11-05-rd-section-anthropic-risk-report-august-2026-review/"
-    },
-    {
-      "id": "7cd6c2260f0178f8cc8e",
-      "sourceId": "hf-bytedance-seed",
-      "source": "ByteDance Seed Models",
-      "category": "研究与模型",
-      "kind": "模型仓库",
-      "title": "Cross-Layer-TopK-CLT",
-      "publishedAt": "2026-11-05T06:56:16.000Z",
-      "url": "https://huggingface.co/ByteDance-Seed/Cross-Layer-TopK-CLT"
     }
   ]
 }
