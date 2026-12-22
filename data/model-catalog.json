@@ -2,6 +2,26 @@
   "schemaVersion": 1,
   "items": [
     {
+      "id": "34b10d7ae04ebc1321b6",
+      "sourceId": "hf-baai",
+      "source": "BAAI Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "Innata-0-WAM-RoboCasa365-W4A8-SmoothQuant-AWQ",
+      "publishedAt": "2026-12-21T10:32:49.000Z",
+      "url": "https://huggingface.co/BAAI/Innata-0-WAM-RoboCasa365-W4A8-SmoothQuant-AWQ"
+    },
+    {
+      "id": "6fa28fd36e4bfd52a5e6",
+      "sourceId": "hf-baai",
+      "source": "BAAI Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "Innata-0-WAM-RoboCasa365-FP8-SmoothQuant",
+      "publishedAt": "2026-12-21T10:32:34.000Z",
+      "url": "https://huggingface.co/BAAI/Innata-0-WAM-RoboCasa365-FP8-SmoothQuant"
+    },
+    {
       "id": "5d5e5022ab71b701f915",
       "sourceId": "hf-primeintellect",
       "source": "Prime Intellect Models",
@@ -192,6 +212,26 @@
       "url": "https://huggingface.co/PrimeIntellect/INTELLECT-4"
     },
     {
+      "id": "f7fcf45845bd7f855bf3",
+      "sourceId": "hf-liquidai",
+      "source": "Liquid AI Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "LFM3-VL-2B-DSpark-GGUF",
+      "publishedAt": "2026-12-17T21:38:20.000Z",
+      "url": "https://huggingface.co/LiquidAI/LFM3-VL-2B-DSpark-GGUF"
+    },
+    {
+      "id": "5d135a5d15147a00c888",
+      "sourceId": "hf-liquidai",
+      "source": "Liquid AI Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "LFM3-1.7B-DSpark-GGUF",
+      "publishedAt": "2026-12-17T21:37:53.000Z",
+      "url": "https://huggingface.co/LiquidAI/LFM3-1.7B-DSpark-GGUF"
+    },
+    {
       "id": "e78a97558934b2b29e3c",
       "sourceId": "hf-tencent",
       "source": "Tencent Models",
@@ -270,6 +310,36 @@
       "title": "gnm-expression-mapper-v4",
       "publishedAt": "2026-12-16T11:01:30.000Z",
       "url": "https://huggingface.co/google/gnm-expression-mapper-v4"
+    },
+    {
+      "id": "e06d02f592ad97b2ee80",
+      "sourceId": "hf-nvidia",
+      "source": "NVIDIA Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "Qwen4-35B-A3B-FP4-Local",
+      "publishedAt": "2026-12-16T03:50:17.000Z",
+      "url": "https://huggingface.co/nvidia/Qwen4-35B-A3B-FP4-Local"
+    },
+    {
+      "id": "b13f96abf3479f853a87",
+      "sourceId": "hf-liquidai",
+      "source": "Liquid AI Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "LFM3-VL-2B-DFlash2-GGUF",
+      "publishedAt": "2026-12-15T22:23:33.000Z",
+      "url": "https://huggingface.co/LiquidAI/LFM3-VL-2B-DFlash2-GGUF"
+    },
+    {
+      "id": "f35849da70f9e642e444",
+      "sourceId": "hf-liquidai",
+      "source": "Liquid AI Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "LFM3-1.7B-DFlash2-GGUF",
+      "publishedAt": "2026-12-15T22:23:24.000Z",
+      "url": "https://huggingface.co/LiquidAI/LFM3-1.7B-DFlash2-GGUF"
     },
     {
       "id": "d48483a7d8d627577244",
@@ -720,6 +790,46 @@
       "title": "false-negative-filter",
       "publishedAt": "2026-12-05T02:06:10.000Z",
       "url": "https://huggingface.co/allenai/false-negative-filter"
+    },
+    {
+      "id": "e19c1cf021d9c799cbdc",
+      "sourceId": "hf-liquidai",
+      "source": "Liquid AI Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "LFM3-VL-2B-DSpark",
+      "publishedAt": "2026-12-05T01:09:57.000Z",
+      "url": "https://huggingface.co/LiquidAI/LFM3-VL-2B-DSpark"
+    },
+    {
+      "id": "55bede919e9667758761",
+      "sourceId": "hf-liquidai",
+      "source": "Liquid AI Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "LFM3-1.7B-DSpark",
+      "publishedAt": "2026-12-05T01:09:54.000Z",
+      "url": "https://huggingface.co/LiquidAI/LFM3-1.7B-DSpark"
+    },
+    {
+      "id": "632f55d2f4a89155072d",
+      "sourceId": "hf-liquidai",
+      "source": "Liquid AI Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "LFM3-VL-2B-DFlash2",
+      "publishedAt": "2026-12-04T23:33:16.000Z",
+      "url": "https://huggingface.co/LiquidAI/LFM3-VL-2B-DFlash2"
+    },
+    {
+      "id": "839076b6b4311846d5c7",
+      "sourceId": "hf-liquidai",
+      "source": "Liquid AI Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "LFM3-1.7B-DFlash2",
+      "publishedAt": "2026-12-04T23:33:09.000Z",
+      "url": "https://huggingface.co/LiquidAI/LFM3-1.7B-DFlash2"
     },
     {
       "id": "fa3a4b900847a8dd95c2",

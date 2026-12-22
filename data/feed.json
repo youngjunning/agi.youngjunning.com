@@ -2,6 +2,246 @@
   "schemaVersion": 1,
   "items": [
     {
+      "id": "b2de9dcb4aa1db173f6f",
+      "sourceId": "claude-agent-sdk",
+      "source": "Claude Agent SDK",
+      "category": "智能体",
+      "kind": "版本",
+      "title": "Claude Agent SDK v0.2.202",
+      "publishedAt": "2026-12-22T06:45:51.000Z",
+      "url": "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.202"
+    },
+    {
+      "id": "8fbd812baa4231aec666",
+      "sourceId": "claude-code",
+      "source": "Claude Code",
+      "category": "开发工具",
+      "kind": "版本",
+      "title": "Claude Code v2.1.355",
+      "publishedAt": "2026-12-22T05:55:45.000Z",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.355"
+    },
+    {
+      "id": "5c6aa1081477401db5f8",
+      "sourceId": "qwen-code",
+      "source": "Qwen Code",
+      "category": "开发工具",
+      "kind": "版本",
+      "title": "Qwen Code v0.31.0",
+      "publishedAt": "2026-12-22T05:29:12.000Z",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.31.0"
+    },
+    {
+      "id": "66702684eaa4dbab183a",
+      "sourceId": "tensorflow",
+      "source": "TensorFlow",
+      "category": "运行基础",
+      "kind": "版本",
+      "title": "TensorFlow v2.22.1",
+      "publishedAt": "2026-12-22T05:22:48.000Z",
+      "url": "https://github.com/tensorflow/tensorflow/releases/tag/v2.22.1"
+    },
+    {
+      "id": "3badbff6e03e6e90b8f2",
+      "sourceId": "sglang",
+      "source": "SGLang",
+      "category": "运行基础",
+      "kind": "版本",
+      "title": "SGLang v1.0.1",
+      "publishedAt": "2026-12-22T05:08:06.000Z",
+      "url": "https://github.com/sgl-project/sglang/releases/tag/v1.0.1"
+    },
+    {
+      "id": "f5ac8d278a76ea765389",
+      "sourceId": "browserless",
+      "source": "Browserless",
+      "category": "Browser Agent",
+      "kind": "版本",
+      "title": "Browserless v2.67.0",
+      "publishedAt": "2026-12-22T03:37:29.000Z",
+      "url": "https://github.com/browserless/browserless/releases/tag/v2.67.0"
+    },
+    {
+      "id": "98d72d90a495425e59a6",
+      "sourceId": "openhands",
+      "source": "OpenHands",
+      "category": "智能体",
+      "kind": "版本",
+      "title": "OpenHands v1.58.0",
+      "publishedAt": "2026-12-21T23:19:18.000Z",
+      "url": "https://github.com/OpenHands/OpenHands/releases/tag/v1.58.0"
+    },
+    {
+      "id": "f210ac39a3d175f1d3e4",
+      "sourceId": "github-changelog",
+      "source": "GitHub Changelog",
+      "category": "开发工具",
+      "kind": "文章",
+      "title": "Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot",
+      "publishedAt": "2026-12-21T22:00:36.000Z",
+      "url": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/"
+    },
+    {
+      "id": "59640dd8649a8bf98667",
+      "sourceId": "openai-agents-js",
+      "source": "OpenAI Agents JS",
+      "category": "智能体",
+      "kind": "版本",
+      "title": "OpenAI Agents JS 0.25.0",
+      "publishedAt": "2026-12-21T21:15:51.000Z",
+      "url": "https://github.com/openai/openai-agents-js/releases/tag/%40openai/agents%400.25.0"
+    },
+    {
+      "id": "eb973781eaccfab945dc",
+      "sourceId": "openai-agents",
+      "source": "OpenAI Agents SDK",
+      "category": "智能体",
+      "kind": "版本",
+      "title": "OpenAI Agents SDK v0.29.0",
+      "publishedAt": "2026-12-21T21:11:58.000Z",
+      "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.29.0"
+    },
+    {
+      "id": "b8c0a64c322ba30b81b1",
+      "sourceId": "vercel-ai-sdk",
+      "source": "Vercel AI SDK",
+      "category": "Agent Runtime",
+      "kind": "版本",
+      "title": "Vercel AI SDK 5.0.303",
+      "publishedAt": "2026-12-21T20:42:38.000Z",
+      "url": "https://github.com/vercel/ai/releases/tag/ai%405.0.303"
+    },
+    {
+      "id": "b07997c573f354cbd998",
+      "sourceId": "vercel-ai-sdk",
+      "source": "Vercel AI SDK",
+      "category": "Agent Runtime",
+      "kind": "版本",
+      "title": "Vercel AI SDK 6.0.352",
+      "publishedAt": "2026-12-21T20:39:31.000Z",
+      "url": "https://github.com/vercel/ai/releases/tag/ai%406.0.352"
+    },
+    {
+      "id": "cda206647773a33a2ddb",
+      "sourceId": "claude-agent-sdk",
+      "source": "Claude Agent SDK",
+      "category": "智能体",
+      "kind": "版本",
+      "title": "Claude Agent SDK v0.2.201",
+      "publishedAt": "2026-12-21T20:19:31.000Z",
+      "url": "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.201"
+    },
+    {
+      "id": "46b77e0bb66bdddc044a",
+      "sourceId": "vercel-ai-sdk",
+      "source": "Vercel AI SDK",
+      "category": "Agent Runtime",
+      "kind": "版本",
+      "title": "Vercel AI SDK 7.1.17",
+      "publishedAt": "2026-12-21T20:17:59.000Z",
+      "url": "https://github.com/vercel/ai/releases/tag/ai%407.1.17"
+    },
+    {
+      "id": "1609549fe24c1d29c73b",
+      "sourceId": "claude-code",
+      "source": "Claude Code",
+      "category": "开发工具",
+      "kind": "版本",
+      "title": "Claude Code v2.1.354",
+      "publishedAt": "2026-12-21T19:35:06.000Z",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354"
+    },
+    {
+      "id": "67626c11204e8ab4f9de",
+      "sourceId": "hugging-face",
+      "source": "Hugging Face Blog",
+      "category": "研究与模型",
+      "kind": "文章",
+      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "publishedAt": "2026-12-21T18:12:39.000Z",
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2"
+    },
+    {
+      "id": "52890464b930b8e67fe1",
+      "sourceId": "hugging-face",
+      "source": "Hugging Face Blog",
+      "category": "研究与模型",
+      "kind": "文章",
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "publishedAt": "2026-12-21T17:08:49.000Z",
+      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck"
+    },
+    {
+      "id": "71e961dcc15b7cd5546b",
+      "sourceId": "google-ai",
+      "source": "Google AI",
+      "category": "行业动态",
+      "kind": "文章",
+      "title": "70 of our most helpful tips and prompts of 2026",
+      "publishedAt": "2026-12-21T16:00:00.000Z",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/"
+    },
+    {
+      "id": "73c4a70be09a06ebdc51",
+      "sourceId": "github-changelog",
+      "source": "GitHub Changelog",
+      "category": "开发工具",
+      "kind": "文章",
+      "title": "GPT-Ada is now in private preview for GitHub Copilot",
+      "publishedAt": "2026-12-21T14:43:59.000Z",
+      "url": "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot/"
+    },
+    {
+      "id": "8c8e5c4bc232cde90604",
+      "sourceId": "mcp-python",
+      "source": "MCP Python SDK",
+      "category": "Agent Runtime",
+      "kind": "版本",
+      "title": "MCP Python SDK v2.4.1",
+      "publishedAt": "2026-12-21T13:12:47.000Z",
+      "url": "https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.4.1"
+    },
+    {
+      "id": "bdf19ecf275ab913eb83",
+      "sourceId": "mcp-python",
+      "source": "MCP Python SDK",
+      "category": "Agent Runtime",
+      "kind": "版本",
+      "title": "MCP Python SDK v1.30.1",
+      "publishedAt": "2026-12-21T13:05:29.000Z",
+      "url": "https://github.com/modelcontextprotocol/python-sdk/releases/tag/v1.30.1"
+    },
+    {
+      "id": "34b10d7ae04ebc1321b6",
+      "sourceId": "hf-baai",
+      "source": "BAAI Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "Innata-0-WAM-RoboCasa365-W4A8-SmoothQuant-AWQ",
+      "publishedAt": "2026-12-21T10:32:49.000Z",
+      "url": "https://huggingface.co/BAAI/Innata-0-WAM-RoboCasa365-W4A8-SmoothQuant-AWQ"
+    },
+    {
+      "id": "6fa28fd36e4bfd52a5e6",
+      "sourceId": "hf-baai",
+      "source": "BAAI Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "Innata-0-WAM-RoboCasa365-FP8-SmoothQuant",
+      "publishedAt": "2026-12-21T10:32:34.000Z",
+      "url": "https://huggingface.co/BAAI/Innata-0-WAM-RoboCasa365-FP8-SmoothQuant"
+    },
+    {
+      "id": "446ffdd3202a17c57ae8",
+      "sourceId": "openai-news",
+      "source": "OpenAI News",
+      "category": "行业动态",
+      "kind": "文章",
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "publishedAt": "2026-12-21T06:00:00.000Z",
+      "url": "https://openai.com/index/gpt-ada-physics"
+    },
+    {
       "id": "17d8ecf0411ab95e9d69",
       "sourceId": "mlflow",
       "source": "MLflow",
@@ -330,6 +570,46 @@
       "title": "Ask Less, Ask Right: Evaluating Multi-Turn History Taking in Single- and Multi-Specialty Clinical LLM Agents",
       "publishedAt": "2026-12-21T05:00:00.000Z",
       "url": "https://arxiv.org/abs/2612.30413"
+    },
+    {
+      "id": "8d12fe1fc95325c9ac77",
+      "sourceId": "openai-news",
+      "source": "OpenAI News",
+      "category": "行业动态",
+      "kind": "文章",
+      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra"
+    },
+    {
+      "id": "7bcfd617ed679f324479",
+      "sourceId": "openai-news",
+      "source": "OpenAI News",
+      "category": "行业动态",
+      "kind": "文章",
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber"
+    },
+    {
+      "id": "dddb47cfb9befdde0670",
+      "sourceId": "anthropic-news",
+      "source": "Anthropic News",
+      "category": "行业动态",
+      "kind": "文章",
+      "title": "Piloting a speed limit on AI self-improvement",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "url": "https://www.anthropic.com/news/piloting-a-speed-limit"
+    },
+    {
+      "id": "324818f1b837d9e5ce3c",
+      "sourceId": "anthropic-news",
+      "source": "Anthropic News",
+      "category": "行业动态",
+      "kind": "文章",
+      "title": "Updating Claude’s constitution",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "url": "https://www.anthropic.com/news/updating-claudes-constitution"
     },
     {
       "id": "d63ec56d33756bde59cb",
@@ -1440,6 +1720,26 @@
       "title": "List GitHub Code Quality findings with the GitHub MCP server",
       "publishedAt": "2026-12-17T21:38:38.000Z",
       "url": "https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server/"
+    },
+    {
+      "id": "f7fcf45845bd7f855bf3",
+      "sourceId": "hf-liquidai",
+      "source": "Liquid AI Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "LFM3-VL-2B-DSpark-GGUF",
+      "publishedAt": "2026-12-17T21:38:20.000Z",
+      "url": "https://huggingface.co/LiquidAI/LFM3-VL-2B-DSpark-GGUF"
+    },
+    {
+      "id": "5d135a5d15147a00c888",
+      "sourceId": "hf-liquidai",
+      "source": "Liquid AI Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "LFM3-1.7B-DSpark-GGUF",
+      "publishedAt": "2026-12-17T21:37:53.000Z",
+      "url": "https://huggingface.co/LiquidAI/LFM3-1.7B-DSpark-GGUF"
     },
     {
       "id": "c0a440e2e5c545e6ad5f",
@@ -2782,6 +3082,16 @@
       "url": "https://arxiv.org/abs/2612.23921"
     },
     {
+      "id": "e06d02f592ad97b2ee80",
+      "sourceId": "hf-nvidia",
+      "source": "NVIDIA Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "Qwen4-35B-A3B-FP4-Local",
+      "publishedAt": "2026-12-16T03:50:17.000Z",
+      "url": "https://huggingface.co/nvidia/Qwen4-35B-A3B-FP4-Local"
+    },
+    {
       "id": "b1c6af951798b76e061b",
       "sourceId": "stagehand",
       "source": "Stagehand",
@@ -2840,6 +3150,26 @@
       "title": "Vercel AI SDK 6.0.348",
       "publishedAt": "2026-12-15T23:26:18.000Z",
       "url": "https://github.com/vercel/ai/releases/tag/ai%406.0.348"
+    },
+    {
+      "id": "b13f96abf3479f853a87",
+      "sourceId": "hf-liquidai",
+      "source": "Liquid AI Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "LFM3-VL-2B-DFlash2-GGUF",
+      "publishedAt": "2026-12-15T22:23:33.000Z",
+      "url": "https://huggingface.co/LiquidAI/LFM3-VL-2B-DFlash2-GGUF"
+    },
+    {
+      "id": "f35849da70f9e642e444",
+      "sourceId": "hf-liquidai",
+      "source": "Liquid AI Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "LFM3-1.7B-DFlash2-GGUF",
+      "publishedAt": "2026-12-15T22:23:24.000Z",
+      "url": "https://huggingface.co/LiquidAI/LFM3-1.7B-DFlash2-GGUF"
     },
     {
       "id": "5b7bf61dc2b7f0333d92",
@@ -5272,6 +5602,16 @@
       "url": "https://huggingface.co/blog/phonon-15-languages"
     },
     {
+      "id": "cb335a570ca5c6d21bff",
+      "sourceId": "openai-news",
+      "source": "OpenAI News",
+      "category": "行业动态",
+      "kind": "文章",
+      "title": "Firmware Vulnerability Research With Codex",
+      "publishedAt": "2026-12-10T00:00:00.000Z",
+      "url": "https://openai.com/business/learn/firmware-vulnerability-research-with-codex"
+    },
+    {
       "id": "88ab0d834e140996004a",
       "sourceId": "anthropic-news",
       "source": "Anthropic News",
@@ -5990,6 +6330,16 @@
       "title": "false-negative-filter",
       "publishedAt": "2026-12-05T02:06:10.000Z",
       "url": "https://huggingface.co/allenai/false-negative-filter"
+    },
+    {
+      "id": "e19c1cf021d9c799cbdc",
+      "sourceId": "hf-liquidai",
+      "source": "Liquid AI Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "LFM3-VL-2B-DSpark",
+      "publishedAt": "2026-12-05T01:09:57.000Z",
+      "url": "https://huggingface.co/LiquidAI/LFM3-VL-2B-DSpark"
     },
     {
       "id": "4dc1b7a8c0508de0bbda",
@@ -8500,66 +8850,6 @@
       "title": "Microsoft Agent Framework 1.25.0",
       "publishedAt": "2026-11-07T15:52:42.000Z",
       "url": "https://github.com/microsoft/agent-framework/releases/tag/python-1.25.0"
-    },
-    {
-      "id": "02be4a11c1b8f44b2214",
-      "sourceId": "google-adk",
-      "source": "Google ADK",
-      "category": "智能体",
-      "kind": "版本",
-      "title": "Google ADK v2.14.0",
-      "publishedAt": "2026-11-07T00:58:18.000Z",
-      "url": "https://github.com/google/adk-python/releases/tag/v2.14.0"
-    },
-    {
-      "id": "f4e8ce6220df06e6c19b",
-      "sourceId": "hf-nousresearch",
-      "source": "Nous Research Models",
-      "category": "研究与模型",
-      "kind": "模型仓库",
-      "title": "Arete-27B",
-      "publishedAt": "2026-11-06T19:31:28.000Z",
-      "url": "https://huggingface.co/NousResearch/Arete-27B"
-    },
-    {
-      "id": "973433b4b88c1f008d87",
-      "sourceId": "claude-agent-sdk",
-      "source": "Claude Agent SDK",
-      "category": "智能体",
-      "kind": "版本",
-      "title": "Claude Agent SDK v0.2.179",
-      "publishedAt": "2026-11-06T17:57:35.000Z",
-      "url": "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.179"
-    },
-    {
-      "id": "878fd3793321c4bbb74a",
-      "sourceId": "transformers",
-      "source": "Transformers",
-      "category": "研究与模型",
-      "kind": "版本",
-      "title": "Transformers v5.22.2",
-      "publishedAt": "2026-11-06T15:43:27.000Z",
-      "url": "https://github.com/huggingface/transformers/releases/tag/v5.22.2"
-    },
-    {
-      "id": "d023054a7fb654879ea4",
-      "sourceId": "opencompass",
-      "source": "OpenCompass",
-      "category": "评测",
-      "kind": "版本",
-      "title": "OpenCompass 0.5.5",
-      "publishedAt": "2026-11-06T08:08:44.000Z",
-      "url": "https://github.com/open-compass/opencompass/releases/tag/0.5.5"
-    },
-    {
-      "id": "f41632de01855704bb5d",
-      "sourceId": "hf-bytedance-seed",
-      "source": "ByteDance Seed Models",
-      "category": "研究与模型",
-      "kind": "模型仓库",
-      "title": "Cola2",
-      "publishedAt": "2026-11-06T06:59:36.000Z",
-      "url": "https://huggingface.co/ByteDance-Seed/Cola2"
     }
   ]
 }
