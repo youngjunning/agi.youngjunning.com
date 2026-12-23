@@ -2,6 +2,16 @@
   "schemaVersion": 1,
   "items": [
     {
+      "id": "3afb74a181bc38d2162d",
+      "sourceId": "hf-nvidia",
+      "source": "NVIDIA Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+      "publishedAt": "2026-12-22T16:14:25.000Z",
+      "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF"
+    },
+    {
       "id": "34b10d7ae04ebc1321b6",
       "sourceId": "hf-baai",
       "source": "BAAI Models",
@@ -20,6 +30,26 @@
       "title": "Innata-0-WAM-RoboCasa365-FP8-SmoothQuant",
       "publishedAt": "2026-12-21T10:32:34.000Z",
       "url": "https://huggingface.co/BAAI/Innata-0-WAM-RoboCasa365-FP8-SmoothQuant"
+    },
+    {
+      "id": "b21cb0d85f9e64a722cf",
+      "sourceId": "hf-nvidia",
+      "source": "NVIDIA Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "NVIDIA-Nemotron-Labs-Dory2.0-4B-NVFP4",
+      "publishedAt": "2026-12-20T00:57:35.000Z",
+      "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-NVFP4"
+    },
+    {
+      "id": "28eb1568de6ea029d114",
+      "sourceId": "hf-nvidia",
+      "source": "NVIDIA Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
+      "publishedAt": "2026-12-20T00:56:37.000Z",
+      "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16"
     },
     {
       "id": "5d5e5022ab71b701f915",

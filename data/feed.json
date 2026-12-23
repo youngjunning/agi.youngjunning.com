@@ -2,6 +2,536 @@
   "schemaVersion": 1,
   "items": [
     {
+      "id": "55dbfa4d4f1af8c1f2b0",
+      "sourceId": "arxiv-lg",
+      "source": "arXiv cs.LG",
+      "category": "论文",
+      "kind": "论文",
+      "title": "CSForge: Towards Autonomous Construction of Verifiable Environments for Computer Science Research Agents",
+      "publishedAt": "2026-12-23T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.35575"
+    },
+    {
+      "id": "c0e6d8f20669e7823fe0",
+      "sourceId": "arxiv-lg",
+      "source": "arXiv cs.LG",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Language-model agents trained on expert analyses reconstruct coherent X-ray diffraction data",
+      "publishedAt": "2026-12-23T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.35577"
+    },
+    {
+      "id": "079ee172850b40b9decd",
+      "sourceId": "arxiv-ai",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Artificial Intelligence in Wargaming and the Future of Operational Planning",
+      "publishedAt": "2026-12-23T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.35591"
+    },
+    {
+      "id": "a84c542e3275e97b21a8",
+      "sourceId": "arxiv-cl",
+      "source": "arXiv cs.CL",
+      "category": "论文",
+      "kind": "论文",
+      "title": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
+      "publishedAt": "2026-12-23T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.35593"
+    },
+    {
+      "id": "577b4d7a8445f3e52954",
+      "sourceId": "arxiv-cv",
+      "source": "arXiv cs.CV",
+      "category": "论文",
+      "kind": "论文",
+      "title": "The Pixel Tax for Vision-Language Models",
+      "publishedAt": "2026-12-23T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.35654"
+    },
+    {
+      "id": "9d69ab476d325f1aef4c",
+      "sourceId": "arxiv-cv",
+      "source": "arXiv cs.CV",
+      "category": "论文",
+      "kind": "论文",
+      "title": "MemoryRoPE: Camera-Ray Rotary Position Embedding with Memory for View-Consistent Video Generation",
+      "publishedAt": "2026-12-23T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.35659"
+    },
+    {
+      "id": "62da1834bcfe1114c781",
+      "sourceId": "arxiv-ai",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "kind": "论文",
+      "title": "CoPack-Agents: Zero-Swap Memory Reclamation and Phase-Aware KV Scheduling for Co-Located AI Agents",
+      "publishedAt": "2026-12-23T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.35695"
+    },
+    {
+      "id": "f9c97c9dd315a1f34404",
+      "sourceId": "arxiv-cl",
+      "source": "arXiv cs.CL",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Tools Inside-Out: Improving Post-Training of Large Language Models for Function Calling",
+      "publishedAt": "2026-12-23T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.35696"
+    },
+    {
+      "id": "efd608701420dc86b7db",
+      "sourceId": "arxiv-cv",
+      "source": "arXiv cs.CV",
+      "category": "论文",
+      "kind": "论文",
+      "title": "The Pygmalion Problem in Video Generation Models",
+      "publishedAt": "2026-12-23T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.35704"
+    },
+    {
+      "id": "e8f2a594592178f04f2a",
+      "sourceId": "arxiv-ai",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Three-Arm Evaluation of the CliniAtlas Agentic Harness on the Full 525-Case HealthBench Professional Benchmark",
+      "publishedAt": "2026-12-23T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.35713"
+    },
+    {
+      "id": "afba6847abf4977e108c",
+      "sourceId": "arxiv-cl",
+      "source": "arXiv cs.CL",
+      "category": "论文",
+      "kind": "论文",
+      "title": "From rules to prompts: a preliminary evaluation of a local large language model pipeline for evidence retrieval in patient-safety incident review",
+      "publishedAt": "2026-12-23T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.35723"
+    },
+    {
+      "id": "7915a4300fcdaf87a4f8",
+      "sourceId": "arxiv-ai",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "kind": "论文",
+      "title": "FinMAS: Evaluating Indirect Prompt Injection in Financial Multi-Agent Systems",
+      "publishedAt": "2026-12-23T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.35728"
+    },
+    {
+      "id": "1b7358788dcf23594304",
+      "sourceId": "arxiv-ai",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Towards a Broad View on Meaningful Data Context for Agentic AI",
+      "publishedAt": "2026-12-23T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.35735"
+    },
+    {
+      "id": "72de4f9e1cd6d0789fee",
+      "sourceId": "arxiv-ai",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "kind": "论文",
+      "title": "TOBA Aksara: A Language Model Learns to Read Traditional Script",
+      "publishedAt": "2026-12-23T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.35766"
+    },
+    {
+      "id": "7f3753b96c82f70eb331",
+      "sourceId": "arxiv-lg",
+      "source": "arXiv cs.LG",
+      "category": "论文",
+      "kind": "论文",
+      "title": "When Safety Training Blinds the Monitor: Undetected Harm in a Solvable Model",
+      "publishedAt": "2026-12-23T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.35770"
+    },
+    {
+      "id": "9063dacf7f9a38a0e14f",
+      "sourceId": "arxiv-lg",
+      "source": "arXiv cs.LG",
+      "category": "论文",
+      "kind": "论文",
+      "title": "2DSD: Two-Dimensional Speculative Decoding for Looped Language Models",
+      "publishedAt": "2026-12-23T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.35772"
+    },
+    {
+      "id": "fceb4ec524b7bd33b353",
+      "sourceId": "arxiv-lg",
+      "source": "arXiv cs.LG",
+      "category": "论文",
+      "kind": "论文",
+      "title": "One Model, Many Minds: Strategy-Diversified Reasoning Is a Cross-Model Ensemble in Disguise",
+      "publishedAt": "2026-12-23T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.35785"
+    },
+    {
+      "id": "ec459ba7002708cf835d",
+      "sourceId": "arxiv-cl",
+      "source": "arXiv cs.CL",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Whether a Language Model Follows a Repeated Error Depends on Its Form and Order",
+      "publishedAt": "2026-12-23T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.35787"
+    },
+    {
+      "id": "76cf620e3305a5f02c7c",
+      "sourceId": "arxiv-ai",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Counterfactual Ground Truth for Credit Assignment in Agent Trajectories",
+      "publishedAt": "2026-12-23T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.35807"
+    },
+    {
+      "id": "0a38498951ab209e3410",
+      "sourceId": "arxiv-ai",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "kind": "论文",
+      "title": "BRIDGE: Brain Regional Identity-Guided Expert Routing for Adaptive Graph Learning with Large Language Models",
+      "publishedAt": "2026-12-23T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.35823"
+    },
+    {
+      "id": "a93d77f0a814c45ce03c",
+      "sourceId": "arxiv-lg",
+      "source": "arXiv cs.LG",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Equilibrium of Thoughts: Reasoning as Iterative Stabilization Under Adversarial Probing",
+      "publishedAt": "2026-12-23T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.35826"
+    },
+    {
+      "id": "e414168298068725e1ee",
+      "sourceId": "arxiv-cl",
+      "source": "arXiv cs.CL",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Is AI Becoming an Expert Reasoner? The Evolution of Reasoning Efficiency",
+      "publishedAt": "2026-12-23T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.35831"
+    },
+    {
+      "id": "8cd96fc76943737e33d7",
+      "sourceId": "arxiv-lg",
+      "source": "arXiv cs.LG",
+      "category": "论文",
+      "kind": "论文",
+      "title": "GhostMatch: Validation-Free Online Batch Selection for LLM Training via Submodular Gradient Matching",
+      "publishedAt": "2026-12-23T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.35943"
+    },
+    {
+      "id": "ddad8f13fa3d3852fae7",
+      "sourceId": "arxiv-cv",
+      "source": "arXiv cs.CV",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Mitigating Memorized Prior via Knowledge Retrieval Suppression in Vision-Language Models",
+      "publishedAt": "2026-12-23T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.36063"
+    },
+    {
+      "id": "c06085a212b525406c26",
+      "sourceId": "arxiv-lg",
+      "source": "arXiv cs.LG",
+      "category": "论文",
+      "kind": "论文",
+      "title": "ARTISAN: Unlocking LLM Kernel Optimization on Hardware Agents Have Yet to Master",
+      "publishedAt": "2026-12-23T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.36066"
+    },
+    {
+      "id": "2535a08067fefffd0cb5",
+      "sourceId": "arxiv-cl",
+      "source": "arXiv cs.CL",
+      "category": "论文",
+      "kind": "论文",
+      "title": "CK-Red: Red-Teaming Voice Agents with Spoken Multi-Turn Attacks",
+      "publishedAt": "2026-12-23T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.36128"
+    },
+    {
+      "id": "81a6d31f15e6e4839945",
+      "sourceId": "arxiv-cv",
+      "source": "arXiv cs.CV",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Vision-Language-Action Models are Inherent Verifiers: Test-Time-Scaling via Likelihood-Based Visual Prompting",
+      "publishedAt": "2026-12-23T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.36153"
+    },
+    {
+      "id": "5eb4badad656a43b65f2",
+      "sourceId": "arxiv-cl",
+      "source": "arXiv cs.CL",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Human-Grounded User Dynamics for Evaluating and Training Tool-Calling Agents",
+      "publishedAt": "2026-12-23T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.36176"
+    },
+    {
+      "id": "9614b493afa2450b3984",
+      "sourceId": "arxiv-cl",
+      "source": "arXiv cs.CL",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Weight-Space Programming as Knowledge Editing: An Exploratory Study of Agent Strategies",
+      "publishedAt": "2026-12-23T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.36214"
+    },
+    {
+      "id": "8e6f83593cf334d4ed00",
+      "sourceId": "arxiv-cv",
+      "source": "arXiv cs.CV",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Models See More Than They Say: The Answer Bottleneck in Multimodal Language Models",
+      "publishedAt": "2026-12-23T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.36278"
+    },
+    {
+      "id": "4555fccd00bddf88cb5c",
+      "sourceId": "arxiv-cv",
+      "source": "arXiv cs.CV",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Code as Memory: Succinct World Modeling for Long-Horizon Video Generation",
+      "publishedAt": "2026-12-23T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.36366"
+    },
+    {
+      "id": "971c729ea38f16c7976a",
+      "sourceId": "arxiv-cv",
+      "source": "arXiv cs.CV",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Benchmark accuracy conceals visual and textual vulnerabilities in vision-language models for pathology",
+      "publishedAt": "2026-12-23T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.36374"
+    },
+    {
+      "id": "89d803e54e87ef222af1",
+      "sourceId": "litellm",
+      "source": "LiteLLM",
+      "category": "Agent Runtime",
+      "kind": "版本",
+      "title": "LiteLLM v1.108.34",
+      "publishedAt": "2026-12-23T04:56:14.000Z",
+      "url": "https://github.com/BerriAI/litellm/releases/tag/v1.108.34"
+    },
+    {
+      "id": "317dd6ebae18dcbf9bf9",
+      "sourceId": "claude-agent-sdk",
+      "source": "Claude Agent SDK",
+      "category": "智能体",
+      "kind": "版本",
+      "title": "Claude Agent SDK v0.2.204",
+      "publishedAt": "2026-12-23T03:48:07.000Z",
+      "url": "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.204"
+    },
+    {
+      "id": "74dfb01fcec61866252e",
+      "sourceId": "claude-code",
+      "source": "Claude Code",
+      "category": "开发工具",
+      "kind": "版本",
+      "title": "Claude Code v2.1.357",
+      "publishedAt": "2026-12-23T03:05:04.000Z",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.357"
+    },
+    {
+      "id": "8b68d78a2e1131b365ff",
+      "sourceId": "openai-codex",
+      "source": "OpenAI Codex",
+      "category": "开发工具",
+      "kind": "版本",
+      "title": "OpenAI Codex 0.180.0",
+      "publishedAt": "2026-12-23T01:47:07.000Z",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0"
+    },
+    {
+      "id": "0944915b55ca7a492e97",
+      "sourceId": "pydantic-ai",
+      "source": "Pydantic AI",
+      "category": "智能体",
+      "kind": "版本",
+      "title": "Pydantic AI v2.84.0",
+      "publishedAt": "2026-12-22T23:46:34.000Z",
+      "url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.84.0"
+    },
+    {
+      "id": "3b5e15fe27da71c05280",
+      "sourceId": "triton-server",
+      "source": "Triton Inference Server",
+      "category": "运行基础",
+      "kind": "版本",
+      "title": "Triton Inference Server v2.76.0",
+      "publishedAt": "2026-12-22T22:01:35.000Z",
+      "url": "https://github.com/triton-inference-server/server/releases/tag/v2.76.0"
+    },
+    {
+      "id": "a614a978f66032b0aecf",
+      "sourceId": "litellm",
+      "source": "LiteLLM",
+      "category": "Agent Runtime",
+      "kind": "版本",
+      "title": "LiteLLM v1.115.0",
+      "publishedAt": "2026-12-22T21:49:52.000Z",
+      "url": "https://github.com/BerriAI/litellm/releases/tag/v1.115.0"
+    },
+    {
+      "id": "3b95a351572b209252c5",
+      "sourceId": "livekit-agents",
+      "source": "LiveKit Agents",
+      "category": "Agent Runtime",
+      "kind": "版本",
+      "title": "LiveKit Agents 1.9.7",
+      "publishedAt": "2026-12-22T21:06:19.000Z",
+      "url": "https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.7"
+    },
+    {
+      "id": "75fb7a61715ffbca666d",
+      "sourceId": "claude-agent-sdk",
+      "source": "Claude Agent SDK",
+      "category": "智能体",
+      "kind": "版本",
+      "title": "Claude Agent SDK v0.2.203",
+      "publishedAt": "2026-12-22T19:29:39.000Z",
+      "url": "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.203"
+    },
+    {
+      "id": "485b3725f878d0a2ea3e",
+      "sourceId": "openai-news",
+      "source": "OpenAI News",
+      "category": "行业动态",
+      "kind": "文章",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "publishedAt": "2026-12-22T19:00:00.000Z",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates"
+    },
+    {
+      "id": "41f69273b0f052fc3017",
+      "sourceId": "langgraph",
+      "source": "LangGraph",
+      "category": "智能体",
+      "kind": "版本",
+      "title": "LangGraph 1.3.6",
+      "publishedAt": "2026-12-22T18:54:43.000Z",
+      "url": "https://github.com/langchain-ai/langgraph/releases/tag/1.3.6"
+    },
+    {
+      "id": "bb45041cbcc5558b91ce",
+      "sourceId": "claude-code",
+      "source": "Claude Code",
+      "category": "开发工具",
+      "kind": "版本",
+      "title": "Claude Code v2.1.356",
+      "publishedAt": "2026-12-22T18:45:18.000Z",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.356"
+    },
+    {
+      "id": "4d01301b1d80e278d57a",
+      "sourceId": "cloudflare-ai",
+      "source": "Cloudflare AI",
+      "category": "运行基础",
+      "kind": "文章",
+      "title": "Lessons from the front lines: Defending against AI-powered cyber attacks",
+      "publishedAt": "2026-12-22T17:10:18.000Z",
+      "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/"
+    },
+    {
+      "id": "3afb74a181bc38d2162d",
+      "sourceId": "hf-nvidia",
+      "source": "NVIDIA Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+      "publishedAt": "2026-12-22T16:14:25.000Z",
+      "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF"
+    },
+    {
+      "id": "55a0adcd6d2da9768ea1",
+      "sourceId": "google-research",
+      "source": "Google Research",
+      "category": "研究与模型",
+      "kind": "文章",
+      "title": "Embedding-free topic discovery in Google Shopping",
+      "publishedAt": "2026-12-22T15:57:40.000Z",
+      "url": "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/"
+    },
+    {
+      "id": "ba46d7a17d55d31a200d",
+      "sourceId": "vercel-ai-sdk",
+      "source": "Vercel AI SDK",
+      "category": "Agent Runtime",
+      "kind": "版本",
+      "title": "Vercel AI SDK 7.1.18",
+      "publishedAt": "2026-12-22T15:43:05.000Z",
+      "url": "https://github.com/vercel/ai/releases/tag/ai%407.1.18"
+    },
+    {
+      "id": "ca05d0641b14474e02db",
+      "sourceId": "langfuse",
+      "source": "Langfuse",
+      "category": "评测",
+      "kind": "版本",
+      "title": "Langfuse v4.103.0",
+      "publishedAt": "2026-12-22T14:15:22.000Z",
+      "url": "https://github.com/langfuse/langfuse/releases/tag/v4.103.0"
+    },
+    {
+      "id": "3df0162a4f68cdb9525d",
+      "sourceId": "deepmind-news",
+      "source": "Google DeepMind",
+      "category": "研究与模型",
+      "kind": "文章",
+      "title": "Bringing real-time security oversight to AI agents",
+      "publishedAt": "2026-12-22T14:02:46.000Z",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
+    },
+    {
+      "id": "9b27b5b3bf1b2fc1216a",
+      "sourceId": "langfuse",
+      "source": "Langfuse",
+      "category": "评测",
+      "kind": "版本",
+      "title": "Langfuse v4.102.0",
+      "publishedAt": "2026-12-22T12:38:59.000Z",
+      "url": "https://github.com/langfuse/langfuse/releases/tag/v4.102.0"
+    },
+    {
+      "id": "bcb138e2775990be6991",
+      "sourceId": "openai-news",
+      "source": "OpenAI News",
+      "category": "行业动态",
+      "kind": "文章",
+      "title": "An update on OpenAI’s approach to safety cases",
+      "publishedAt": "2026-12-22T12:00:00.000Z",
+      "url": "https://openai.com/index/openai-safety-cases-update"
+    },
+    {
+      "id": "845682acaf391add6881",
+      "sourceId": "opencode",
+      "source": "OpenCode",
+      "category": "开发工具",
+      "kind": "版本",
+      "title": "OpenCode v2.6.7",
+      "publishedAt": "2026-12-22T10:06:34.000Z",
+      "url": "https://github.com/anomalyco/opencode/releases/tag/v2.6.7"
+    },
+    {
       "id": "b2de9dcb4aa1db173f6f",
       "sourceId": "claude-agent-sdk",
       "source": "Claude Agent SDK",
@@ -650,6 +1180,26 @@
       "title": "OpenCode v2.6.6",
       "publishedAt": "2026-12-20T07:28:46.000Z",
       "url": "https://github.com/anomalyco/opencode/releases/tag/v2.6.6"
+    },
+    {
+      "id": "b21cb0d85f9e64a722cf",
+      "sourceId": "hf-nvidia",
+      "source": "NVIDIA Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "NVIDIA-Nemotron-Labs-Dory2.0-4B-NVFP4",
+      "publishedAt": "2026-12-20T00:57:35.000Z",
+      "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-NVFP4"
+    },
+    {
+      "id": "28eb1568de6ea029d114",
+      "sourceId": "hf-nvidia",
+      "source": "NVIDIA Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
+      "publishedAt": "2026-12-20T00:56:37.000Z",
+      "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16"
     },
     {
       "id": "7a34d46309fc0d767503",
@@ -8840,16 +9390,6 @@
       "title": "MiniMax-H3-Image-PE",
       "publishedAt": "2026-11-08T15:35:23.000Z",
       "url": "https://huggingface.co/MiniMaxAI/MiniMax-H3-Image-PE"
-    },
-    {
-      "id": "c3042283ca600ff9288c",
-      "sourceId": "agent-framework",
-      "source": "Microsoft Agent Framework",
-      "category": "智能体",
-      "kind": "版本",
-      "title": "Microsoft Agent Framework 1.25.0",
-      "publishedAt": "2026-11-07T15:52:42.000Z",
-      "url": "https://github.com/microsoft/agent-framework/releases/tag/python-1.25.0"
     }
   ]
 }
