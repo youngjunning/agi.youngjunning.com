@@ -2,6 +2,16 @@
   "schemaVersion": 1,
   "items": [
     {
+      "id": "ef75cfdbe7cac5c043d5",
+      "sourceId": "hf-baai",
+      "source": "BAAI Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "Innata-0-WAM-RoboCasa365-FP8-RTN",
+      "publishedAt": "2026-12-23T12:09:16.000Z",
+      "url": "https://huggingface.co/BAAI/Innata-0-WAM-RoboCasa365-FP8-RTN"
+    },
+    {
       "id": "3afb74a181bc38d2162d",
       "sourceId": "hf-nvidia",
       "source": "NVIDIA Models",
@@ -10,6 +20,26 @@
       "title": "NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
       "publishedAt": "2026-12-22T16:14:25.000Z",
       "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF"
+    },
+    {
+      "id": "fe04c3024e343c7731c5",
+      "sourceId": "hf-tencent",
+      "source": "Tencent Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "Hy4.1-flash-INT4",
+      "publishedAt": "2026-12-22T12:28:13.000Z",
+      "url": "https://huggingface.co/tencent/Hy4.1-flash-INT4"
+    },
+    {
+      "id": "c25d7c5d499037655a7c",
+      "sourceId": "hf-tencent",
+      "source": "Tencent Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "Hy4.1-flash",
+      "publishedAt": "2026-12-22T12:27:47.000Z",
+      "url": "https://huggingface.co/tencent/Hy4.1-flash"
     },
     {
       "id": "34b10d7ae04ebc1321b6",
@@ -1072,6 +1102,36 @@
       "url": "https://huggingface.co/ibm-granite/granite-vision-5.0-4b-GGUF"
     },
     {
+      "id": "36246a8c730bac55254e",
+      "sourceId": "hf-zai-org",
+      "source": "Z.ai Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "GLM-5.4-BF16",
+      "publishedAt": "2026-12-01T12:45:26.000Z",
+      "url": "https://huggingface.co/zai-org/GLM-5.4-BF16"
+    },
+    {
+      "id": "76db316bfc8eb9d98641",
+      "sourceId": "hf-zai-org",
+      "source": "Z.ai Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "GLM-5.4",
+      "publishedAt": "2026-12-01T12:44:53.000Z",
+      "url": "https://huggingface.co/zai-org/GLM-5.4"
+    },
+    {
+      "id": "94bf2eaec67c5f97b9a6",
+      "sourceId": "hf-zai-org",
+      "source": "Z.ai Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "GLM-5.4-FP8",
+      "publishedAt": "2026-12-01T12:44:34.000Z",
+      "url": "https://huggingface.co/zai-org/GLM-5.4-FP8"
+    },
+    {
       "id": "638e4d02c75fdd85d39c",
       "sourceId": "hf-google",
       "source": "Google Models",
@@ -1310,6 +1370,16 @@
       "title": "MiniCPM5-15B-A2.5B-Q4_K_M-LCO-GGUF",
       "publishedAt": "2026-11-26T10:16:48.000Z",
       "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B-Q4_K_M-LCO-GGUF"
+    },
+    {
+      "id": "fe2e01795d93baaecabc",
+      "sourceId": "hf-nvidia",
+      "source": "NVIDIA Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "ADEPT",
+      "publishedAt": "2026-11-26T09:54:50.000Z",
+      "url": "https://huggingface.co/nvidia/ADEPT"
     },
     {
       "id": "664609cd9c71198e6995",
@@ -3000,26 +3070,6 @@
       "title": "dspark_qwen3_14b_block7",
       "publishedAt": "2026-06-28T12:25:33.000Z",
       "url": "https://huggingface.co/deepseek-ai/dspark_qwen3_14b_block7"
-    },
-    {
-      "id": "8a255abcc5f64078692c",
-      "sourceId": "qwen-models",
-      "source": "Qwen Models",
-      "category": "研究与模型",
-      "kind": "模型仓库",
-      "title": "Qwen3-ForcedAligner-0.6B-hf",
-      "publishedAt": "2026-06-26T08:42:01.000Z",
-      "url": "https://huggingface.co/Qwen/Qwen3-ForcedAligner-0.6B-hf"
-    },
-    {
-      "id": "b2aa15b678d730bd074d",
-      "sourceId": "qwen-models",
-      "source": "Qwen Models",
-      "category": "研究与模型",
-      "kind": "模型仓库",
-      "title": "Qwen3-ASR-0.6B-hf",
-      "publishedAt": "2026-06-26T08:39:00.000Z",
-      "url": "https://huggingface.co/Qwen/Qwen3-ASR-0.6B-hf"
     }
   ]
 }
