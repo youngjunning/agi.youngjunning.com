@@ -252,6 +252,16 @@
       "url": "https://huggingface.co/BAAI/Innata-0-Hand"
     },
     {
+      "id": "113c93397d2c3e078794",
+      "sourceId": "hf-tencent",
+      "source": "Tencent Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "DeepSeek-V4.1-Flash-1214-DSpine2-b8",
+      "publishedAt": "2026-12-18T07:36:57.000Z",
+      "url": "https://huggingface.co/tencent/DeepSeek-V4.1-Flash-1214-DSpine2-b8"
+    },
+    {
       "id": "28ae8fee79717ec93010",
       "sourceId": "hf-nvidia",
       "source": "NVIDIA Models",
@@ -2970,106 +2980,6 @@
       "title": "tabfm-1.0.0-jax",
       "publishedAt": "2026-06-29T23:04:41.000Z",
       "url": "https://huggingface.co/google/tabfm-1.0.0-jax"
-    },
-    {
-      "id": "27d324df069815e3a5e3",
-      "sourceId": "deepseek-models",
-      "source": "DeepSeek Models",
-      "category": "研究与模型",
-      "kind": "模型仓库",
-      "title": "eagle3_gemma4_12b_ttt7",
-      "publishedAt": "2026-06-28T12:37:17.000Z",
-      "url": "https://huggingface.co/deepseek-ai/eagle3_gemma4_12b_ttt7"
-    },
-    {
-      "id": "8cc9ea139028318c4cb9",
-      "sourceId": "deepseek-models",
-      "source": "DeepSeek Models",
-      "category": "研究与模型",
-      "kind": "模型仓库",
-      "title": "eagle3_qwen3_14b_ttt7",
-      "publishedAt": "2026-06-28T12:36:20.000Z",
-      "url": "https://huggingface.co/deepseek-ai/eagle3_qwen3_14b_ttt7"
-    },
-    {
-      "id": "7f8567ec77fa4abf249f",
-      "sourceId": "deepseek-models",
-      "source": "DeepSeek Models",
-      "category": "研究与模型",
-      "kind": "模型仓库",
-      "title": "eagle3_qwen3_8b_ttt7",
-      "publishedAt": "2026-06-28T12:35:29.000Z",
-      "url": "https://huggingface.co/deepseek-ai/eagle3_qwen3_8b_ttt7"
-    },
-    {
-      "id": "a7c5725dec71abaa34ef",
-      "sourceId": "deepseek-models",
-      "source": "DeepSeek Models",
-      "category": "研究与模型",
-      "kind": "模型仓库",
-      "title": "eagle3_qwen3_4b_ttt7",
-      "publishedAt": "2026-06-28T12:34:59.000Z",
-      "url": "https://huggingface.co/deepseek-ai/eagle3_qwen3_4b_ttt7"
-    },
-    {
-      "id": "f8ea5e7e4d84d96f83f7",
-      "sourceId": "deepseek-models",
-      "source": "DeepSeek Models",
-      "category": "研究与模型",
-      "kind": "模型仓库",
-      "title": "dflash_gemma4_12b_block7",
-      "publishedAt": "2026-06-28T12:33:24.000Z",
-      "url": "https://huggingface.co/deepseek-ai/dflash_gemma4_12b_block7"
-    },
-    {
-      "id": "1e2fc16b6b7dcd7736c0",
-      "sourceId": "deepseek-models",
-      "source": "DeepSeek Models",
-      "category": "研究与模型",
-      "kind": "模型仓库",
-      "title": "dflash_qwen3_14b_block7",
-      "publishedAt": "2026-06-28T12:31:30.000Z",
-      "url": "https://huggingface.co/deepseek-ai/dflash_qwen3_14b_block7"
-    },
-    {
-      "id": "18a0cfaa912b6f5d6ee6",
-      "sourceId": "deepseek-models",
-      "source": "DeepSeek Models",
-      "category": "研究与模型",
-      "kind": "模型仓库",
-      "title": "dflash_qwen3_8b_block7",
-      "publishedAt": "2026-06-28T12:30:07.000Z",
-      "url": "https://huggingface.co/deepseek-ai/dflash_qwen3_8b_block7"
-    },
-    {
-      "id": "40878acbca1fb3c8f6ac",
-      "sourceId": "deepseek-models",
-      "source": "DeepSeek Models",
-      "category": "研究与模型",
-      "kind": "模型仓库",
-      "title": "dflash_qwen3_4b_block7",
-      "publishedAt": "2026-06-28T12:29:12.000Z",
-      "url": "https://huggingface.co/deepseek-ai/dflash_qwen3_4b_block7"
-    },
-    {
-      "id": "3e673cee336bd32f1caa",
-      "sourceId": "deepseek-models",
-      "source": "DeepSeek Models",
-      "category": "研究与模型",
-      "kind": "模型仓库",
-      "title": "dspark_gemma4_12b_block7",
-      "publishedAt": "2026-06-28T12:27:36.000Z",
-      "url": "https://huggingface.co/deepseek-ai/dspark_gemma4_12b_block7"
-    },
-    {
-      "id": "3308391701c1100916d4",
-      "sourceId": "deepseek-models",
-      "source": "DeepSeek Models",
-      "category": "研究与模型",
-      "kind": "模型仓库",
-      "title": "dspark_qwen3_14b_block7",
-      "publishedAt": "2026-06-28T12:25:33.000Z",
-      "url": "https://huggingface.co/deepseek-ai/dspark_qwen3_14b_block7"
     }
   ]
 }

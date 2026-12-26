@@ -2,6 +2,36 @@
   "schemaVersion": 1,
   "items": [
     {
+      "id": "c50be22723c3b556bcd6",
+      "sourceId": "mcp-servers",
+      "source": "MCP Servers",
+      "category": "Agent Runtime",
+      "kind": "版本",
+      "title": "MCP Servers v2.10.0",
+      "publishedAt": "2026-12-25T23:44:00.000Z",
+      "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.10.0"
+    },
+    {
+      "id": "c65fdced01abb5267a56",
+      "sourceId": "vllm",
+      "source": "vLLM",
+      "category": "运行基础",
+      "kind": "版本",
+      "title": "vLLM v0.36.0",
+      "publishedAt": "2026-12-25T10:21:27.000Z",
+      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0"
+    },
+    {
+      "id": "68e904ba553a2f0dabff",
+      "sourceId": "browserless",
+      "source": "Browserless",
+      "category": "Browser Agent",
+      "kind": "版本",
+      "title": "Browserless v2.68.0",
+      "publishedAt": "2026-12-25T09:15:57.000Z",
+      "url": "https://github.com/browserless/browserless/releases/tag/v2.68.0"
+    },
+    {
       "id": "ebf483e09d0479babda8",
       "sourceId": "arxiv-ai",
       "source": "arXiv cs.AI",
@@ -2550,6 +2580,16 @@
       "title": "Introducing GPT-Live-1.2 with full-duplex video",
       "publishedAt": "2026-12-18T08:00:00.000Z",
       "url": "https://openai.com/index/introducing-gpt-live-1-2"
+    },
+    {
+      "id": "113c93397d2c3e078794",
+      "sourceId": "hf-tencent",
+      "source": "Tencent Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "DeepSeek-V4.1-Flash-1214-DSpine2-b8",
+      "publishedAt": "2026-12-18T07:36:57.000Z",
+      "url": "https://huggingface.co/tencent/DeepSeek-V4.1-Flash-1214-DSpine2-b8"
     },
     {
       "id": "820179cedc73c6960c32",
@@ -10000,136 +10040,6 @@
       "title": "MCP Servers v2.4.0",
       "publishedAt": "2026-11-11T07:07:16.000Z",
       "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.4.0"
-    },
-    {
-      "id": "19b4fcb1faac9c9bdbcc",
-      "sourceId": "hugging-face",
-      "source": "Hugging Face Blog",
-      "category": "研究与模型",
-      "kind": "文章",
-      "title": "BotPsy: On-Device Personal Assistant with a Sub-Billion-Parameter Agentic Language Model",
-      "publishedAt": "2026-11-11T05:01:16.000Z",
-      "url": "https://huggingface.co/blog/qvac/botpsy"
-    },
-    {
-      "id": "1be5cb53348df56b1178",
-      "sourceId": "browser-use",
-      "source": "Browser Use",
-      "category": "Browser Agent",
-      "kind": "版本",
-      "title": "Browser Use 1.0.2",
-      "publishedAt": "2026-11-11T04:00:00.000Z",
-      "url": "https://github.com/browser-use/browser-use/releases/tag/1.0.2"
-    },
-    {
-      "id": "11568aa8dfcf9a3c0750",
-      "sourceId": "hugging-face",
-      "source": "Hugging Face Blog",
-      "category": "研究与模型",
-      "kind": "文章",
-      "title": "Token Pooling-Aware Training for Multi-Vector Embedding Models",
-      "publishedAt": "2026-11-11T00:00:00.000Z",
-      "url": "https://huggingface.co/blog/token-pooling"
-    },
-    {
-      "id": "55ff14dc4213127df72a",
-      "sourceId": "openai-news",
-      "source": "OpenAI News",
-      "category": "行业动态",
-      "kind": "文章",
-      "title": "JioStar’s chief architect on AI discovery at 500M-user scale",
-      "publishedAt": "2026-11-11T00:00:00.000Z",
-      "url": "https://openai.com/index/jiostar-vijay-seshadri"
-    },
-    {
-      "id": "e1742b0ed40ea563844b",
-      "sourceId": "microsoft-research",
-      "source": "Microsoft Research",
-      "category": "研究与模型",
-      "kind": "文章",
-      "title": "Lazare, veni foras: Reprogramming Dormant Neurons to Backdoor AI Agents",
-      "publishedAt": "2026-11-10T20:52:56.000Z",
-      "url": "https://www.microsoft.com/en-us/research/blog/lazare-veni-foras-reprogramming-dormant-neurons-to-backdoor-ai-agents/"
-    },
-    {
-      "id": "6d8eb3bcd497222db158",
-      "sourceId": "deepmind-news",
-      "source": "Google DeepMind",
-      "category": "研究与模型",
-      "kind": "文章",
-      "title": "Gemini 4 Carbon is now available",
-      "publishedAt": "2026-11-10T16:03:47.000Z",
-      "url": "https://deepmind.google/blog/gemini-4-carbon-is-now-available/"
-    },
-    {
-      "id": "9ccf20ad200fc0ba5e4f",
-      "sourceId": "nvidia-ai",
-      "source": "NVIDIA AI",
-      "category": "运行基础",
-      "kind": "文章",
-      "title": "NVIDIA Expands Open Source Commitment With OpenShell Contribution and New AI Infrastructure",
-      "publishedAt": "2026-11-10T16:00:03.000Z",
-      "url": "https://blogs.nvidia.com/blog/open-source-openshell-infrastructure/"
-    },
-    {
-      "id": "f321c904268bcef29356",
-      "sourceId": "deepmind-news",
-      "source": "Google DeepMind",
-      "category": "研究与模型",
-      "kind": "文章",
-      "title": "Introducing AlphaProof Code: a breakthrough in verifying complex software at depth",
-      "publishedAt": "2026-11-10T12:02:28.000Z",
-      "url": "https://deepmind.google/blog/introducing-alphaproof-code/"
-    },
-    {
-      "id": "0f0020abcf733229d29f",
-      "sourceId": "openai-news",
-      "source": "OpenAI News",
-      "category": "行业动态",
-      "kind": "文章",
-      "title": "Helping caregivers use AI in everyday life",
-      "publishedAt": "2026-11-10T12:00:00.000Z",
-      "url": "https://openai.com/index/helping-caregivers-use-ai-in-everyday-life"
-    },
-    {
-      "id": "d0f9bf46fa9dba7cc8ef",
-      "sourceId": "deepmind-news",
-      "source": "Google DeepMind",
-      "category": "研究与模型",
-      "kind": "文章",
-      "title": "Opening the datasets behind our AI weather models",
-      "publishedAt": "2026-11-10T11:13:04.000Z",
-      "url": "https://deepmind.google/blog/opening-the-datasets-behind-our-ai-weather-models/"
-    },
-    {
-      "id": "991ad48e8559b2fefa9f",
-      "sourceId": "openai-news",
-      "source": "OpenAI News",
-      "category": "行业动态",
-      "kind": "文章",
-      "title": "Introducing Businesses in ChatGPT",
-      "publishedAt": "2026-11-10T10:00:00.000Z",
-      "url": "https://openai.com/index/introducing-businesses-chatgpt"
-    },
-    {
-      "id": "69d4d9d74efa01629a6c",
-      "sourceId": "openai-news",
-      "source": "OpenAI News",
-      "category": "行业动态",
-      "kind": "文章",
-      "title": "Closing the AI guidance gap in education",
-      "publishedAt": "2026-11-10T09:00:00.000Z",
-      "url": "https://openai.com/index/closing-ai-guidance-gap-education"
-    },
-    {
-      "id": "f3fc54cd1d78c100d666",
-      "sourceId": "openai-news",
-      "source": "OpenAI News",
-      "category": "行业动态",
-      "kind": "文章",
-      "title": "Work at the Frontier: AI’s effect on freelance work",
-      "publishedAt": "2026-11-10T07:00:00.000Z",
-      "url": "https://openai.com/index/ai-effect-on-freelance-work"
     }
   ]
 }
