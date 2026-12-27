@@ -2970,16 +2970,6 @@
       "title": "Leanstral-1.5-119B-A6B",
       "publishedAt": "2026-07-01T16:43:19.000Z",
       "url": "https://huggingface.co/mistralai/Leanstral-1.5-119B-A6B"
-    },
-    {
-      "id": "962405b7232cbbdae706",
-      "sourceId": "hf-google",
-      "source": "Google Models",
-      "category": "研究与模型",
-      "kind": "模型仓库",
-      "title": "tabfm-1.0.0-jax",
-      "publishedAt": "2026-06-29T23:04:41.000Z",
-      "url": "https://huggingface.co/google/tabfm-1.0.0-jax"
     }
   ]
 }

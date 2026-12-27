@@ -2,6 +2,76 @@
   "schemaVersion": 1,
   "items": [
     {
+      "id": "4ec0235d92f4c691b563",
+      "sourceId": "vercel-ai-sdk",
+      "source": "Vercel AI SDK",
+      "category": "Agent Runtime",
+      "kind": "版本",
+      "title": "Vercel AI SDK 6.0.354",
+      "publishedAt": "2026-12-27T00:24:08.000Z",
+      "url": "https://github.com/vercel/ai/releases/tag/ai%406.0.354"
+    },
+    {
+      "id": "0c505cc81903b03f13e2",
+      "sourceId": "vercel-ai-sdk",
+      "source": "Vercel AI SDK",
+      "category": "Agent Runtime",
+      "kind": "版本",
+      "title": "Vercel AI SDK 5.0.304",
+      "publishedAt": "2026-12-27T00:21:35.000Z",
+      "url": "https://github.com/vercel/ai/releases/tag/ai%405.0.304"
+    },
+    {
+      "id": "542fdedfeb6c6819b52b",
+      "sourceId": "vercel-ai-sdk",
+      "source": "Vercel AI SDK",
+      "category": "Agent Runtime",
+      "kind": "版本",
+      "title": "Vercel AI SDK 7.1.21",
+      "publishedAt": "2026-12-27T00:16:50.000Z",
+      "url": "https://github.com/vercel/ai/releases/tag/ai%407.1.21"
+    },
+    {
+      "id": "cbd7ac12b29652ac1b7f",
+      "sourceId": "crewai",
+      "source": "CrewAI",
+      "category": "智能体",
+      "kind": "版本",
+      "title": "CrewAI 1.15.55",
+      "publishedAt": "2026-12-26T22:01:52.000Z",
+      "url": "https://github.com/crewAIInc/crewAI/releases/tag/1.15.55"
+    },
+    {
+      "id": "d19d1f91a927aae080ab",
+      "sourceId": "mcp-registry",
+      "source": "MCP Registry",
+      "category": "Agent Runtime",
+      "kind": "版本",
+      "title": "MCP Registry v1.8.44",
+      "publishedAt": "2026-12-26T19:31:42.000Z",
+      "url": "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.44"
+    },
+    {
+      "id": "f6bc9e950e628c8ccc09",
+      "sourceId": "mcp-registry",
+      "source": "MCP Registry",
+      "category": "Agent Runtime",
+      "kind": "版本",
+      "title": "MCP Registry v1.8.43",
+      "publishedAt": "2026-12-26T10:42:43.000Z",
+      "url": "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.43"
+    },
+    {
+      "id": "35a75cd4d3158323c0fd",
+      "sourceId": "qwen-code",
+      "source": "Qwen Code",
+      "category": "开发工具",
+      "kind": "版本",
+      "title": "Qwen Code v0.32.0",
+      "publishedAt": "2026-12-26T07:10:05.000Z",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.32.0"
+    },
+    {
       "id": "c50be22723c3b556bcd6",
       "sourceId": "mcp-servers",
       "source": "MCP Servers",
@@ -9960,86 +10030,6 @@
       "title": "Holiday Extras is rethinking what it can build with Codex",
       "publishedAt": "2026-11-12T09:30:00.000Z",
       "url": "https://openai.com/business/customer-stories/holidays-extras-codex"
-    },
-    {
-      "id": "cbda9238a3684b28e47a",
-      "sourceId": "hugging-face",
-      "source": "Hugging Face Blog",
-      "category": "研究与模型",
-      "kind": "文章",
-      "title": "The Definitive Fine-Tuning Guide for 3D Generation Models",
-      "publishedAt": "2026-11-12T00:00:00.000Z",
-      "url": "https://huggingface.co/blog/3d-lora-finetuning"
-    },
-    {
-      "id": "35bcc4b3dafe10f2abb0",
-      "sourceId": "openai-news",
-      "source": "OpenAI News",
-      "category": "行业动态",
-      "kind": "文章",
-      "title": "ChatGPT Ads increases its market presence in 44 countries",
-      "publishedAt": "2026-11-12T00:00:00.000Z",
-      "url": "https://openai.com/ads/blog/chatgpt-ads-increases-its-market-presence"
-    },
-    {
-      "id": "d7c1da8cb7dc41da688b",
-      "sourceId": "openai-news",
-      "source": "OpenAI News",
-      "category": "行业动态",
-      "kind": "文章",
-      "title": "Supporting research on AI and children’s safety",
-      "publishedAt": "2026-11-12T00:00:00.000Z",
-      "url": "https://openai.com/index/children-first-declaration"
-    },
-    {
-      "id": "65b96c238445cdedc96b",
-      "sourceId": "openai-news",
-      "source": "OpenAI News",
-      "category": "行业动态",
-      "kind": "文章",
-      "title": "Gilbert + Tobin rethinks the business of law with AI",
-      "publishedAt": "2026-11-12T00:00:00.000Z",
-      "url": "https://openai.com/index/gilbert-tobin-sam-nickless"
-    },
-    {
-      "id": "0f5c21881c737acb9dc8",
-      "sourceId": "google-research",
-      "source": "Google Research",
-      "category": "研究与模型",
-      "kind": "文章",
-      "title": "Using wearables to enable cardiovascular-kidney-metabolic (CKM) risk profiling for personalized coaching",
-      "publishedAt": "2026-11-11T19:54:00.000Z",
-      "url": "https://research.google/blog/using-wearables-to-enable-cardiovascular-kidney-metabolic-ckm-risk-profiling-for-personalized-coaching/"
-    },
-    {
-      "id": "833534b672b8daa32ace",
-      "sourceId": "deepmind-news",
-      "source": "Google DeepMind",
-      "category": "研究与模型",
-      "kind": "文章",
-      "title": "AlphaGenome 2: Deciphering how cells read DNA to better understand disease",
-      "publishedAt": "2026-11-11T15:00:15.000Z",
-      "url": "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/"
-    },
-    {
-      "id": "ac94b61a25ade5edbf71",
-      "sourceId": "openai-news",
-      "source": "OpenAI News",
-      "category": "行业动态",
-      "kind": "文章",
-      "title": "ChatGPT Plus for veterans and servicemembers",
-      "publishedAt": "2026-11-11T08:00:00.000Z",
-      "url": "https://openai.com/index/chatgpt-plus-for-veterans"
-    },
-    {
-      "id": "383e2012a7f16b656966",
-      "sourceId": "mcp-servers",
-      "source": "MCP Servers",
-      "category": "Agent Runtime",
-      "kind": "版本",
-      "title": "MCP Servers v2.4.0",
-      "publishedAt": "2026-11-11T07:07:16.000Z",
-      "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.4.0"
     }
   ]
 }
