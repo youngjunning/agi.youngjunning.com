@@ -2,6 +2,76 @@
   "schemaVersion": 1,
   "items": [
     {
+      "id": "6f451becc302a9ae7be1",
+      "sourceId": "hf-openbmb",
+      "source": "OpenBMB Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "MiniCPM-o-5",
+      "publishedAt": "2026-12-28T07:14:29.000Z",
+      "url": "https://huggingface.co/openbmb/MiniCPM-o-5"
+    },
+    {
+      "id": "29b9075b81092581906e",
+      "sourceId": "qwen-code",
+      "source": "Qwen Code",
+      "category": "开发工具",
+      "kind": "版本",
+      "title": "Qwen Code v0.33.1",
+      "publishedAt": "2026-12-28T03:28:24.000Z",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.33.1"
+    },
+    {
+      "id": "6d47c1abbe189f508b38",
+      "sourceId": "crewai",
+      "source": "CrewAI",
+      "category": "智能体",
+      "kind": "版本",
+      "title": "CrewAI 1.15.56",
+      "publishedAt": "2026-12-27T21:56:28.000Z",
+      "url": "https://github.com/crewAIInc/crewAI/releases/tag/1.15.56"
+    },
+    {
+      "id": "a696edd28276d6cb91fa",
+      "sourceId": "deepmind-news",
+      "source": "Google DeepMind",
+      "category": "研究与模型",
+      "kind": "文章",
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "publishedAt": "2026-12-27T14:50:31.000Z",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+    },
+    {
+      "id": "ff2adf8aeea4b81c6d45",
+      "sourceId": "langfuse",
+      "source": "Langfuse",
+      "category": "评测",
+      "kind": "版本",
+      "title": "Langfuse v3.227.3",
+      "publishedAt": "2026-12-27T10:42:46.000Z",
+      "url": "https://github.com/langfuse/langfuse/releases/tag/v3.227.3"
+    },
+    {
+      "id": "c1bb40a52386089ec6db",
+      "sourceId": "mcp-registry",
+      "source": "MCP Registry",
+      "category": "Agent Runtime",
+      "kind": "版本",
+      "title": "MCP Registry v1.8.45",
+      "publishedAt": "2026-12-27T09:48:08.000Z",
+      "url": "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.45"
+    },
+    {
+      "id": "e078129b11e237a8b2a5",
+      "sourceId": "langfuse",
+      "source": "Langfuse",
+      "category": "评测",
+      "kind": "版本",
+      "title": "Langfuse v4.106.0",
+      "publishedAt": "2026-12-27T07:14:49.000Z",
+      "url": "https://github.com/langfuse/langfuse/releases/tag/v4.106.0"
+    },
+    {
       "id": "4ec0235d92f4c691b563",
       "sourceId": "vercel-ai-sdk",
       "source": "Vercel AI SDK",
@@ -928,7 +998,7 @@
       "category": "研究与模型",
       "kind": "文章",
       "title": "Transforming raw NMR spectra into precise molecular structures",
-      "publishedAt": "2026-12-23T15:21:10.000Z",
+      "publishedAt": "2026-12-23T15:21:00.000Z",
       "url": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/"
     },
     {
@@ -9960,76 +10030,6 @@
       "title": "Microsoft Agent Framework 1.26.0",
       "publishedAt": "2026-11-13T08:28:16.000Z",
       "url": "https://github.com/microsoft/agent-framework/releases/tag/python-1.26.0"
-    },
-    {
-      "id": "f53e953e53520ae1eafd",
-      "sourceId": "claude-agent-sdk",
-      "source": "Claude Agent SDK",
-      "category": "智能体",
-      "kind": "版本",
-      "title": "Claude Agent SDK v0.2.181",
-      "publishedAt": "2026-11-12T23:11:10.000Z",
-      "url": "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.181"
-    },
-    {
-      "id": "c3059e05e75e3c250c5d",
-      "sourceId": "google-adk",
-      "source": "Google ADK",
-      "category": "智能体",
-      "kind": "版本",
-      "title": "Google ADK v2.14.1",
-      "publishedAt": "2026-11-12T21:30:11.000Z",
-      "url": "https://github.com/google/adk-python/releases/tag/v2.14.1"
-    },
-    {
-      "id": "84ec87286cb35a64f463",
-      "sourceId": "hugging-face",
-      "source": "Hugging Face Blog",
-      "category": "研究与模型",
-      "kind": "文章",
-      "title": "LLMON: An LLM-Native Markup Language, now in Granite 4.1 3B and 8B",
-      "publishedAt": "2026-11-12T19:07:35.000Z",
-      "url": "https://huggingface.co/blog/ibm-granite/llmon-an-llm-native-markup-language-now-in-granite"
-    },
-    {
-      "id": "c7a410ad3b8628097c72",
-      "sourceId": "deepmind-news",
-      "source": "Google DeepMind",
-      "category": "研究与模型",
-      "kind": "文章",
-      "title": "Introducing Gemini 4 Hydrogen",
-      "publishedAt": "2026-11-12T18:00:50.000Z",
-      "url": "https://deepmind.google/blog/introducing-gemini-4-hydrogen/"
-    },
-    {
-      "id": "6c692ff74ed43d907daa",
-      "sourceId": "browser-use",
-      "source": "Browser Use",
-      "category": "Browser Agent",
-      "kind": "版本",
-      "title": "Browser Use 1.0.3",
-      "publishedAt": "2026-11-12T16:52:54.000Z",
-      "url": "https://github.com/browser-use/browser-use/releases/tag/1.0.3"
-    },
-    {
-      "id": "b9840fd67063a36a400d",
-      "sourceId": "openai-news",
-      "source": "OpenAI News",
-      "category": "行业动态",
-      "kind": "文章",
-      "title": "Gondola doubles revenue as its team builds more with Codex",
-      "publishedAt": "2026-11-12T12:00:00.000Z",
-      "url": "https://openai.com/business/customer-stories/gondola"
-    },
-    {
-      "id": "4922ca6fb0dd92994c34",
-      "sourceId": "openai-news",
-      "source": "OpenAI News",
-      "category": "行业动态",
-      "kind": "文章",
-      "title": "Holiday Extras is rethinking what it can build with Codex",
-      "publishedAt": "2026-11-12T09:30:00.000Z",
-      "url": "https://openai.com/business/customer-stories/holidays-extras-codex"
     }
   ]
 }

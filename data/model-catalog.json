@@ -2,6 +2,16 @@
   "schemaVersion": 1,
   "items": [
     {
+      "id": "6f451becc302a9ae7be1",
+      "sourceId": "hf-openbmb",
+      "source": "OpenBMB Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "MiniCPM-o-5",
+      "publishedAt": "2026-12-28T07:14:29.000Z",
+      "url": "https://huggingface.co/openbmb/MiniCPM-o-5"
+    },
+    {
       "id": "ef75cfdbe7cac5c043d5",
       "sourceId": "hf-baai",
       "source": "BAAI Models",
