@@ -2,6 +2,126 @@
   "schemaVersion": 1,
   "items": [
     {
+      "id": "47aba6036242674e2d1a",
+      "sourceId": "trl",
+      "source": "Hugging Face TRL",
+      "category": "运行基础",
+      "kind": "版本",
+      "title": "Hugging Face TRL v1.21.0",
+      "publishedAt": "2026-12-29T07:03:57.000Z",
+      "url": "https://github.com/huggingface/trl/releases/tag/v1.21.0"
+    },
+    {
+      "id": "662524ae63ed74f37ccb",
+      "sourceId": "vercel-ai-sdk",
+      "source": "Vercel AI SDK",
+      "category": "Agent Runtime",
+      "kind": "版本",
+      "title": "Vercel AI SDK 6.0.355",
+      "publishedAt": "2026-12-29T02:23:42.000Z",
+      "url": "https://github.com/vercel/ai/releases/tag/ai%406.0.355"
+    },
+    {
+      "id": "93aa32f7d2fc376f9b30",
+      "sourceId": "vercel-ai-sdk",
+      "source": "Vercel AI SDK",
+      "category": "Agent Runtime",
+      "kind": "版本",
+      "title": "Vercel AI SDK 7.1.22",
+      "publishedAt": "2026-12-29T02:12:22.000Z",
+      "url": "https://github.com/vercel/ai/releases/tag/ai%407.1.22"
+    },
+    {
+      "id": "d0608265079d9d84e9ba",
+      "sourceId": "qwen-code",
+      "source": "Qwen Code",
+      "category": "开发工具",
+      "kind": "版本",
+      "title": "Qwen Code v0.34.0",
+      "publishedAt": "2026-12-29T01:00:39.000Z",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.34.0"
+    },
+    {
+      "id": "d7b20e1f6798897009ef",
+      "sourceId": "mcp-registry",
+      "source": "MCP Registry",
+      "category": "Agent Runtime",
+      "kind": "版本",
+      "title": "MCP Registry v1.8.48",
+      "publishedAt": "2026-12-29T00:52:28.000Z",
+      "url": "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.48"
+    },
+    {
+      "id": "7af2bfedfde74ba74d88",
+      "sourceId": "mcp-registry",
+      "source": "MCP Registry",
+      "category": "Agent Runtime",
+      "kind": "版本",
+      "title": "MCP Registry v1.8.47",
+      "publishedAt": "2026-12-28T19:05:53.000Z",
+      "url": "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.47"
+    },
+    {
+      "id": "3c28b3b6a773329cb1f7",
+      "sourceId": "hf-nvidia",
+      "source": "NVIDIA Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "NVIDIA-Nemotron-Labs-Dory2.0-4B-NVFP4-GGUF",
+      "publishedAt": "2026-12-28T18:57:24.000Z",
+      "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-NVFP4-GGUF"
+    },
+    {
+      "id": "229edff2019992d05122",
+      "sourceId": "phoenix",
+      "source": "Arize Phoenix",
+      "category": "评测",
+      "kind": "版本",
+      "title": "Arize Phoenix 23.4.0",
+      "publishedAt": "2026-12-28T18:37:46.000Z",
+      "url": "https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-v23.4.0"
+    },
+    {
+      "id": "9a26a354f9dc5006e579",
+      "sourceId": "pydantic-ai",
+      "source": "Pydantic AI",
+      "category": "智能体",
+      "kind": "版本",
+      "title": "Pydantic AI v2.85.0",
+      "publishedAt": "2026-12-28T17:07:56.000Z",
+      "url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.85.0"
+    },
+    {
+      "id": "bb655b0433d72ed23b91",
+      "sourceId": "google-ai",
+      "source": "Google AI",
+      "category": "行业动态",
+      "kind": "文章",
+      "title": "6 ways to stick to your 2027 resolutions with Search",
+      "publishedAt": "2026-12-28T16:00:00.000Z",
+      "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/"
+    },
+    {
+      "id": "b01083318913ca4177e3",
+      "sourceId": "mcp-registry",
+      "source": "MCP Registry",
+      "category": "Agent Runtime",
+      "kind": "版本",
+      "title": "MCP Registry v1.8.46",
+      "publishedAt": "2026-12-28T10:40:41.000Z",
+      "url": "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.46"
+    },
+    {
+      "id": "596139b4a9b80c05a839",
+      "sourceId": "opencompass",
+      "source": "OpenCompass",
+      "category": "评测",
+      "kind": "版本",
+      "title": "OpenCompass 0.5.6",
+      "publishedAt": "2026-12-28T09:03:51.000Z",
+      "url": "https://github.com/open-compass/opencompass/releases/tag/0.5.6"
+    },
+    {
       "id": "6f451becc302a9ae7be1",
       "sourceId": "hf-openbmb",
       "source": "OpenBMB Models",
@@ -9950,86 +10070,6 @@
       "title": "Browser Use 1.0.5",
       "publishedAt": "2026-11-14T08:24:22.000Z",
       "url": "https://github.com/browser-use/browser-use/releases/tag/1.0.5"
-    },
-    {
-      "id": "d1bcbccd3ba832570098",
-      "sourceId": "playwright",
-      "source": "Playwright",
-      "category": "Computer Use",
-      "kind": "版本",
-      "title": "Playwright v1.65.1",
-      "publishedAt": "2026-11-13T21:46:58.000Z",
-      "url": "https://github.com/microsoft/playwright/releases/tag/v1.65.1"
-    },
-    {
-      "id": "91490ca0fb8397562c17",
-      "sourceId": "claude-agent-sdk",
-      "source": "Claude Agent SDK",
-      "category": "智能体",
-      "kind": "版本",
-      "title": "Claude Agent SDK v0.2.182",
-      "publishedAt": "2026-11-13T21:44:32.000Z",
-      "url": "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.182"
-    },
-    {
-      "id": "a3b62df9f23e2d53aec1",
-      "sourceId": "browser-use",
-      "source": "Browser Use",
-      "category": "Browser Agent",
-      "kind": "版本",
-      "title": "Browser Use 1.0.4",
-      "publishedAt": "2026-11-13T20:50:13.000Z",
-      "url": "https://github.com/browser-use/browser-use/releases/tag/1.0.4"
-    },
-    {
-      "id": "bea6f68aca51de60ac08",
-      "sourceId": "google-research",
-      "source": "Google Research",
-      "category": "研究与模型",
-      "kind": "文章",
-      "title": "Advancing science & engineering with Antigravity’s /teamwork",
-      "publishedAt": "2026-11-13T20:47:18.000Z",
-      "url": "https://research.google/blog/advancing-science-engineering-with-antigravitys-teamwork-feature/"
-    },
-    {
-      "id": "7d4d71d056da02862d0b",
-      "sourceId": "openai-news",
-      "source": "OpenAI News",
-      "category": "行业动态",
-      "kind": "文章",
-      "title": "Introducing ChatGPT Wallet",
-      "publishedAt": "2026-11-13T15:00:00.000Z",
-      "url": "https://openai.com/index/introducing-chatgpt-wallet"
-    },
-    {
-      "id": "a1c4ce12170e4f18f3a7",
-      "sourceId": "transformers",
-      "source": "Transformers",
-      "category": "研究与模型",
-      "kind": "版本",
-      "title": "Transformers v5.23.0",
-      "publishedAt": "2026-11-13T14:10:57.000Z",
-      "url": "https://github.com/huggingface/transformers/releases/tag/v5.23.0"
-    },
-    {
-      "id": "a84b976146b2b92a56b2",
-      "sourceId": "peft",
-      "source": "Hugging Face PEFT",
-      "category": "运行基础",
-      "kind": "版本",
-      "title": "Hugging Face PEFT v0.21.3",
-      "publishedAt": "2026-11-13T10:11:36.000Z",
-      "url": "https://github.com/huggingface/peft/releases/tag/v0.21.3"
-    },
-    {
-      "id": "cc868e3ee4201aef7201",
-      "sourceId": "agent-framework",
-      "source": "Microsoft Agent Framework",
-      "category": "智能体",
-      "kind": "版本",
-      "title": "Microsoft Agent Framework 1.26.0",
-      "publishedAt": "2026-11-13T08:28:16.000Z",
-      "url": "https://github.com/microsoft/agent-framework/releases/tag/python-1.26.0"
     }
   ]
 }

@@ -2,6 +2,16 @@
   "schemaVersion": 1,
   "items": [
     {
+      "id": "3c28b3b6a773329cb1f7",
+      "sourceId": "hf-nvidia",
+      "source": "NVIDIA Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "NVIDIA-Nemotron-Labs-Dory2.0-4B-NVFP4-GGUF",
+      "publishedAt": "2026-12-28T18:57:24.000Z",
+      "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-NVFP4-GGUF"
+    },
+    {
       "id": "6f451becc302a9ae7be1",
       "sourceId": "hf-openbmb",
       "source": "OpenBMB Models",
@@ -2970,16 +2980,6 @@
       "title": "PAR",
       "publishedAt": "2026-07-03T00:07:55.000Z",
       "url": "https://huggingface.co/ByteDance-Seed/PAR"
-    },
-    {
-      "id": "8d80cb94a02d997e5a85",
-      "sourceId": "mistral-models",
-      "source": "Mistral Models",
-      "category": "研究与模型",
-      "kind": "模型仓库",
-      "title": "Leanstral-1.5-119B-A6B",
-      "publishedAt": "2026-07-01T16:43:19.000Z",
-      "url": "https://huggingface.co/mistralai/Leanstral-1.5-119B-A6B"
     }
   ]
 }
