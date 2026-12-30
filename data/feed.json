@@ -2,6 +2,486 @@
   "schemaVersion": 1,
   "items": [
     {
+      "id": "7254016557c126e8026e",
+      "sourceId": "qwen-code",
+      "source": "Qwen Code",
+      "category": "开发工具",
+      "kind": "版本",
+      "title": "Qwen Code v0.35.0",
+      "publishedAt": "2026-12-30T05:02:05.000Z",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.35.0"
+    },
+    {
+      "id": "017379c83b548011f213",
+      "sourceId": "arxiv-lg",
+      "source": "arXiv cs.LG",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Optimizer Choice at Fixed Token and Time Budgets in Small Transformer and Mamba-2 Language Models",
+      "publishedAt": "2026-12-30T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.45397"
+    },
+    {
+      "id": "9cd206de68ed8c3a7729",
+      "sourceId": "arxiv-lg",
+      "source": "arXiv cs.LG",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Financial Time-Series Generation: A Systematic Survey of Taxonomy, Evaluation, Datasets, and Open Challenges",
+      "publishedAt": "2026-12-30T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.45402"
+    },
+    {
+      "id": "f3742b69c89b66fe157e",
+      "sourceId": "arxiv-cv",
+      "source": "arXiv cs.CV",
+      "category": "论文",
+      "kind": "论文",
+      "title": "GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction",
+      "publishedAt": "2026-12-30T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.45408"
+    },
+    {
+      "id": "94d67531f014ec118a3d",
+      "sourceId": "arxiv-lg",
+      "source": "arXiv cs.LG",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Data-Efficient Forecasting for Compressed Air Systems: Retraining Instead of More Data",
+      "publishedAt": "2026-12-30T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.45444"
+    },
+    {
+      "id": "016eff9b7a769fd87089",
+      "sourceId": "arxiv-cv",
+      "source": "arXiv cs.CV",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Sol-Attn2: Unifying Attention Sparsification and Quantization for Efficient Video Generation",
+      "publishedAt": "2026-12-30T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.45446"
+    },
+    {
+      "id": "f802920357b2f6928bf1",
+      "sourceId": "arxiv-cv",
+      "source": "arXiv cs.CV",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Towards Open-World Video World Models: A Benchmark for Scene and Object Consistency and Training-Free 3D Guidance",
+      "publishedAt": "2026-12-30T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.45474"
+    },
+    {
+      "id": "c7e56687eb4353a1c3fc",
+      "sourceId": "arxiv-ai",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "kind": "论文",
+      "title": "How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System",
+      "publishedAt": "2026-12-30T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.45484"
+    },
+    {
+      "id": "7b9d2c5127e324aaa30b",
+      "sourceId": "arxiv-ai",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "kind": "论文",
+      "title": "The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents",
+      "publishedAt": "2026-12-30T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.45506"
+    },
+    {
+      "id": "6386ef37e3081c91e8da",
+      "sourceId": "arxiv-lg",
+      "source": "arXiv cs.LG",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Recursive Inference for Test-Time Compute Allocation in Time-Series Foundation Models",
+      "publishedAt": "2026-12-30T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.45532"
+    },
+    {
+      "id": "b913e120c469db10dfc6",
+      "sourceId": "arxiv-cl",
+      "source": "arXiv cs.CL",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Steering with a Single Token Can Change a Language Model's Choice of Strategy",
+      "publishedAt": "2026-12-30T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.45557"
+    },
+    {
+      "id": "464fbcdf69cdcd38f480",
+      "sourceId": "arxiv-ai",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "kind": "论文",
+      "title": "From Prompt to Impact: A Multi-Agent System for Causal Analysis with Credibility-Gated Estimation",
+      "publishedAt": "2026-12-30T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.45560"
+    },
+    {
+      "id": "9be91b67e72afc0570a1",
+      "sourceId": "arxiv-lg",
+      "source": "arXiv cs.LG",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Rootstock-1B: Training a 1B Language Model from Scratch on One Consumer GPU",
+      "publishedAt": "2026-12-30T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.45579"
+    },
+    {
+      "id": "6beb2e93be7a88223f46",
+      "sourceId": "arxiv-lg",
+      "source": "arXiv cs.LG",
+      "category": "论文",
+      "kind": "论文",
+      "title": "ATOM: A Shared Interface for 3D Atomic Geometry in Large Language Models",
+      "publishedAt": "2026-12-30T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.45595"
+    },
+    {
+      "id": "42d51a2d6615d0368a4c",
+      "sourceId": "arxiv-lg",
+      "source": "arXiv cs.LG",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Identical Schedules with Different Accuracy: Evaluation of Time Quantum Prediction for Round Robin Scheduling Using Cluster Traces",
+      "publishedAt": "2026-12-30T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.45606"
+    },
+    {
+      "id": "118208f19846026e52c1",
+      "sourceId": "arxiv-lg",
+      "source": "arXiv cs.LG",
+      "category": "论文",
+      "kind": "论文",
+      "title": "When Offline Evaluation Picks the Wrong In-Context Agent",
+      "publishedAt": "2026-12-30T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.45616"
+    },
+    {
+      "id": "dc38737d15793f964c89",
+      "sourceId": "arxiv-cl",
+      "source": "arXiv cs.CL",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Did My Change Break the Agent? How Often Single-Run Testing Gets It Wrong",
+      "publishedAt": "2026-12-30T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.45641"
+    },
+    {
+      "id": "cdecf537ab9a47eb200b",
+      "sourceId": "arxiv-ai",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "kind": "论文",
+      "title": "RelShield: Maximally Permissive Shields for Tool-Using Agents over Relational Data",
+      "publishedAt": "2026-12-30T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.45692"
+    },
+    {
+      "id": "0a4e772e3832b55dbcc4",
+      "sourceId": "arxiv-cl",
+      "source": "arXiv cs.CL",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Deleted Rare Successes: Importance-Ratio Masking and Knowledge Collapse in Agentic RL",
+      "publishedAt": "2026-12-30T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.45716"
+    },
+    {
+      "id": "56caedd6c120a520625b",
+      "sourceId": "arxiv-ai",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Beyond Attack Success Rates: Understanding and Evaluating Cross-Agent Attacks with MASRange",
+      "publishedAt": "2026-12-30T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.45723"
+    },
+    {
+      "id": "01087e038757c5ceac62",
+      "sourceId": "arxiv-cv",
+      "source": "arXiv cs.CV",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Leveraging Large Multimodal Models for Road Safety Assessment: Data Mining and Risk Profiling Using Street-Level Imagery",
+      "publishedAt": "2026-12-30T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.45726"
+    },
+    {
+      "id": "ab83fbb6c768863b07fd",
+      "sourceId": "arxiv-cv",
+      "source": "arXiv cs.CV",
+      "category": "论文",
+      "kind": "论文",
+      "title": "JEPA's Last Exam: Benchmarking Decision-Relevant Distinctions in World Models",
+      "publishedAt": "2026-12-30T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.45727"
+    },
+    {
+      "id": "be1dadad5fd61d9fecbf",
+      "sourceId": "arxiv-ai",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Zero Wrong Actions Is Not Robustness: Multi-Objective Search for Stale-State Handoffs in LLM Agents",
+      "publishedAt": "2026-12-30T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.45789"
+    },
+    {
+      "id": "57740c8ac399753ec1a3",
+      "sourceId": "arxiv-ai",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "kind": "论文",
+      "title": "World Models as Version Spaces: Safe Tool Use under Hidden Rules",
+      "publishedAt": "2026-12-30T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.45800"
+    },
+    {
+      "id": "bf263c029ecc717cff59",
+      "sourceId": "arxiv-cv",
+      "source": "arXiv cs.CV",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Compile, Don't Render: Direct Code-to-Video Generation Without 3D Proxy",
+      "publishedAt": "2026-12-30T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.45812"
+    },
+    {
+      "id": "73ccc8a377311f10726a",
+      "sourceId": "arxiv-cv",
+      "source": "arXiv cs.CV",
+      "category": "论文",
+      "kind": "论文",
+      "title": "ActRehearse: Training-Free Robot Manipulation Video Generation via Simulated Action Replay",
+      "publishedAt": "2026-12-30T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.45857"
+    },
+    {
+      "id": "a72c0d86575116d57925",
+      "sourceId": "arxiv-cl",
+      "source": "arXiv cs.CL",
+      "category": "论文",
+      "kind": "论文",
+      "title": "MISROUTE: Calibrated Evaluation of User-Conditioned Tool-Use Trajectories",
+      "publishedAt": "2026-12-30T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.45866"
+    },
+    {
+      "id": "2c6f62c83eb05ddd02d2",
+      "sourceId": "arxiv-ai",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "kind": "论文",
+      "title": "TeamworkBench: A Paradigm-Agnostic Benchmark for Multi-Agent Collaboration in Minecraft",
+      "publishedAt": "2026-12-30T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.45869"
+    },
+    {
+      "id": "72b0f80397be0582b51b",
+      "sourceId": "arxiv-cv",
+      "source": "arXiv cs.CV",
+      "category": "论文",
+      "kind": "论文",
+      "title": "RobotEQ 4.0: Towards Counterfactual Social Proactive Intelligence in Embodied Agents",
+      "publishedAt": "2026-12-30T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.45889"
+    },
+    {
+      "id": "0f2094f726d1ac533b40",
+      "sourceId": "arxiv-cl",
+      "source": "arXiv cs.CL",
+      "category": "论文",
+      "kind": "论文",
+      "title": "PREVENT: Preventing Premature Handoff in Service Agents",
+      "publishedAt": "2026-12-30T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.45922"
+    },
+    {
+      "id": "44ee51dbcc6078a98acf",
+      "sourceId": "arxiv-cl",
+      "source": "arXiv cs.CL",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Does Looping Really Reduce Chain-of-Thought Length in Reasoning LLMs?",
+      "publishedAt": "2026-12-30T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.45939"
+    },
+    {
+      "id": "c0049a30a63532ee7c4a",
+      "sourceId": "arxiv-cl",
+      "source": "arXiv cs.CL",
+      "category": "论文",
+      "kind": "论文",
+      "title": "MemGist: Towards Autonomous Hybrid Memory for Large Language Models",
+      "publishedAt": "2026-12-30T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.45943"
+    },
+    {
+      "id": "b4be26374b542b5b3224",
+      "sourceId": "arxiv-cl",
+      "source": "arXiv cs.CL",
+      "category": "论文",
+      "kind": "论文",
+      "title": "How the storage format of methylation knowledge affects the accuracy and efficiency of AI agents",
+      "publishedAt": "2026-12-30T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.46034"
+    },
+    {
+      "id": "d77c43e9baf4076d410c",
+      "sourceId": "litellm",
+      "source": "LiteLLM",
+      "category": "Agent Runtime",
+      "kind": "版本",
+      "title": "LiteLLM v1.108.36",
+      "publishedAt": "2026-12-30T01:20:31.000Z",
+      "url": "https://github.com/BerriAI/litellm/releases/tag/v1.108.36"
+    },
+    {
+      "id": "12a457654f866b79595f",
+      "sourceId": "mcp-registry",
+      "source": "MCP Registry",
+      "category": "Agent Runtime",
+      "kind": "版本",
+      "title": "MCP Registry v1.8.59",
+      "publishedAt": "2026-12-30T00:14:17.000Z",
+      "url": "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.59"
+    },
+    {
+      "id": "c7d442de5e640f582529",
+      "sourceId": "litellm",
+      "source": "LiteLLM",
+      "category": "Agent Runtime",
+      "kind": "版本",
+      "title": "LiteLLM v1.116.0",
+      "publishedAt": "2026-12-29T23:57:19.000Z",
+      "url": "https://github.com/BerriAI/litellm/releases/tag/v1.116.0"
+    },
+    {
+      "id": "b184de536b8b224d25b0",
+      "sourceId": "vercel-ai-sdk",
+      "source": "Vercel AI SDK",
+      "category": "Agent Runtime",
+      "kind": "版本",
+      "title": "Vercel AI SDK 6.0.356",
+      "publishedAt": "2026-12-29T23:53:29.000Z",
+      "url": "https://github.com/vercel/ai/releases/tag/ai%406.0.356"
+    },
+    {
+      "id": "f311e05a8a6810c40395",
+      "sourceId": "vercel-ai-sdk",
+      "source": "Vercel AI SDK",
+      "category": "Agent Runtime",
+      "kind": "版本",
+      "title": "Vercel AI SDK 7.1.23",
+      "publishedAt": "2026-12-29T23:45:13.000Z",
+      "url": "https://github.com/vercel/ai/releases/tag/ai%407.1.23"
+    },
+    {
+      "id": "cabec38d297b88a382db",
+      "sourceId": "mcp-registry",
+      "source": "MCP Registry",
+      "category": "Agent Runtime",
+      "kind": "版本",
+      "title": "MCP Registry v1.8.58",
+      "publishedAt": "2026-12-29T23:16:23.000Z",
+      "url": "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.58"
+    },
+    {
+      "id": "51686387666f56a77941",
+      "sourceId": "inspect-ai",
+      "source": "Inspect AI",
+      "category": "评测",
+      "kind": "版本",
+      "title": "Inspect AI 0.3.299",
+      "publishedAt": "2026-12-29T21:36:11.000Z",
+      "url": "https://github.com/UKGovernmentBEIS/inspect_ai/releases/tag/0.3.299"
+    },
+    {
+      "id": "cd81847ebfd4119e9b86",
+      "sourceId": "mcp-registry",
+      "source": "MCP Registry",
+      "category": "Agent Runtime",
+      "kind": "版本",
+      "title": "MCP Registry v1.8.57",
+      "publishedAt": "2026-12-29T21:29:21.000Z",
+      "url": "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.57"
+    },
+    {
+      "id": "a9cd017e4f7046daa61a",
+      "sourceId": "phoenix",
+      "source": "Arize Phoenix",
+      "category": "评测",
+      "kind": "版本",
+      "title": "Arize Phoenix 23.5.0",
+      "publishedAt": "2026-12-29T18:44:52.000Z",
+      "url": "https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-v23.5.0"
+    },
+    {
+      "id": "96e693b35793415bfbca",
+      "sourceId": "hf-openbmb",
+      "source": "OpenBMB Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "MiniCPM-o-5_5-int4",
+      "publishedAt": "2026-12-29T17:02:12.000Z",
+      "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5-int4"
+    },
+    {
+      "id": "93a93f722c107fcdada2",
+      "sourceId": "langfuse",
+      "source": "Langfuse",
+      "category": "评测",
+      "kind": "版本",
+      "title": "Langfuse v4.107.0",
+      "publishedAt": "2026-12-29T16:04:48.000Z",
+      "url": "https://github.com/langfuse/langfuse/releases/tag/v4.107.0"
+    },
+    {
+      "id": "3a38614c1e110685cf66",
+      "sourceId": "google-ai",
+      "source": "Google AI",
+      "category": "行业动态",
+      "kind": "文章",
+      "title": "The latest AI news we announced in December 2026",
+      "publishedAt": "2026-12-29T15:00:00.000Z",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/"
+    },
+    {
+      "id": "2270658696fa7f50e7b7",
+      "sourceId": "google-ai",
+      "source": "Google AI",
+      "category": "行业动态",
+      "kind": "文章",
+      "title": "60 of our biggest announcements in 2026",
+      "publishedAt": "2026-12-29T15:00:00.000Z",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/"
+    },
+    {
+      "id": "5a8f6f27cae3a89bba0c",
+      "sourceId": "hf-openbmb",
+      "source": "OpenBMB Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "MiniCPM-o-5_5-VL-only-DSpark",
+      "publishedAt": "2026-12-29T10:15:28.000Z",
+      "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5-VL-only-DSpark"
+    },
+    {
+      "id": "1d61e4bb68272499e426",
+      "sourceId": "opencode",
+      "source": "OpenCode",
+      "category": "开发工具",
+      "kind": "版本",
+      "title": "OpenCode v2.7.0",
+      "publishedAt": "2026-12-29T08:51:22.000Z",
+      "url": "https://github.com/anomalyco/opencode/releases/tag/v2.7.0"
+    },
+    {
       "id": "47aba6036242674e2d1a",
       "sourceId": "trl",
       "source": "Hugging Face TRL",
@@ -130,6 +610,36 @@
       "title": "MiniCPM-o-5",
       "publishedAt": "2026-12-28T07:14:29.000Z",
       "url": "https://huggingface.co/openbmb/MiniCPM-o-5"
+    },
+    {
+      "id": "b9374b63065b50f097b2",
+      "sourceId": "hf-openbmb",
+      "source": "OpenBMB Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "MiniCPM-o-5_5",
+      "publishedAt": "2026-12-28T07:14:29.000Z",
+      "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5"
+    },
+    {
+      "id": "a25f4e4b9eae43a245a5",
+      "sourceId": "hf-openbmb",
+      "source": "OpenBMB Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "MiniCPM-o-5_5-gguf",
+      "publishedAt": "2026-12-28T05:08:38.000Z",
+      "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5-gguf"
+    },
+    {
+      "id": "77a6e7e585b75347c35d",
+      "sourceId": "hf-openbmb",
+      "source": "OpenBMB Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "MiniCPM-o-5_5-GPTQ",
+      "publishedAt": "2026-12-28T05:08:16.000Z",
+      "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5-GPTQ"
     },
     {
       "id": "29b9075b81092581906e",
@@ -1630,6 +2140,16 @@
       "title": "Langfuse v4.103.0",
       "publishedAt": "2026-12-22T14:15:22.000Z",
       "url": "https://github.com/langfuse/langfuse/releases/tag/v4.103.0"
+    },
+    {
+      "id": "9aecaef36d0fd7ae0049",
+      "sourceId": "hf-tencent",
+      "source": "Tencent Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "Joi-C1-Avatar",
+      "publishedAt": "2026-12-22T14:03:38.000Z",
+      "url": "https://huggingface.co/tencent/Joi-C1-Avatar"
     },
     {
       "id": "3df0162a4f68cdb9525d",
@@ -10060,16 +10580,6 @@
       "title": "A step toward defining the Standard Model on a lattice",
       "publishedAt": "2026-11-15T22:00:01.000Z",
       "url": "https://openai.com/index/step-toward-defining-the-standard-model"
-    },
-    {
-      "id": "aae110ce0c9cb5e92199",
-      "sourceId": "browser-use",
-      "source": "Browser Use",
-      "category": "Browser Agent",
-      "kind": "版本",
-      "title": "Browser Use 1.0.5",
-      "publishedAt": "2026-11-14T08:24:22.000Z",
-      "url": "https://github.com/browser-use/browser-use/releases/tag/1.0.5"
     }
   ]
 }
