@@ -2,6 +2,386 @@
   "schemaVersion": 1,
   "items": [
     {
+      "id": "e1200f4444a1e7d62fa8",
+      "sourceId": "arxiv-ai",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations",
+      "publishedAt": "2026-12-31T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.47202"
+    },
+    {
+      "id": "56754c85d34fe5ae64a6",
+      "sourceId": "arxiv-ai",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Executable guideline graphs improve large language model decision making in acute myeloid leukaemia",
+      "publishedAt": "2026-12-31T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.47207"
+    },
+    {
+      "id": "a687e02050296bf7405d",
+      "sourceId": "arxiv-cl",
+      "source": "arXiv cs.CL",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Dory2.0 4B: A Looped Language Model That Teaches Itself",
+      "publishedAt": "2026-12-31T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.47240"
+    },
+    {
+      "id": "1ca629143af9b12d83cf",
+      "sourceId": "arxiv-cv",
+      "source": "arXiv cs.CV",
+      "category": "论文",
+      "kind": "论文",
+      "title": "GC-CLIP: Deriving the Contrastive Score from a Learned Gaussian Coupling for Medical Vision-Language Models",
+      "publishedAt": "2026-12-31T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.47241"
+    },
+    {
+      "id": "37ae8e357c9bab9f1b14",
+      "sourceId": "arxiv-cv",
+      "source": "arXiv cs.CV",
+      "category": "论文",
+      "kind": "论文",
+      "title": "View-to-Reason: Endowing Unified Multimodal Models with 3D Geometric Awareness",
+      "publishedAt": "2026-12-31T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.47273"
+    },
+    {
+      "id": "3806ac09753ff6417d14",
+      "sourceId": "arxiv-ai",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Semantic-Agent: A Framework for Ontology Engineering with LLM-based Agents",
+      "publishedAt": "2026-12-31T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.47277"
+    },
+    {
+      "id": "ecb0f8d6bd2ecd387396",
+      "sourceId": "arxiv-lg",
+      "source": "arXiv cs.LG",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Multi-Hop Memory Propagation Attacks in Multi-Agent Systems",
+      "publishedAt": "2026-12-31T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.47304"
+    },
+    {
+      "id": "41a18ab88791d9508868",
+      "sourceId": "arxiv-lg",
+      "source": "arXiv cs.LG",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Do Reported Gains Exceed Seed Noise in RL Post-Training of LLMs?",
+      "publishedAt": "2026-12-31T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.47345"
+    },
+    {
+      "id": "44c7f2c662394730496c",
+      "sourceId": "arxiv-ai",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "kind": "论文",
+      "title": "CausalMix: Benchmarking Hybrid Causal Discovery with Language Models",
+      "publishedAt": "2026-12-31T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.47348"
+    },
+    {
+      "id": "b8fce1cc997a74375da0",
+      "sourceId": "arxiv-cv",
+      "source": "arXiv cs.CV",
+      "category": "论文",
+      "kind": "论文",
+      "title": "ShaderArt: Image-Conditioned Shader Code Generation with Vision-Language Models",
+      "publishedAt": "2026-12-31T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.47350"
+    },
+    {
+      "id": "5acafabe1361cb9235fe",
+      "sourceId": "arxiv-lg",
+      "source": "arXiv cs.LG",
+      "category": "论文",
+      "kind": "论文",
+      "title": "GeoModRank: A Controlled Study of Self-Supervised Spatial Embeddings for Multimodal Geospatial Interpolation",
+      "publishedAt": "2026-12-31T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.47387"
+    },
+    {
+      "id": "1bb83a326b199c746004",
+      "sourceId": "arxiv-cv",
+      "source": "arXiv cs.CV",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Outcome Testing and Grounding for Action-Conditioned Video World Models",
+      "publishedAt": "2026-12-31T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.47408"
+    },
+    {
+      "id": "dd64f185cc62bbade442",
+      "sourceId": "arxiv-cv",
+      "source": "arXiv cs.CV",
+      "category": "论文",
+      "kind": "论文",
+      "title": "DECOY: Decoy Image Pairs for Robust Vision-Language Judge Rewards",
+      "publishedAt": "2026-12-31T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.47409"
+    },
+    {
+      "id": "45b33146912754c0c207",
+      "sourceId": "arxiv-cl",
+      "source": "arXiv cs.CL",
+      "category": "论文",
+      "kind": "论文",
+      "title": "SignoffBench: What Do LLM Agents Say When They Ask for Approval?",
+      "publishedAt": "2026-12-31T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.47438"
+    },
+    {
+      "id": "0b7493917e97229fe068",
+      "sourceId": "arxiv-cv",
+      "source": "arXiv cs.CV",
+      "category": "论文",
+      "kind": "论文",
+      "title": "SignDiT: Hand-Faithful Pose-Guided Video Generation for Sign Language",
+      "publishedAt": "2026-12-31T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.47450"
+    },
+    {
+      "id": "3c861ef5ddeb7dd041c7",
+      "sourceId": "arxiv-lg",
+      "source": "arXiv cs.LG",
+      "category": "论文",
+      "kind": "论文",
+      "title": "User Message Fine-tuning: Implanting Beliefs, Preferences, and Propensities in LLMs by Training on User Messages",
+      "publishedAt": "2026-12-31T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.47464"
+    },
+    {
+      "id": "a0ede1b85da54a4b58d9",
+      "sourceId": "arxiv-lg",
+      "source": "arXiv cs.LG",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Don't Forget Where to Unmask: Continual Learning for Diffusion Language Models via Corrective Selector Imitation",
+      "publishedAt": "2026-12-31T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.47477"
+    },
+    {
+      "id": "1780409e7f64bacc9bf3",
+      "sourceId": "arxiv-ai",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Unveil: Detecting Disguised Refusal Removal in Language Models",
+      "publishedAt": "2026-12-31T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.47488"
+    },
+    {
+      "id": "f7c15f95b1e06f7d633a",
+      "sourceId": "arxiv-lg",
+      "source": "arXiv cs.LG",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Search, Then Race: A Simulation-Optimization Approach to Hyperparameter Tuning under Evaluation Noise",
+      "publishedAt": "2026-12-31T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.47502"
+    },
+    {
+      "id": "495814d03d1a508a3c49",
+      "sourceId": "arxiv-lg",
+      "source": "arXiv cs.LG",
+      "category": "论文",
+      "kind": "论文",
+      "title": "SAGA: Self-Improving Agents with Guarantees under Adversarial Validation",
+      "publishedAt": "2026-12-31T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.47508"
+    },
+    {
+      "id": "1f69c74dcdc636fe1222",
+      "sourceId": "arxiv-ai",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "kind": "论文",
+      "title": "TraceVista: Understanding Agent Trajectories through Hierarchical Cognitive Compression",
+      "publishedAt": "2026-12-31T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.47526"
+    },
+    {
+      "id": "80f06935e80c1916ffdf",
+      "sourceId": "arxiv-cl",
+      "source": "arXiv cs.CL",
+      "category": "论文",
+      "kind": "论文",
+      "title": "DECAF: Cost-based Dynamic Agentic Planning under Budget Constraints",
+      "publishedAt": "2026-12-31T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.47551"
+    },
+    {
+      "id": "d04a3f5a905fddcd5c13",
+      "sourceId": "arxiv-ai",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Preserving Action Supervision in Long Agent Trajectories with Summary--Witness Compression",
+      "publishedAt": "2026-12-31T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.47560"
+    },
+    {
+      "id": "32c7d5347ea6280ee28f",
+      "sourceId": "arxiv-lg",
+      "source": "arXiv cs.LG",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Attribution-Constrained SMOTE: A Controlled Evaluation of Explanation-Guided Oversampling for Imbalanced Classification",
+      "publishedAt": "2026-12-31T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.47659"
+    },
+    {
+      "id": "3de9feb20d82e7b81b39",
+      "sourceId": "arxiv-cl",
+      "source": "arXiv cs.CL",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Pre-generation Readout of Retrieved Answer Content in Decoder-Only Language Models",
+      "publishedAt": "2026-12-31T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.47696"
+    },
+    {
+      "id": "6106a5c43908d6097acf",
+      "sourceId": "arxiv-cv",
+      "source": "arXiv cs.CV",
+      "category": "论文",
+      "kind": "论文",
+      "title": "The Data Foundations of Multimodal Intelligence: Part 2 Constructing Speech, Audio-Visual, and Embodied Data for Pretraining and Mid-training",
+      "publishedAt": "2026-12-31T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.47699"
+    },
+    {
+      "id": "4447c56af51c63d2341c",
+      "sourceId": "arxiv-ai",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "kind": "论文",
+      "title": "When Agents Don't Take \"No\": Curbing Guardrail Evasion while Keeping Utility",
+      "publishedAt": "2026-12-31T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.47713"
+    },
+    {
+      "id": "fe8831adfd62a8e0ab6e",
+      "sourceId": "arxiv-cl",
+      "source": "arXiv cs.CL",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Quantisation Preserves Accuracy, Not Resistance to Pressure: A Four-Check Audit of Quantised Language Models",
+      "publishedAt": "2026-12-31T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.47715"
+    },
+    {
+      "id": "641917c4071e15679fd8",
+      "sourceId": "arxiv-cl",
+      "source": "arXiv cs.CL",
+      "category": "论文",
+      "kind": "论文",
+      "title": "LLM Agents Recover from Silent Tool Failures When Told or When They Know Better",
+      "publishedAt": "2026-12-31T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.47719"
+    },
+    {
+      "id": "55070a245781e32e3cfb",
+      "sourceId": "arxiv-cv",
+      "source": "arXiv cs.CV",
+      "category": "论文",
+      "kind": "论文",
+      "title": "ChrestoMed: Designing the Dataset to train a 2B Vision-Language Model for the MMBU Challenge",
+      "publishedAt": "2026-12-31T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.47743"
+    },
+    {
+      "id": "72d696a46c3d98e2f389",
+      "sourceId": "arxiv-cl",
+      "source": "arXiv cs.CL",
+      "category": "论文",
+      "kind": "论文",
+      "title": "T-Audio: An Audio Large Language Model with Enhanced Tool Use",
+      "publishedAt": "2026-12-31T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.47781"
+    },
+    {
+      "id": "8489585960c6a0c0e9d1",
+      "sourceId": "arxiv-cl",
+      "source": "arXiv cs.CL",
+      "category": "论文",
+      "kind": "论文",
+      "title": "BrowSA: Semantic Aware Sparse Attention for Web Agents with KV cache packing",
+      "publishedAt": "2026-12-31T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.47797"
+    },
+    {
+      "id": "a8ff94ba7a0df7adb110",
+      "sourceId": "agno",
+      "source": "Agno",
+      "category": "智能体",
+      "kind": "版本",
+      "title": "Agno v3.3.7",
+      "publishedAt": "2026-12-31T03:15:20.000Z",
+      "url": "https://github.com/agno-agi/agno/releases/tag/v3.3.7"
+    },
+    {
+      "id": "24c9bbc5155b30e4b951",
+      "sourceId": "qwen-code",
+      "source": "Qwen Code",
+      "category": "开发工具",
+      "kind": "版本",
+      "title": "Qwen Code v0.35.1",
+      "publishedAt": "2026-12-31T01:38:11.000Z",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.35.1"
+    },
+    {
+      "id": "08557a11875077aba24b",
+      "sourceId": "mcp-registry",
+      "source": "MCP Registry",
+      "category": "Agent Runtime",
+      "kind": "版本",
+      "title": "MCP Registry v1.8.63",
+      "publishedAt": "2026-12-30T19:35:27.000Z",
+      "url": "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.63"
+    },
+    {
+      "id": "8265295165a08c896024",
+      "sourceId": "hf-openbmb",
+      "source": "OpenBMB Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "MiniCPM-o-5_5-VL-only-DSpark-gguf",
+      "publishedAt": "2026-12-30T18:46:48.000Z",
+      "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5-VL-only-DSpark-gguf"
+    },
+    {
+      "id": "99a01c633ecb44376aae",
+      "sourceId": "mcp-registry",
+      "source": "MCP Registry",
+      "category": "Agent Runtime",
+      "kind": "版本",
+      "title": "MCP Registry v1.8.62",
+      "publishedAt": "2026-12-30T13:54:29.000Z",
+      "url": "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.62"
+    },
+    {
+      "id": "3496ddca44ab61fdf4f9",
+      "sourceId": "mcp-registry",
+      "source": "MCP Registry",
+      "category": "Agent Runtime",
+      "kind": "版本",
+      "title": "MCP Registry v1.8.61",
+      "publishedAt": "2026-12-30T11:01:24.000Z",
+      "url": "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.61"
+    },
+    {
       "id": "7254016557c126e8026e",
       "sourceId": "qwen-code",
       "source": "Qwen Code",
@@ -670,6 +1050,16 @@
       "title": "Dedicated cryptanalysis safeguards for Gemini",
       "publishedAt": "2026-12-27T14:50:31.000Z",
       "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+    },
+    {
+      "id": "e6c7cef1653c2f845c37",
+      "sourceId": "hf-microsoft",
+      "source": "Microsoft Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "MoGe-4D",
+      "publishedAt": "2026-12-27T14:21:15.000Z",
+      "url": "https://huggingface.co/microsoft/MoGe-4D"
     },
     {
       "id": "ff2adf8aeea4b81c6d45",
@@ -10530,56 +10920,6 @@
       "title": "Measuring alignment eval tells",
       "publishedAt": "2026-11-16T08:00:00.000Z",
       "url": "https://metr.org/notes/2026-11-16-measuring-alignment-eval-tells/"
-    },
-    {
-      "id": "21b4758ab52123ac78ff",
-      "sourceId": "openai-news",
-      "source": "OpenAI News",
-      "category": "行业动态",
-      "kind": "文章",
-      "title": "Advancing computer-use agents for healthcare teams",
-      "publishedAt": "2026-11-16T06:00:00.000Z",
-      "url": "https://openai.com/index/advancing-computer-use-for-healthcare-teams"
-    },
-    {
-      "id": "21e886491b30cfff0403",
-      "sourceId": "openai-news",
-      "source": "OpenAI News",
-      "category": "行业动态",
-      "kind": "文章",
-      "title": "More ways to move care forward with ChatGPT for Healthcare",
-      "publishedAt": "2026-11-16T06:00:00.000Z",
-      "url": "https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare"
-    },
-    {
-      "id": "244bc6a7baca1b2fec96",
-      "sourceId": "browser-use",
-      "source": "Browser Use",
-      "category": "Browser Agent",
-      "kind": "版本",
-      "title": "Browser Use 1.0.6",
-      "publishedAt": "2026-11-16T00:51:24.000Z",
-      "url": "https://github.com/browser-use/browser-use/releases/tag/1.0.6"
-    },
-    {
-      "id": "8ec21efa2c62273428cb",
-      "sourceId": "hugging-face",
-      "source": "Hugging Face Blog",
-      "category": "研究与模型",
-      "kind": "文章",
-      "title": "Hugging Face and OpenRouter join forces to make open-weight models easy to run",
-      "publishedAt": "2026-11-16T00:00:00.000Z",
-      "url": "https://huggingface.co/blog/openrouter"
-    },
-    {
-      "id": "2e8f421d2ee2a3dfd36b",
-      "sourceId": "openai-news",
-      "source": "OpenAI News",
-      "category": "行业动态",
-      "kind": "文章",
-      "title": "A step toward defining the Standard Model on a lattice",
-      "publishedAt": "2026-11-15T22:00:01.000Z",
-      "url": "https://openai.com/index/step-toward-defining-the-standard-model"
     }
   ]
 }

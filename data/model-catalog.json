@@ -2,6 +2,16 @@
   "schemaVersion": 1,
   "items": [
     {
+      "id": "8265295165a08c896024",
+      "sourceId": "hf-openbmb",
+      "source": "OpenBMB Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "MiniCPM-o-5_5-VL-only-DSpark-gguf",
+      "publishedAt": "2026-12-30T18:46:48.000Z",
+      "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5-VL-only-DSpark-gguf"
+    },
+    {
       "id": "96e693b35793415bfbca",
       "sourceId": "hf-openbmb",
       "source": "OpenBMB Models",
@@ -80,6 +90,16 @@
       "title": "MiniCPM-o-5_5-AWQ",
       "publishedAt": "2026-12-28T05:07:53.000Z",
       "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5-AWQ"
+    },
+    {
+      "id": "e6c7cef1653c2f845c37",
+      "sourceId": "hf-microsoft",
+      "source": "Microsoft Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "MoGe-4D",
+      "publishedAt": "2026-12-27T14:21:15.000Z",
+      "url": "https://huggingface.co/microsoft/MoGe-4D"
     },
     {
       "id": "ef75cfdbe7cac5c043d5",
@@ -3030,16 +3050,6 @@
       "title": "jina-reranker-v3.5",
       "publishedAt": "2026-07-14T10:01:14.000Z",
       "url": "https://huggingface.co/jinaai/jina-reranker-v3.5"
-    },
-    {
-      "id": "4ea61d0b2045224ae59f",
-      "sourceId": "hf-xiaomimimo",
-      "source": "Xiaomi MiMo Models",
-      "category": "研究与模型",
-      "kind": "模型仓库",
-      "title": "MiMo-V2.5-DFlash",
-      "publishedAt": "2026-07-03T11:18:28.000Z",
-      "url": "https://huggingface.co/XiaomiMiMo/MiMo-V2.5-DFlash"
     }
   ]
 }
