@@ -1182,6 +1182,16 @@
       "url": "https://huggingface.co/nvidia/asenavln-4b"
     },
     {
+      "id": "c8165251acb5cbfc106f",
+      "sourceId": "hf-nvidia",
+      "source": "NVIDIA Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "ASTER",
+      "publishedAt": "2026-12-02T18:48:00.000Z",
+      "url": "https://huggingface.co/nvidia/ASTER"
+    },
+    {
       "id": "d9ca8fa1cbc4a4580f7a",
       "sourceId": "hf-allenai",
       "source": "Allen Institute Models",

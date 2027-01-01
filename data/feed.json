@@ -2,6 +2,386 @@
   "schemaVersion": 1,
   "items": [
     {
+      "id": "90b25c64326acb7fa4fc",
+      "sourceId": "qwen-code",
+      "source": "Qwen Code",
+      "category": "开发工具",
+      "kind": "版本",
+      "title": "Qwen Code v0.36.0",
+      "publishedAt": "2027-01-01T07:03:35.000Z",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.36.0"
+    },
+    {
+      "id": "485af53fde999bc47125",
+      "sourceId": "arxiv-ai",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "kind": "论文",
+      "title": "SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference",
+      "publishedAt": "2027-01-01T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.49216"
+    },
+    {
+      "id": "ba0a228608fda3dd98ec",
+      "sourceId": "arxiv-ai",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "kind": "论文",
+      "title": "An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA and GDPR",
+      "publishedAt": "2027-01-01T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.49247"
+    },
+    {
+      "id": "b65ad9d3af34449a2afb",
+      "sourceId": "arxiv-ai",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
+      "publishedAt": "2027-01-01T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.49257"
+    },
+    {
+      "id": "9e1382f329448a48dec7",
+      "sourceId": "arxiv-lg",
+      "source": "arXiv cs.LG",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Reliability-Aware Neuro-Fuzzy Learning for Multimodal Physiological Signals Under Sensor Failure",
+      "publishedAt": "2027-01-01T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.49263"
+    },
+    {
+      "id": "5dc3662ea5f7e82f9c63",
+      "sourceId": "arxiv-lg",
+      "source": "arXiv cs.LG",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Scaling Predictive Coding to Large Language Models",
+      "publishedAt": "2027-01-01T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.49276"
+    },
+    {
+      "id": "2ae24ef105e29c020c97",
+      "sourceId": "arxiv-ai",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Model-dependent effects of scientific investigation protocols on large language model agents evaluating fungal electrical patterns",
+      "publishedAt": "2027-01-01T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.49295"
+    },
+    {
+      "id": "6fc5b5a2c7312b88e9e2",
+      "sourceId": "arxiv-cv",
+      "source": "arXiv cs.CV",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Dropout Forcing: Unbiased Historical Regularization for Minute-Scale Video Generation",
+      "publishedAt": "2027-01-01T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.49296"
+    },
+    {
+      "id": "ab514f9576452e7ef678",
+      "sourceId": "arxiv-ai",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "kind": "论文",
+      "title": "On the reliability of introspective self-reports in language models",
+      "publishedAt": "2027-01-01T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.49305"
+    },
+    {
+      "id": "a08aeae5eb2a99c72e0d",
+      "sourceId": "arxiv-ai",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Artifact-Driven Metadata Schema Development: A Human-in-the-Loop Methodology with Multimodal LLMs",
+      "publishedAt": "2027-01-01T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.49306"
+    },
+    {
+      "id": "5ac2153f0f0b0574eae0",
+      "sourceId": "arxiv-lg",
+      "source": "arXiv cs.LG",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Continuous Oversight, Selective Deliberation: Event-Triggered Metareasoning for Judgment Revision",
+      "publishedAt": "2027-01-01T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.49322"
+    },
+    {
+      "id": "6570ac13f8cb99410f8e",
+      "sourceId": "arxiv-ai",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices",
+      "publishedAt": "2027-01-01T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.49335"
+    },
+    {
+      "id": "2386d5e0a02a8d286fa0",
+      "sourceId": "arxiv-cl",
+      "source": "arXiv cs.CL",
+      "category": "论文",
+      "kind": "论文",
+      "title": "How Questions Shape the Formation and Use of Inferences in Large Language Models",
+      "publishedAt": "2027-01-01T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.49349"
+    },
+    {
+      "id": "3fbc07bc4488a8355f6a",
+      "sourceId": "arxiv-ai",
+      "source": "arXiv cs.AI",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Does a Benchmark Auditor Beat Flagging Everything? Pricing Defects in Evaluation Environments by Expected Loss",
+      "publishedAt": "2027-01-01T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.49351"
+    },
+    {
+      "id": "08dd8350cf59835cfbc8",
+      "sourceId": "arxiv-cl",
+      "source": "arXiv cs.CL",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Derail, Then Repair: How a Chat Template Inflates Reported RL Gains in Math Language Models",
+      "publishedAt": "2027-01-01T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.49352"
+    },
+    {
+      "id": "512360c5a600f85ae39d",
+      "sourceId": "arxiv-cl",
+      "source": "arXiv cs.CL",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Reducing Answer Changes Caused by Irrelevant Patient Demographics in Clinical Language Models with MedParity",
+      "publishedAt": "2027-01-01T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.49387"
+    },
+    {
+      "id": "a14b5700e71fbb04fad3",
+      "sourceId": "arxiv-cl",
+      "source": "arXiv cs.CL",
+      "category": "论文",
+      "kind": "论文",
+      "title": "How Language Models Reconcile Grammatical Diversity with Shared Human Meaning",
+      "publishedAt": "2027-01-01T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.49388"
+    },
+    {
+      "id": "6c8060637727a72d6d0c",
+      "sourceId": "arxiv-lg",
+      "source": "arXiv cs.LG",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Beyond Training Depth in Small Looped Transformers: When Gating Helps and When Solutions Drift",
+      "publishedAt": "2027-01-01T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.49438"
+    },
+    {
+      "id": "8de8d63cfe9506e9579a",
+      "sourceId": "arxiv-lg",
+      "source": "arXiv cs.LG",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Token-Depth Aggregation: Reading Task Information from the Intermediate Layers of Frozen Language Models",
+      "publishedAt": "2027-01-01T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.49469"
+    },
+    {
+      "id": "7a6db2c788c3c9a0a860",
+      "sourceId": "arxiv-cl",
+      "source": "arXiv cs.CL",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Verified and Learned State Writing for Few-Step Flow-Map Language Models",
+      "publishedAt": "2027-01-01T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.49495"
+    },
+    {
+      "id": "22934204e8b0ac0bcb79",
+      "sourceId": "arxiv-cv",
+      "source": "arXiv cs.CV",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Test-Batch Leakage in Cross-Image Visual Place Recognition: Implications for Benchmarking and Robotic Localisation",
+      "publishedAt": "2027-01-01T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.49549"
+    },
+    {
+      "id": "595d91495a07bdf8286f",
+      "sourceId": "arxiv-cl",
+      "source": "arXiv cs.CL",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Predicting Japanese Reading Behavior with 105 N-gram Models and Four Neural Language Models: Training Data, Perplexity, and Reading Stage",
+      "publishedAt": "2027-01-01T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.49560"
+    },
+    {
+      "id": "eb123b3f47a58fccf94c",
+      "sourceId": "arxiv-cv",
+      "source": "arXiv cs.CV",
+      "category": "论文",
+      "kind": "论文",
+      "title": "StageDraft: A Stage-Wise Planning-Guided 2D Drafting Framework for Physical Video Generation",
+      "publishedAt": "2027-01-01T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.49567"
+    },
+    {
+      "id": "e48424f40054b41dacaf",
+      "sourceId": "arxiv-cl",
+      "source": "arXiv cs.CL",
+      "category": "论文",
+      "kind": "论文",
+      "title": "AIDA: Unifying Multimodal Depression Assessment and Intervention through Closed-Loop Planning",
+      "publishedAt": "2027-01-01T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.49588"
+    },
+    {
+      "id": "d4e70d94d0e8fa6c8a58",
+      "sourceId": "arxiv-lg",
+      "source": "arXiv cs.LG",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Information-Constrained Memory Evolution for Self-Improving Language Agents",
+      "publishedAt": "2027-01-01T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.49604"
+    },
+    {
+      "id": "af0310af4b82aa3f34a3",
+      "sourceId": "arxiv-lg",
+      "source": "arXiv cs.LG",
+      "category": "论文",
+      "kind": "论文",
+      "title": "A Temporally Validated Machine Learning Framework for Provincial Road Traffic Fatality Prediction in Iran: Exposure-Aware Forecasting, Spatial Robustness, and Negative Binomial Inference",
+      "publishedAt": "2027-01-01T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.49628"
+    },
+    {
+      "id": "905c5434c59274f33621",
+      "sourceId": "arxiv-cl",
+      "source": "arXiv cs.CL",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Models Need Degrees: Teaching a Small Medical Language Model a Job's Skills Before the Job",
+      "publishedAt": "2027-01-01T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.49664"
+    },
+    {
+      "id": "93e9a4a74ec21a776680",
+      "sourceId": "arxiv-lg",
+      "source": "arXiv cs.LG",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Toward knowledge-informed dynamics inference: Incorporating lineage knowledge into single-cell dynamics modeling via coupled optimal transport",
+      "publishedAt": "2027-01-01T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.49772"
+    },
+    {
+      "id": "04e3e1b8de6dce20ec38",
+      "sourceId": "arxiv-cv",
+      "source": "arXiv cs.CV",
+      "category": "论文",
+      "kind": "论文",
+      "title": "SAIS-Net: Structure-Aware Instance Segmentation Network for Robotic Embryo Biopsy",
+      "publishedAt": "2027-01-01T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.49814"
+    },
+    {
+      "id": "23817ad885b9c91dcf9c",
+      "sourceId": "arxiv-cv",
+      "source": "arXiv cs.CV",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Continuous Time Modeling for Video Moment Retrieval based on Multimodal Large Language Model",
+      "publishedAt": "2027-01-01T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.49848"
+    },
+    {
+      "id": "80c00a82862d55b2dc00",
+      "sourceId": "arxiv-cv",
+      "source": "arXiv cs.CV",
+      "category": "论文",
+      "kind": "论文",
+      "title": "Towards Unbiased Test-Time Adaptation for Vision-Language Models",
+      "publishedAt": "2027-01-01T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.49853"
+    },
+    {
+      "id": "04d795cce46393e27f07",
+      "sourceId": "arxiv-cv",
+      "source": "arXiv cs.CV",
+      "category": "论文",
+      "kind": "论文",
+      "title": "MM-ImpBench: Measuring Multimodal Implicitness for Graded Evaluation of Vision--Language Models",
+      "publishedAt": "2027-01-01T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.49855"
+    },
+    {
+      "id": "51f54ecdade7ac2cedb6",
+      "sourceId": "arxiv-cv",
+      "source": "arXiv cs.CV",
+      "category": "论文",
+      "kind": "论文",
+      "title": "One Objective Is Not Enough: Benchmarking Complementary Learning Objectives for Robust World Models",
+      "publishedAt": "2027-01-01T05:00:00.000Z",
+      "url": "https://arxiv.org/abs/2612.49893"
+    },
+    {
+      "id": "d54fa36116e571c9088e",
+      "sourceId": "openhands",
+      "source": "OpenHands",
+      "category": "智能体",
+      "kind": "版本",
+      "title": "OpenHands v1.60.1",
+      "publishedAt": "2027-01-01T03:07:58.000Z",
+      "url": "https://github.com/OpenHands/OpenHands/releases/tag/v1.60.1"
+    },
+    {
+      "id": "2d91d4c4cd12116f5eba",
+      "sourceId": "mcp-registry",
+      "source": "MCP Registry",
+      "category": "Agent Runtime",
+      "kind": "版本",
+      "title": "MCP Registry v1.8.65",
+      "publishedAt": "2027-01-01T01:21:54.000Z",
+      "url": "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.65"
+    },
+    {
+      "id": "c154075041df09bbc287",
+      "sourceId": "mcp-registry",
+      "source": "MCP Registry",
+      "category": "Agent Runtime",
+      "kind": "版本",
+      "title": "MCP Registry v1.8.64",
+      "publishedAt": "2026-12-31T22:50:39.000Z",
+      "url": "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.64"
+    },
+    {
+      "id": "85982c1e73d9eb11c4dd",
+      "sourceId": "livekit-agents",
+      "source": "LiveKit Agents",
+      "category": "Agent Runtime",
+      "kind": "版本",
+      "title": "LiveKit Agents 1.9.8",
+      "publishedAt": "2026-12-31T19:42:52.000Z",
+      "url": "https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.8"
+    },
+    {
+      "id": "89428b8a3e82f0ccfa20",
+      "sourceId": "langfuse",
+      "source": "Langfuse",
+      "category": "评测",
+      "kind": "版本",
+      "title": "Langfuse v4.108.0",
+      "publishedAt": "2026-12-31T14:43:20.000Z",
+      "url": "https://github.com/langfuse/langfuse/releases/tag/v4.108.0"
+    },
+    {
       "id": "e1200f4444a1e7d62fa8",
       "sourceId": "arxiv-ai",
       "source": "arXiv cs.AI",
@@ -730,6 +1110,16 @@
       "title": "MCP Registry v1.8.59",
       "publishedAt": "2026-12-30T00:14:17.000Z",
       "url": "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.59"
+    },
+    {
+      "id": "bd9980bea6647d2dc4f8",
+      "sourceId": "hugging-face",
+      "source": "Hugging Face Blog",
+      "category": "研究与模型",
+      "kind": "文章",
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "publishedAt": "2026-12-30T00:00:00.000Z",
+      "url": "https://huggingface.co/blog/agentic-resource-discovery"
     },
     {
       "id": "c7d442de5e640f582529",
@@ -10790,136 +11180,6 @@
       "title": "Introducing ChatGPT for Sales",
       "publishedAt": "2026-11-17T08:00:00.000Z",
       "url": "https://openai.com/index/introducing-chatgpt-for-sales"
-    },
-    {
-      "id": "b43ef08ac3ed4f7af6f4",
-      "sourceId": "openai-news",
-      "source": "OpenAI News",
-      "category": "行业动态",
-      "kind": "文章",
-      "title": "Astra for Law leads in legal intelligence",
-      "publishedAt": "2026-11-17T00:00:00.000Z",
-      "url": "https://openai.com/index/astra-law-6-2"
-    },
-    {
-      "id": "0e7f690aa4ff229bd2e8",
-      "sourceId": "openai-news",
-      "source": "OpenAI News",
-      "category": "行业动态",
-      "kind": "文章",
-      "title": "Strengthening NATO and allied cyber defenses with AI",
-      "publishedAt": "2026-11-17T00:00:00.000Z",
-      "url": "https://openai.com/index/strengthening-nato-allied-cyber-defences-ai"
-    },
-    {
-      "id": "c876496118766282bf93",
-      "sourceId": "vllm",
-      "source": "vLLM",
-      "category": "运行基础",
-      "kind": "版本",
-      "title": "vLLM v0.34.0",
-      "publishedAt": "2026-11-16T23:22:00.000Z",
-      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.34.0"
-    },
-    {
-      "id": "eace29d2efd34712a7f4",
-      "sourceId": "claude-agent-sdk",
-      "source": "Claude Agent SDK",
-      "category": "智能体",
-      "kind": "版本",
-      "title": "Claude Agent SDK v0.2.183",
-      "publishedAt": "2026-11-16T23:06:15.000Z",
-      "url": "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.183"
-    },
-    {
-      "id": "fa006710a1d73416740d",
-      "sourceId": "accelerate",
-      "source": "Hugging Face Accelerate",
-      "category": "运行基础",
-      "kind": "版本",
-      "title": "Hugging Face Accelerate v1.16.0",
-      "publishedAt": "2026-11-16T21:01:44.000Z",
-      "url": "https://github.com/huggingface/accelerate/releases/tag/v1.16.0"
-    },
-    {
-      "id": "82e8ca69b754aa42914d",
-      "sourceId": "hf-black-forest-labs",
-      "source": "Black Forest Labs Models",
-      "category": "研究与模型",
-      "kind": "模型仓库",
-      "title": "hf-spaces-moderation-client",
-      "publishedAt": "2026-11-16T20:20:56.000Z",
-      "url": "https://huggingface.co/black-forest-labs/hf-spaces-moderation-client"
-    },
-    {
-      "id": "4c9c656647cd3a23c71c",
-      "sourceId": "nvidia-ai",
-      "source": "NVIDIA AI",
-      "category": "运行基础",
-      "kind": "文章",
-      "title": "How the World’s Most Advanced AI Infrastructure Supply Chain Invents the Future",
-      "publishedAt": "2026-11-16T20:00:37.000Z",
-      "url": "https://blogs.nvidia.com/blog/ai-infrastructure-supply-chain/"
-    },
-    {
-      "id": "87fef56618d56b8e2ee1",
-      "sourceId": "hf-servicenow-ai",
-      "source": "ServiceNow AI Models",
-      "category": "研究与模型",
-      "kind": "模型仓库",
-      "title": "Apriel-Agent-26B-A4B-Preview",
-      "publishedAt": "2026-11-16T18:59:32.000Z",
-      "url": "https://huggingface.co/ServiceNow-AI/Apriel-Agent-26B-A4B-Preview"
-    },
-    {
-      "id": "97087fe3c15c5fa6c7d3",
-      "sourceId": "microsoft-research",
-      "source": "Microsoft Research",
-      "category": "研究与模型",
-      "kind": "文章",
-      "title": "TokenEconomizer: Learning from Experience to Make AI Coding Agents More Efficient",
-      "publishedAt": "2026-11-16T17:01:35.000Z",
-      "url": "https://www.microsoft.com/en-us/research/blog/tokeneconomizer-learning-from-experience-to-make-ai-coding-agents-more-efficient/"
-    },
-    {
-      "id": "2d7a5d6b20fff3cd431e",
-      "sourceId": "openai-news",
-      "source": "OpenAI News",
-      "category": "行业动态",
-      "kind": "文章",
-      "title": "Broadening access to AI for scientists",
-      "publishedAt": "2026-11-16T17:00:00.000Z",
-      "url": "https://openai.com/index/expanding-chatgpt-for-academic-researchers"
-    },
-    {
-      "id": "fc3a56c14a550ef5b6bc",
-      "sourceId": "nvidia-ai",
-      "source": "NVIDIA AI",
-      "category": "运行基础",
-      "kind": "文章",
-      "title": "Lambda Boosts AI Factory Resiliency and Efficiency With NVIDIA Photonics",
-      "publishedAt": "2026-11-16T16:00:51.000Z",
-      "url": "https://blogs.nvidia.com/blog/lambda-photonics/"
-    },
-    {
-      "id": "d91fd06de7b8771ee8ad",
-      "sourceId": "openai-news",
-      "source": "OpenAI News",
-      "category": "行业动态",
-      "kind": "文章",
-      "title": "Science at the Frontier: How scientists use ChatGPT",
-      "publishedAt": "2026-11-16T12:00:00.000Z",
-      "url": "https://openai.com/index/science-at-the-frontier"
-    },
-    {
-      "id": "7c5aa5fe8b0fe81e7af0",
-      "sourceId": "metr",
-      "source": "METR",
-      "category": "评测",
-      "kind": "文章",
-      "title": "Measuring alignment eval tells",
-      "publishedAt": "2026-11-16T08:00:00.000Z",
-      "url": "https://metr.org/notes/2026-11-16-measuring-alignment-eval-tells/"
     }
   ]
 }
