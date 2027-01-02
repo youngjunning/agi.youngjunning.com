@@ -2,6 +2,16 @@
   "schemaVersion": 1,
   "items": [
     {
+      "id": "a47c7a7b8d890316377e",
+      "sourceId": "hf-nvidia",
+      "source": "NVIDIA Models",
+      "category": "研究与模型",
+      "kind": "模型仓库",
+      "title": "gr00t2-robodojo",
+      "publishedAt": "2027-01-02T04:00:19.000Z",
+      "url": "https://huggingface.co/nvidia/gr00t2-robodojo"
+    },
+    {
       "id": "8265295165a08c896024",
       "sourceId": "hf-openbmb",
       "source": "OpenBMB Models",
